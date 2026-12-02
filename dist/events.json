@@ -1,47 +1,47 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T21:26:48.460Z",
+  "generated_at": "2026-12-02T05:48:04.741Z",
   "lookahead_days": 45,
   "stale_after_days": 14,
   "scope": "Selective free jazz livestreams; source publishing windows vary.",
   "collection": {
-    "requests": 11,
+    "requests": 21,
     "request_limit": 60,
-    "response_bytes": 598461,
-    "duration_ms": 37124
+    "response_bytes": 1393747,
+    "duration_ms": 137662
   },
   "sources": [
     {
       "source": "smalls",
-      "status": "stale",
-      "count": 11,
-      "error": "Smalls schedule structure changed",
-      "requests": 3,
-      "duration_ms": 20377
+      "status": "healthy",
+      "count": 6,
+      "last_verified_at": "2026-12-02T05:48:04.741Z",
+      "requests": 9,
+      "duration_ms": 80531
     },
     {
       "source": "mezzrow",
-      "status": "stale",
-      "count": 8,
-      "error": "Smalls schedule structure changed",
-      "requests": 0,
-      "duration_ms": 12
+      "status": "healthy",
+      "count": 4,
+      "last_verified_at": "2026-12-02T05:48:04.741Z",
+      "requests": 4,
+      "duration_ms": 40122
     },
     {
       "source": "bop-stop",
       "status": "healthy",
       "count": 0,
-      "last_verified_at": "2026-11-30T21:26:48.460Z",
+      "last_verified_at": "2026-12-02T05:48:04.741Z",
       "requests": 6,
-      "duration_ms": 15120
+      "duration_ms": 15173
     },
     {
       "source": "city-of-asylum",
       "status": "healthy",
       "count": 2,
-      "last_verified_at": "2026-11-30T21:26:48.460Z",
+      "last_verified_at": "2026-12-02T05:48:04.741Z",
       "requests": 2,
-      "duration_ms": 1615
+      "duration_ms": 1836
     },
     {
       "source": "hancock",
@@ -64,432 +64,38 @@
   ],
   "events": [
     {
-      "title": "Smalls Afternoon Jam Session Hosted by Ryo Sasaki Quartet",
-      "start": "2026-11-29T19:00:00.000Z",
-      "end": "2026-11-29T22:15:00.000Z",
+      "title": "Jam Session Hosted By Kyle Colina",
+      "start": "2026-12-02T04:55:00.000Z",
+      "end": "2026-12-02T09:00:00.000Z",
       "type": "Jam session",
       "artists": [
-        "Ryo Sasaki / Trumpet",
-        "Steve Ash / Piano",
-        "Bill Crow / Bass",
-        "Steve Little / Drums"
+        "Kyle Colina / Bass",
+        "Alberto Romanillos / Trumpet",
+        "Leo Larratt / Guitar",
+        "Daniel Pimento / Drums"
       ],
       "instruments": [
+        "Bass",
         "Trumpet",
-        "Piano",
-        "Bass",
-        "Drums"
-      ],
-      "program": "Ryo Sasaki / Trumpet · Steve Ash / Piano · Bill Crow / Bass · Steve Little / Drums",
-      "set": null,
-      "free": true,
-      "jazz": true,
-      "access": "none",
-      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34373-smalls-afternoon-jam-session-hosted-by-ryo-sasaki-quartet/",
-      "stream_url": "https://www.smallslive.com/livestream/",
-      "watch_kind": "venue",
-      "evidence": {
-        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
-        "free_url": "https://www.smallslive.com/livestream/",
-        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34373-smalls-afternoon-jam-session-hosted-by-ryo-sasaki-quartet/"
-      },
-      "id": "smalls-f49d1d3537bd29f13314",
-      "source": "smalls",
-      "venue": "Smalls Jazz Club",
-      "source_type": "Club",
-      "region": "North America",
-      "country": "United States",
-      "city": "New York",
-      "timezone": "America/New_York",
-      "last_verified_at": "2026-11-29T16:56:46.843Z",
-      "stale": true,
-      "review_method": "automatic"
-    },
-    {
-      "title": "Julia Danielle Trio",
-      "start": "2026-11-29T23:00:00.000Z",
-      "end": null,
-      "type": "Vocal jazz",
-      "artists": [
-        "Julia Danielle / Vocalist",
-        "William Schwartzman / Piano",
-        "Guillermo Lopez / Bass"
-      ],
-      "instruments": [
-        "Vocalist",
-        "Piano",
-        "Bass"
-      ],
-      "program": "Julia Danielle / Vocalist · William Schwartzman / Piano · Guillermo Lopez / Bass",
-      "set": 1,
-      "free": true,
-      "jazz": true,
-      "access": "none",
-      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34489-julia-danielle-trio/",
-      "stream_url": "https://www.smallslive.com/livestream/",
-      "watch_kind": "venue",
-      "evidence": {
-        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
-        "free_url": "https://www.smallslive.com/livestream/",
-        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34489-julia-danielle-trio/"
-      },
-      "id": "mezzrow-36ac4b1537226d7140dc",
-      "source": "mezzrow",
-      "venue": "Mezzrow",
-      "source_type": "Club",
-      "region": "North America",
-      "country": "United States",
-      "city": "New York",
-      "timezone": "America/New_York",
-      "last_verified_at": "2026-11-29T16:56:46.843Z",
-      "stale": true,
-      "review_method": "automatic"
-    },
-    {
-      "title": "Marianne Solivan Quartet",
-      "start": "2026-11-29T23:00:00.000Z",
-      "end": null,
-      "type": "Vocal jazz",
-      "artists": [
-        "Marianne Solivan / Vocalist",
-        "Brandon McCune / Piano",
-        "Steve Wood / Bass",
-        "Jay Sawyer / Drums"
-      ],
-      "instruments": [
-        "Vocalist",
-        "Piano",
-        "Bass",
-        "Drums"
-      ],
-      "program": "Marianne Solivan / Vocalist · Brandon McCune / Piano · Steve Wood / Bass · Jay Sawyer / Drums",
-      "set": 1,
-      "free": true,
-      "jazz": true,
-      "access": "none",
-      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34441-marianne-solivan-quartet/",
-      "stream_url": "https://www.smallslive.com/livestream/",
-      "watch_kind": "venue",
-      "evidence": {
-        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
-        "free_url": "https://www.smallslive.com/livestream/",
-        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34441-marianne-solivan-quartet/"
-      },
-      "id": "smalls-e675125c18cb08779aa1",
-      "source": "smalls",
-      "venue": "Smalls Jazz Club",
-      "source_type": "Club",
-      "region": "North America",
-      "country": "United States",
-      "city": "New York",
-      "timezone": "America/New_York",
-      "last_verified_at": "2026-11-29T16:56:46.843Z",
-      "stale": true,
-      "review_method": "automatic"
-    },
-    {
-      "title": "Julia Danielle Trio",
-      "start": "2026-11-30T00:30:00.000Z",
-      "end": null,
-      "type": "Vocal jazz",
-      "artists": [
-        "Julia Danielle / Vocalist",
-        "William Schwartzman / Piano",
-        "Guillermo Lopez / Bass"
-      ],
-      "instruments": [
-        "Vocalist",
-        "Piano",
-        "Bass"
-      ],
-      "program": "Julia Danielle / Vocalist · William Schwartzman / Piano · Guillermo Lopez / Bass",
-      "set": 2,
-      "free": true,
-      "jazz": true,
-      "access": "none",
-      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34489-julia-danielle-trio/",
-      "stream_url": "https://www.smallslive.com/livestream/",
-      "watch_kind": "venue",
-      "evidence": {
-        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
-        "free_url": "https://www.smallslive.com/livestream/",
-        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34489-julia-danielle-trio/"
-      },
-      "id": "mezzrow-5318d04579776f151bce",
-      "source": "mezzrow",
-      "venue": "Mezzrow",
-      "source_type": "Club",
-      "region": "North America",
-      "country": "United States",
-      "city": "New York",
-      "timezone": "America/New_York",
-      "last_verified_at": "2026-11-29T16:56:46.843Z",
-      "stale": true,
-      "review_method": "automatic"
-    },
-    {
-      "title": "Marianne Solivan Quartet",
-      "start": "2026-11-30T00:30:00.000Z",
-      "end": null,
-      "type": "Vocal jazz",
-      "artists": [
-        "Marianne Solivan / Vocalist",
-        "Brandon McCune / Piano",
-        "Steve Wood / Bass",
-        "Jay Sawyer / Drums"
-      ],
-      "instruments": [
-        "Vocalist",
-        "Piano",
-        "Bass",
-        "Drums"
-      ],
-      "program": "Marianne Solivan / Vocalist · Brandon McCune / Piano · Steve Wood / Bass · Jay Sawyer / Drums",
-      "set": 2,
-      "free": true,
-      "jazz": true,
-      "access": "none",
-      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34441-marianne-solivan-quartet/",
-      "stream_url": "https://www.smallslive.com/livestream/",
-      "watch_kind": "venue",
-      "evidence": {
-        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
-        "free_url": "https://www.smallslive.com/livestream/",
-        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34441-marianne-solivan-quartet/"
-      },
-      "id": "smalls-d25d4d229b0cf476fefa",
-      "source": "smalls",
-      "venue": "Smalls Jazz Club",
-      "source_type": "Club",
-      "region": "North America",
-      "country": "United States",
-      "city": "New York",
-      "timezone": "America/New_York",
-      "last_verified_at": "2026-11-29T16:56:46.843Z",
-      "stale": true,
-      "review_method": "automatic"
-    },
-    {
-      "title": "Jamile Quartet",
-      "start": "2026-11-30T02:00:00.000Z",
-      "end": null,
-      "type": "Jam session",
-      "artists": [
-        "Jamile Staevie Ayres / Vocalist",
-        "Miki Yamanaka / Piano",
-        "Matt Penman / Bass",
-        "Jimmy Macbride / Drums"
-      ],
-      "instruments": [
-        "Vocalist",
-        "Piano",
-        "Bass",
-        "Drums"
-      ],
-      "program": "Jamile Staevie Ayres / Vocalist · Miki Yamanaka / Piano · Matt Penman / Bass · Jimmy Macbride / Drums",
-      "set": 1,
-      "free": true,
-      "jazz": true,
-      "access": "none",
-      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34506-jamile-quartet/",
-      "stream_url": "https://www.smallslive.com/livestream/",
-      "watch_kind": "venue",
-      "evidence": {
-        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
-        "free_url": "https://www.smallslive.com/livestream/",
-        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34506-jamile-quartet/"
-      },
-      "id": "mezzrow-ab6765f41169aaaf4fdf",
-      "source": "mezzrow",
-      "venue": "Mezzrow",
-      "source_type": "Club",
-      "region": "North America",
-      "country": "United States",
-      "city": "New York",
-      "timezone": "America/New_York",
-      "last_verified_at": "2026-11-29T16:56:46.843Z",
-      "stale": true,
-      "review_method": "automatic"
-    },
-    {
-      "title": "Brian Simontacchi Sextet",
-      "start": "2026-11-30T02:00:00.000Z",
-      "end": null,
-      "type": "Small ensemble",
-      "artists": [
-        "Brian Simontacchi / Trombone",
-        "Joshua Mercado / Trumpet",
-        "Danny Raycraft / Tenor Sax",
-        "Michael Carabello / Piano",
-        "Matt Dwonszyk / Bass"
-      ],
-      "instruments": [
-        "Trombone",
-        "Trumpet",
-        "Tenor Sax",
-        "Piano",
-        "Bass"
-      ],
-      "program": "Brian Simontacchi / Trombone · Joshua Mercado / Trumpet · Danny Raycraft / Tenor Sax · Michael Carabello / Piano · Matt Dwonszyk / Bass",
-      "set": 1,
-      "free": true,
-      "jazz": true,
-      "access": "none",
-      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34442-brian-simontacchi-sextet/",
-      "stream_url": "https://www.smallslive.com/livestream/",
-      "watch_kind": "venue",
-      "evidence": {
-        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
-        "free_url": "https://www.smallslive.com/livestream/",
-        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34442-brian-simontacchi-sextet/"
-      },
-      "id": "smalls-c5536e3ffd82550524ba",
-      "source": "smalls",
-      "venue": "Smalls Jazz Club",
-      "source_type": "Club",
-      "region": "North America",
-      "country": "United States",
-      "city": "New York",
-      "timezone": "America/New_York",
-      "last_verified_at": "2026-11-29T16:56:46.843Z",
-      "stale": true,
-      "review_method": "automatic"
-    },
-    {
-      "title": "Jamile Quartet",
-      "start": "2026-11-30T03:30:00.000Z",
-      "end": null,
-      "type": "Jam session",
-      "artists": [
-        "Jamile Staevie Ayres / Vocalist",
-        "Miki Yamanaka / Piano",
-        "Matt Penman / Bass",
-        "Jimmy Macbride / Drums"
-      ],
-      "instruments": [
-        "Vocalist",
-        "Piano",
-        "Bass",
-        "Drums"
-      ],
-      "program": "Jamile Staevie Ayres / Vocalist · Miki Yamanaka / Piano · Matt Penman / Bass · Jimmy Macbride / Drums",
-      "set": 2,
-      "free": true,
-      "jazz": true,
-      "access": "none",
-      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34506-jamile-quartet/",
-      "stream_url": "https://www.smallslive.com/livestream/",
-      "watch_kind": "venue",
-      "evidence": {
-        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
-        "free_url": "https://www.smallslive.com/livestream/",
-        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34506-jamile-quartet/"
-      },
-      "id": "mezzrow-5b195a0afa070442f25d",
-      "source": "mezzrow",
-      "venue": "Mezzrow",
-      "source_type": "Club",
-      "region": "North America",
-      "country": "United States",
-      "city": "New York",
-      "timezone": "America/New_York",
-      "last_verified_at": "2026-11-29T16:56:46.843Z",
-      "stale": true,
-      "review_method": "automatic"
-    },
-    {
-      "title": "Brian Simontacchi Sextet",
-      "start": "2026-11-30T03:30:00.000Z",
-      "end": null,
-      "type": "Small ensemble",
-      "artists": [
-        "Brian Simontacchi / Trombone",
-        "Joshua Mercado / Trumpet",
-        "Danny Raycraft / Tenor Sax",
-        "Michael Carabello / Piano",
-        "Matt Dwonszyk / Bass"
-      ],
-      "instruments": [
-        "Trombone",
-        "Trumpet",
-        "Tenor Sax",
-        "Piano",
-        "Bass"
-      ],
-      "program": "Brian Simontacchi / Trombone · Joshua Mercado / Trumpet · Danny Raycraft / Tenor Sax · Michael Carabello / Piano · Matt Dwonszyk / Bass",
-      "set": 2,
-      "free": true,
-      "jazz": true,
-      "access": "none",
-      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34442-brian-simontacchi-sextet/",
-      "stream_url": "https://www.smallslive.com/livestream/",
-      "watch_kind": "venue",
-      "evidence": {
-        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
-        "free_url": "https://www.smallslive.com/livestream/",
-        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34442-brian-simontacchi-sextet/"
-      },
-      "id": "smalls-7ba41b2b1e1fc3c26d95",
-      "source": "smalls",
-      "venue": "Smalls Jazz Club",
-      "source_type": "Club",
-      "region": "North America",
-      "country": "United States",
-      "city": "New York",
-      "timezone": "America/New_York",
-      "last_verified_at": "2026-11-29T16:56:46.843Z",
-      "stale": true,
-      "review_method": "automatic"
-    },
-    {
-      "title": "Andrew Kushnir Trio",
-      "start": "2026-11-30T04:55:00.000Z",
-      "end": "2026-11-30T09:00:00.000Z",
-      "type": "Small ensemble",
-      "artists": [
-        "Andrew Kushnir / Drums",
-        "Reed Miller / Guitar",
-        "Sam Trapchak / Bass"
-      ],
-      "instruments": [
-        "Drums",
         "Guitar",
-        "Bass"
+        "Drums"
       ],
-      "program": "Andrew Kushnir / Drums · Reed Miller / Guitar · Sam Trapchak / Bass",
+      "program": "Kyle Colina / Bass · Alberto Romanillos / Trumpet · Leo Larratt / Guitar · Daniel Pimento / Drums",
       "set": null,
       "free": true,
       "jazz": true,
       "access": "none",
       "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34440-andrew-kushnir-trio/",
+      "event_url": "https://www.smallslive.com/events/34518-jam-session-hosted-by-kyle-colina/",
       "stream_url": "https://www.smallslive.com/livestream/",
       "watch_kind": "venue",
       "evidence": {
         "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
         "free_url": "https://www.smallslive.com/livestream/",
         "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34440-andrew-kushnir-trio/"
+        "stream_url": "https://www.smallslive.com/events/34518-jam-session-hosted-by-kyle-colina/"
       },
-      "id": "smalls-96da2a924eae6b46ca02",
+      "id": "smalls-c35a473f1a3fc9edd8be",
       "source": "smalls",
       "venue": "Smalls Jazz Club",
       "source_type": "Club",
@@ -497,41 +103,41 @@
       "country": "United States",
       "city": "New York",
       "timezone": "America/New_York",
-      "last_verified_at": "2026-11-29T16:56:46.843Z",
-      "stale": true,
+      "last_verified_at": "2026-12-02T05:48:04.741Z",
+      "stale": false,
       "review_method": "automatic"
     },
     {
-      "title": "Burnett Thompson Trio",
-      "start": "2026-11-30T23:00:00.000Z",
+      "title": "Zach Lapidus Trio",
+      "start": "2026-12-02T23:00:00.000Z",
       "end": null,
       "type": "Small ensemble",
       "artists": [
-        "Burnett Thompson / Piano",
-        "Alex Blake / Bass",
-        "Tommy Campbell / Drums"
+        "Zach Lapidus / Piano",
+        "Julian Smith / Bass",
+        "Steven Crammer / Drums"
       ],
       "instruments": [
         "Piano",
         "Bass",
         "Drums"
       ],
-      "program": "Burnett Thompson / Piano · Alex Blake / Bass · Tommy Campbell / Drums",
+      "program": "Zach Lapidus / Piano · Julian Smith / Bass · Steven Crammer / Drums",
       "set": 1,
       "free": true,
       "jazz": true,
       "access": "none",
       "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34342-burnett-thompson-trio/",
+      "event_url": "https://www.smallslive.com/events/34548-zach-lapidus-trio/",
       "stream_url": "https://www.smallslive.com/livestream/",
       "watch_kind": "venue",
       "evidence": {
         "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
         "free_url": "https://www.smallslive.com/livestream/",
         "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34342-burnett-thompson-trio/"
+        "stream_url": "https://www.smallslive.com/events/34548-zach-lapidus-trio/"
       },
-      "id": "mezzrow-668896f9669a6f566040",
+      "id": "mezzrow-6f838dcb0e1e45caf532",
       "source": "mezzrow",
       "venue": "Mezzrow",
       "source_type": "Club",
@@ -539,43 +145,42 @@
       "country": "United States",
       "city": "New York",
       "timezone": "America/New_York",
-      "last_verified_at": "2026-11-29T16:56:46.843Z",
-      "stale": true,
+      "last_verified_at": "2026-12-02T05:48:04.741Z",
+      "stale": false,
       "review_method": "automatic"
     },
     {
-      "title": "Joe Farnsworth Quartet",
-      "start": "2026-11-30T23:00:00.000Z",
+      "title": "Rodney Jones / Didier Conchon Quartet",
+      "start": "2026-12-02T23:00:00.000Z",
       "end": null,
       "type": "Small ensemble",
       "artists": [
-        "Joe Farnsworth / Drums",
-        "Jeremy Pelt / Trumpet",
-        "Emmet Cohen / Piano",
-        "Yasushi Nakamura / Bass"
+        "Rodney Jones / Guitar",
+        "Didier Conchon / Guitar",
+        "Lonnie Plaxico / Bass",
+        "Connor Parks / Drums"
       ],
       "instruments": [
-        "Drums",
-        "Trumpet",
-        "Piano",
-        "Bass"
+        "Guitar",
+        "Bass",
+        "Drums"
       ],
-      "program": "Joe Farnsworth / Drums · Jeremy Pelt / Trumpet · Emmet Cohen / Piano · Yasushi Nakamura / Bass",
+      "program": "Rodney Jones / Guitar · Didier Conchon / Guitar · Lonnie Plaxico / Bass · Connor Parks / Drums",
       "set": 1,
       "free": true,
       "jazz": true,
       "access": "none",
       "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34444-joe-farnsworth-quartet/",
+      "event_url": "https://www.smallslive.com/events/34642-rodney-jones-didier-conchon-quartet/",
       "stream_url": "https://www.smallslive.com/livestream/",
       "watch_kind": "venue",
       "evidence": {
         "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
         "free_url": "https://www.smallslive.com/livestream/",
         "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34444-joe-farnsworth-quartet/"
+        "stream_url": "https://www.smallslive.com/events/34642-rodney-jones-didier-conchon-quartet/"
       },
-      "id": "smalls-a322eba21327420cfcae",
+      "id": "smalls-faa9f3cd8a6b02115962",
       "source": "smalls",
       "venue": "Smalls Jazz Club",
       "source_type": "Club",
@@ -583,41 +188,41 @@
       "country": "United States",
       "city": "New York",
       "timezone": "America/New_York",
-      "last_verified_at": "2026-11-29T16:56:46.843Z",
-      "stale": true,
+      "last_verified_at": "2026-12-02T05:48:04.741Z",
+      "stale": false,
       "review_method": "automatic"
     },
     {
-      "title": "Burnett Thompson Trio",
-      "start": "2026-12-01T00:30:00.000Z",
+      "title": "Zach Lapidus Trio",
+      "start": "2026-12-03T00:30:00.000Z",
       "end": null,
       "type": "Small ensemble",
       "artists": [
-        "Burnett Thompson / Piano",
-        "Alex Blake / Bass",
-        "Tommy Campbell / Drums"
+        "Zach Lapidus / Piano",
+        "Julian Smith / Bass",
+        "Steven Crammer / Drums"
       ],
       "instruments": [
         "Piano",
         "Bass",
         "Drums"
       ],
-      "program": "Burnett Thompson / Piano · Alex Blake / Bass · Tommy Campbell / Drums",
+      "program": "Zach Lapidus / Piano · Julian Smith / Bass · Steven Crammer / Drums",
       "set": 2,
       "free": true,
       "jazz": true,
       "access": "none",
       "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34342-burnett-thompson-trio/",
+      "event_url": "https://www.smallslive.com/events/34548-zach-lapidus-trio/",
       "stream_url": "https://www.smallslive.com/livestream/",
       "watch_kind": "venue",
       "evidence": {
         "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
         "free_url": "https://www.smallslive.com/livestream/",
         "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34342-burnett-thompson-trio/"
+        "stream_url": "https://www.smallslive.com/events/34548-zach-lapidus-trio/"
       },
-      "id": "mezzrow-9b00297a35d926260c30",
+      "id": "mezzrow-aaca3fbfaf86d0586c94",
       "source": "mezzrow",
       "venue": "Mezzrow",
       "source_type": "Club",
@@ -625,43 +230,42 @@
       "country": "United States",
       "city": "New York",
       "timezone": "America/New_York",
-      "last_verified_at": "2026-11-29T16:56:46.843Z",
-      "stale": true,
+      "last_verified_at": "2026-12-02T05:48:04.741Z",
+      "stale": false,
       "review_method": "automatic"
     },
     {
-      "title": "Joe Farnsworth Quartet",
-      "start": "2026-12-01T00:30:00.000Z",
+      "title": "Rodney Jones / Didier Conchon Quartet",
+      "start": "2026-12-03T00:30:00.000Z",
       "end": null,
       "type": "Small ensemble",
       "artists": [
-        "Joe Farnsworth / Drums",
-        "Jeremy Pelt / Trumpet",
-        "Emmet Cohen / Piano",
-        "Yasushi Nakamura / Bass"
+        "Rodney Jones / Guitar",
+        "Didier Conchon / Guitar",
+        "Lonnie Plaxico / Bass",
+        "Connor Parks / Drums"
       ],
       "instruments": [
-        "Drums",
-        "Trumpet",
-        "Piano",
-        "Bass"
+        "Guitar",
+        "Bass",
+        "Drums"
       ],
-      "program": "Joe Farnsworth / Drums · Jeremy Pelt / Trumpet · Emmet Cohen / Piano · Yasushi Nakamura / Bass",
+      "program": "Rodney Jones / Guitar · Didier Conchon / Guitar · Lonnie Plaxico / Bass · Connor Parks / Drums",
       "set": 2,
       "free": true,
       "jazz": true,
       "access": "none",
       "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34444-joe-farnsworth-quartet/",
+      "event_url": "https://www.smallslive.com/events/34642-rodney-jones-didier-conchon-quartet/",
       "stream_url": "https://www.smallslive.com/livestream/",
       "watch_kind": "venue",
       "evidence": {
         "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
         "free_url": "https://www.smallslive.com/livestream/",
         "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34444-joe-farnsworth-quartet/"
+        "stream_url": "https://www.smallslive.com/events/34642-rodney-jones-didier-conchon-quartet/"
       },
-      "id": "smalls-b8536e2ae6750ad528db",
+      "id": "smalls-81e276c9f895f3468433",
       "source": "smalls",
       "venue": "Smalls Jazz Club",
       "source_type": "Club",
@@ -669,41 +273,41 @@
       "country": "United States",
       "city": "New York",
       "timezone": "America/New_York",
-      "last_verified_at": "2026-11-29T16:56:46.843Z",
-      "stale": true,
+      "last_verified_at": "2026-12-02T05:48:04.741Z",
+      "stale": false,
       "review_method": "automatic"
     },
     {
-      "title": "Steve Ash Trio",
-      "start": "2026-12-01T02:00:00.000Z",
+      "title": "Felix Moseholm Trio",
+      "start": "2026-12-03T02:00:00.000Z",
       "end": null,
       "type": "Small ensemble",
       "artists": [
-        "Steve Ash / Piano",
-        "David Wong / Bass",
-        "Peter Van Nostrand / Drums"
+        "Felix Moseholm / Bass",
+        "Zoe Obadia / Alto Sax",
+        "Billy Drummond / Drums"
       ],
       "instruments": [
-        "Piano",
         "Bass",
+        "Alto Sax",
         "Drums"
       ],
-      "program": "Steve Ash / Piano · David Wong / Bass · Peter Van Nostrand / Drums",
+      "program": "Felix Moseholm / Bass · Zoe Obadia / Alto Sax · Billy Drummond / Drums",
       "set": 1,
       "free": true,
       "jazz": true,
       "access": "none",
       "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34343-steve-ash-trio/",
+      "event_url": "https://www.smallslive.com/events/34549-felix-moseholm-trio/",
       "stream_url": "https://www.smallslive.com/livestream/",
       "watch_kind": "venue",
       "evidence": {
         "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
         "free_url": "https://www.smallslive.com/livestream/",
         "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34343-steve-ash-trio/"
+        "stream_url": "https://www.smallslive.com/events/34549-felix-moseholm-trio/"
       },
-      "id": "mezzrow-620dd960a46e359e8c8d",
+      "id": "mezzrow-5660f47bc761f441ca7f",
       "source": "mezzrow",
       "venue": "Mezzrow",
       "source_type": "Club",
@@ -711,41 +315,44 @@
       "country": "United States",
       "city": "New York",
       "timezone": "America/New_York",
-      "last_verified_at": "2026-11-29T16:56:46.843Z",
-      "stale": true,
+      "last_verified_at": "2026-12-02T05:48:04.741Z",
+      "stale": false,
       "review_method": "automatic"
     },
     {
-      "title": "Dan Weiss Trio",
-      "start": "2026-12-01T02:00:00.000Z",
+      "title": "Kyle Nasser Quintet",
+      "start": "2026-12-03T02:00:00.000Z",
       "end": null,
       "type": "Small ensemble",
       "artists": [
-        "Dan Weiss / Drums",
-        "Jacob Sacks / Piano",
-        "Chris Tordini / Bass"
+        "Kyle Nasser / Tenor Sax",
+        "Rich Perry / Tenor Sax",
+        "Leo Genovese / Piano",
+        "Pablo Menares / Bass",
+        "Colin Stranahan / Drums"
       ],
       "instruments": [
-        "Drums",
+        "Tenor Sax",
         "Piano",
-        "Bass"
+        "Bass",
+        "Drums"
       ],
-      "program": "Dan Weiss / Drums · Jacob Sacks / Piano · Chris Tordini / Bass",
+      "program": "Kyle Nasser / Tenor Sax · Rich Perry / Tenor Sax · Leo Genovese / Piano · Pablo Menares / Bass · Colin Stranahan / Drums",
       "set": 1,
       "free": true,
       "jazz": true,
       "access": "none",
       "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34445-dan-weiss-trio/",
+      "event_url": "https://www.smallslive.com/events/34532-kyle-nasser-quintet/",
       "stream_url": "https://www.smallslive.com/livestream/",
       "watch_kind": "venue",
       "evidence": {
         "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
         "free_url": "https://www.smallslive.com/livestream/",
         "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34445-dan-weiss-trio/"
+        "stream_url": "https://www.smallslive.com/events/34532-kyle-nasser-quintet/"
       },
-      "id": "smalls-cc4278b93aa67ae386b6",
+      "id": "smalls-1c02cf902a2a134d32f2",
       "source": "smalls",
       "venue": "Smalls Jazz Club",
       "source_type": "Club",
@@ -753,41 +360,41 @@
       "country": "United States",
       "city": "New York",
       "timezone": "America/New_York",
-      "last_verified_at": "2026-11-29T16:56:46.843Z",
-      "stale": true,
+      "last_verified_at": "2026-12-02T05:48:04.741Z",
+      "stale": false,
       "review_method": "automatic"
     },
     {
-      "title": "Steve Ash Trio",
-      "start": "2026-12-01T03:30:00.000Z",
+      "title": "Felix Moseholm Trio",
+      "start": "2026-12-03T03:30:00.000Z",
       "end": null,
       "type": "Small ensemble",
       "artists": [
-        "Steve Ash / Piano",
-        "David Wong / Bass",
-        "Peter Van Nostrand / Drums"
+        "Felix Moseholm / Bass",
+        "Zoe Obadia / Alto Sax",
+        "Billy Drummond / Drums"
       ],
       "instruments": [
-        "Piano",
         "Bass",
+        "Alto Sax",
         "Drums"
       ],
-      "program": "Steve Ash / Piano · David Wong / Bass · Peter Van Nostrand / Drums",
+      "program": "Felix Moseholm / Bass · Zoe Obadia / Alto Sax · Billy Drummond / Drums",
       "set": 2,
       "free": true,
       "jazz": true,
       "access": "none",
       "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34343-steve-ash-trio/",
+      "event_url": "https://www.smallslive.com/events/34549-felix-moseholm-trio/",
       "stream_url": "https://www.smallslive.com/livestream/",
       "watch_kind": "venue",
       "evidence": {
         "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
         "free_url": "https://www.smallslive.com/livestream/",
         "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34343-steve-ash-trio/"
+        "stream_url": "https://www.smallslive.com/events/34549-felix-moseholm-trio/"
       },
-      "id": "mezzrow-0e71317293f8e3e73f80",
+      "id": "mezzrow-499be431fbd6106bb9b8",
       "source": "mezzrow",
       "venue": "Mezzrow",
       "source_type": "Club",
@@ -795,41 +402,44 @@
       "country": "United States",
       "city": "New York",
       "timezone": "America/New_York",
-      "last_verified_at": "2026-11-29T16:56:46.843Z",
-      "stale": true,
+      "last_verified_at": "2026-12-02T05:48:04.741Z",
+      "stale": false,
       "review_method": "automatic"
     },
     {
-      "title": "Dan Weiss Trio",
-      "start": "2026-12-01T03:30:00.000Z",
+      "title": "Kyle Nasser Quintet",
+      "start": "2026-12-03T03:30:00.000Z",
       "end": null,
       "type": "Small ensemble",
       "artists": [
-        "Dan Weiss / Drums",
-        "Jacob Sacks / Piano",
-        "Chris Tordini / Bass"
+        "Kyle Nasser / Tenor Sax",
+        "Rich Perry / Tenor Sax",
+        "Leo Genovese / Piano",
+        "Pablo Menares / Bass",
+        "Colin Stranahan / Drums"
       ],
       "instruments": [
-        "Drums",
+        "Tenor Sax",
         "Piano",
-        "Bass"
+        "Bass",
+        "Drums"
       ],
-      "program": "Dan Weiss / Drums · Jacob Sacks / Piano · Chris Tordini / Bass",
+      "program": "Kyle Nasser / Tenor Sax · Rich Perry / Tenor Sax · Leo Genovese / Piano · Pablo Menares / Bass · Colin Stranahan / Drums",
       "set": 2,
       "free": true,
       "jazz": true,
       "access": "none",
       "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34445-dan-weiss-trio/",
+      "event_url": "https://www.smallslive.com/events/34532-kyle-nasser-quintet/",
       "stream_url": "https://www.smallslive.com/livestream/",
       "watch_kind": "venue",
       "evidence": {
         "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
         "free_url": "https://www.smallslive.com/livestream/",
         "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34445-dan-weiss-trio/"
+        "stream_url": "https://www.smallslive.com/events/34532-kyle-nasser-quintet/"
       },
-      "id": "smalls-e035cb85867040457d5e",
+      "id": "smalls-3cc4bb491a5e0d0aca3d",
       "source": "smalls",
       "venue": "Smalls Jazz Club",
       "source_type": "Club",
@@ -837,41 +447,45 @@
       "country": "United States",
       "city": "New York",
       "timezone": "America/New_York",
-      "last_verified_at": "2026-11-29T16:56:46.843Z",
-      "stale": true,
+      "last_verified_at": "2026-12-02T05:48:04.741Z",
+      "stale": false,
       "review_method": "automatic"
     },
     {
-      "title": "Jam Session Hosted By Adam Ray",
-      "start": "2026-12-01T04:55:00.000Z",
-      "end": "2026-12-01T09:00:00.000Z",
+      "title": "Jam Session Hosted By Carlos Abadie’s THE QUINTET",
+      "start": "2026-12-03T04:55:00.000Z",
+      "end": "2026-12-03T09:00:00.000Z",
       "type": "Jam session",
       "artists": [
-        "Adam Ray / Drums",
-        "Rob Schneiderman / Piano",
-        "Tyler Mitchell / Bass"
+        "Carlos Abadie / Trumpet",
+        "Matt Knoegel / Tenor Sax",
+        "Maki Nientao / Piano",
+        "Ahmed McLemore / Bass",
+        "Isaiah Bravo / Drums"
       ],
       "instruments": [
-        "Drums",
+        "Trumpet",
+        "Tenor Sax",
         "Piano",
-        "Bass"
+        "Bass",
+        "Drums"
       ],
-      "program": "Adam Ray / Drums · Rob Schneiderman / Piano · Tyler Mitchell / Bass",
+      "program": "Carlos Abadie / Trumpet · Matt Knoegel / Tenor Sax · Maki Nientao / Piano · Ahmed McLemore / Bass · Isaiah Bravo / Drums",
       "set": null,
       "free": true,
       "jazz": true,
       "access": "none",
       "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34443-jam-session-hosted-by-adam-ray/",
+      "event_url": "https://www.smallslive.com/events/34513-jam-session-hosted-by-carlos-abadies-the-quintet/",
       "stream_url": "https://www.smallslive.com/livestream/",
       "watch_kind": "venue",
       "evidence": {
         "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
         "free_url": "https://www.smallslive.com/livestream/",
         "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34443-jam-session-hosted-by-adam-ray/"
+        "stream_url": "https://www.smallslive.com/events/34513-jam-session-hosted-by-carlos-abadies-the-quintet/"
       },
-      "id": "smalls-d307f48ebee291030672",
+      "id": "smalls-82bc1b20968c70307551",
       "source": "smalls",
       "venue": "Smalls Jazz Club",
       "source_type": "Club",
@@ -879,8 +493,8 @@
       "country": "United States",
       "city": "New York",
       "timezone": "America/New_York",
-      "last_verified_at": "2026-11-29T16:56:46.843Z",
-      "stale": true,
+      "last_verified_at": "2026-12-02T05:48:04.741Z",
+      "stale": false,
       "review_method": "automatic"
     },
     {
@@ -910,7 +524,7 @@
       "country": "United States",
       "city": "Pittsburgh",
       "timezone": "America/New_York",
-      "last_verified_at": "2026-11-30T21:26:48.460Z",
+      "last_verified_at": "2026-12-02T05:48:04.741Z",
       "stale": false,
       "review_method": "automatic"
     },
@@ -941,7 +555,7 @@
       "country": "United States",
       "city": "Pittsburgh",
       "timezone": "America/New_York",
-      "last_verified_at": "2026-11-30T21:26:48.460Z",
+      "last_verified_at": "2026-12-02T05:48:04.741Z",
       "stale": false,
       "review_method": "automatic"
     }
