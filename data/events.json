@@ -1,47 +1,47 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T10:15:57.360Z",
+  "generated_at": "2026-12-04T17:00:27.139Z",
   "lookahead_days": 45,
   "stale_after_days": 14,
   "scope": "Selective free jazz livestreams; source publishing windows vary.",
   "collection": {
-    "requests": 22,
+    "requests": 25,
     "request_limit": 60,
-    "response_bytes": 1519381,
-    "duration_ms": 140627
+    "response_bytes": 1573153,
+    "duration_ms": 170155
   },
   "sources": [
     {
       "source": "smalls",
       "status": "healthy",
-      "count": 5,
-      "last_verified_at": "2026-12-03T10:15:57.360Z",
-      "requests": 9,
-      "duration_ms": 80600
+      "count": 11,
+      "last_verified_at": "2026-12-04T17:00:27.139Z",
+      "requests": 10,
+      "duration_ms": 90293
     },
     {
       "source": "mezzrow",
       "status": "healthy",
-      "count": 4,
-      "last_verified_at": "2026-12-03T10:15:57.360Z",
-      "requests": 4,
-      "duration_ms": 40106
+      "count": 10,
+      "last_verified_at": "2026-12-04T17:00:27.139Z",
+      "requests": 6,
+      "duration_ms": 60114
     },
     {
       "source": "bop-stop",
       "status": "healthy",
       "count": 0,
-      "last_verified_at": "2026-12-03T10:15:57.360Z",
+      "last_verified_at": "2026-12-04T17:00:27.139Z",
       "requests": 7,
-      "duration_ms": 18223
+      "duration_ms": 18146
     },
     {
       "source": "city-of-asylum",
       "status": "healthy",
-      "count": 2,
-      "last_verified_at": "2026-12-03T10:15:57.360Z",
+      "count": 1,
+      "last_verified_at": "2026-12-04T17:00:27.139Z",
       "requests": 2,
-      "duration_ms": 1698
+      "duration_ms": 1602
     },
     {
       "source": "hancock",
@@ -64,153 +64,34 @@
   ],
   "events": [
     {
-      "title": "Silvano Monasterios Trio",
-      "start": "2026-12-03T23:00:00.000Z",
+      "title": "Miguel Zenón & Luis Perdomo",
+      "start": "2026-12-04T23:00:00.000Z",
       "end": null,
       "type": "Small ensemble",
       "artists": [
-        "Silvano Monasterios / Piano",
-        "Raul Reyes / Bass",
-        "Daniel Prim / Drums"
+        "Miguel Zenon / Alto Sax",
+        "Luis Perdomo / Piano"
       ],
       "instruments": [
-        "Piano",
-        "Bass",
-        "Drums"
-      ],
-      "program": "Silvano Monasterios / Piano · Raul Reyes / Bass · Daniel Prim / Drums",
-      "set": 1,
-      "free": true,
-      "jazz": true,
-      "access": "none",
-      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34550-silvano-monasterios-trio/",
-      "stream_url": "https://www.smallslive.com/livestream/",
-      "watch_kind": "venue",
-      "evidence": {
-        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
-        "free_url": "https://www.smallslive.com/livestream/",
-        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34550-silvano-monasterios-trio/"
-      },
-      "id": "mezzrow-24ae1d512839eb0938bc",
-      "source": "mezzrow",
-      "venue": "Mezzrow",
-      "source_type": "Club",
-      "region": "North America",
-      "country": "United States",
-      "city": "New York",
-      "timezone": "America/New_York",
-      "last_verified_at": "2026-12-03T10:15:57.360Z",
-      "stale": false,
-      "review_method": "automatic"
-    },
-    {
-      "title": "Hannah Marks Quartet",
-      "start": "2026-12-03T23:00:00.000Z",
-      "end": null,
-      "type": "Small ensemble",
-      "artists": [
-        "Hannah Marks / Bass",
-        "Nathan Reising / Alto Sax",
-        "Jonathan Paik / Piano",
-        "Steven Crammer / Drums"
-      ],
-      "instruments": [
-        "Bass",
         "Alto Sax",
-        "Piano",
-        "Drums"
+        "Piano"
       ],
-      "program": "Hannah Marks / Bass · Nathan Reising / Alto Sax · Jonathan Paik / Piano · Steven Crammer / Drums",
+      "program": "Miguel Zenon / Alto Sax · Luis Perdomo / Piano",
       "set": 1,
       "free": true,
       "jazz": true,
       "access": "none",
       "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34533-hannah-marks-quartet/",
+      "event_url": "https://www.smallslive.com/events/34554-miguel-zenon-luis-perdomo/",
       "stream_url": "https://www.smallslive.com/livestream/",
       "watch_kind": "venue",
       "evidence": {
         "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
         "free_url": "https://www.smallslive.com/livestream/",
         "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34533-hannah-marks-quartet/"
+        "stream_url": "https://www.smallslive.com/events/34554-miguel-zenon-luis-perdomo/"
       },
-      "id": "smalls-83ed577a652e71ec4ca0",
-      "source": "smalls",
-      "venue": "Smalls Jazz Club",
-      "source_type": "Club",
-      "region": "North America",
-      "country": "United States",
-      "city": "New York",
-      "timezone": "America/New_York",
-      "last_verified_at": "2026-12-03T10:15:57.360Z",
-      "stale": false,
-      "review_method": "automatic"
-    },
-    {
-      "title": "Thursday Night Jazz: Mila Shadel Quartet Plays Jazzy Renditions of Joni Mitchell",
-      "start": "2026-12-04T00:00:00.000Z",
-      "end": "2026-12-04T01:30:00.000Z",
-      "type": "Small ensemble",
-      "program": "Thursday Night Jazz at Alphabet City",
-      "free": true,
-      "jazz": true,
-      "access": "free-registration",
-      "access_note": "Reserve a free livestream ticket. In-person reservations are separate.",
-      "event_url": "https://cityofasylum.org/program/thursday-night-jazz-mila-shadel-quartet-2/",
-      "stream_url": "https://cityofasylum.my.salesforce-sites.com/ticket/#/instances/a0FPa000004KZfFMAW",
-      "watch_kind": "direct",
-      "evidence": {
-        "stream": "The official concert schedule supplies this event’s dated time and a dedicated livestream reservation link.",
-        "free": "That event’s livestream reservation is explicitly labeled free.",
-        "stream_url": "https://cityofasylum.org/programs/category/concert/",
-        "free_url": "https://cityofasylum.org/programs/category/concert/"
-      },
-      "id": "city-of-asylum-7572324b0040b767b0a2",
-      "source": "city-of-asylum",
-      "venue": "City of Asylum · Alphabet City",
-      "source_type": "Venue",
-      "region": "North America",
-      "country": "United States",
-      "city": "Pittsburgh",
-      "timezone": "America/New_York",
-      "last_verified_at": "2026-12-03T10:15:57.360Z",
-      "stale": false,
-      "review_method": "automatic"
-    },
-    {
-      "title": "Silvano Monasterios Trio",
-      "start": "2026-12-04T00:30:00.000Z",
-      "end": null,
-      "type": "Small ensemble",
-      "artists": [
-        "Silvano Monasterios / Piano",
-        "Raul Reyes / Bass",
-        "Daniel Prim / Drums"
-      ],
-      "instruments": [
-        "Piano",
-        "Bass",
-        "Drums"
-      ],
-      "program": "Silvano Monasterios / Piano · Raul Reyes / Bass · Daniel Prim / Drums",
-      "set": 2,
-      "free": true,
-      "jazz": true,
-      "access": "none",
-      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34550-silvano-monasterios-trio/",
-      "stream_url": "https://www.smallslive.com/livestream/",
-      "watch_kind": "venue",
-      "evidence": {
-        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
-        "free_url": "https://www.smallslive.com/livestream/",
-        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34550-silvano-monasterios-trio/"
-      },
-      "id": "mezzrow-9e69e3708f65ee8bbdd7",
+      "id": "mezzrow-ca91342bafd714ec5db0",
       "source": "mezzrow",
       "venue": "Mezzrow",
       "source_type": "Club",
@@ -218,43 +99,45 @@
       "country": "United States",
       "city": "New York",
       "timezone": "America/New_York",
-      "last_verified_at": "2026-12-03T10:15:57.360Z",
+      "last_verified_at": "2026-12-04T17:00:27.139Z",
       "stale": false,
       "review_method": "automatic"
     },
     {
-      "title": "Hannah Marks Quartet",
-      "start": "2026-12-04T00:30:00.000Z",
+      "title": "David Smith Quintet",
+      "start": "2026-12-04T23:00:00.000Z",
       "end": null,
       "type": "Small ensemble",
       "artists": [
-        "Hannah Marks / Bass",
-        "Nathan Reising / Alto Sax",
-        "Jonathan Paik / Piano",
-        "Steven Crammer / Drums"
+        "David Smith / Trumpet",
+        "Dan Pratt / Alto Sax",
+        "Nate Radley / Guitar",
+        "Gary Wang / Bass",
+        "Allan Mednard / Drums"
       ],
       "instruments": [
-        "Bass",
+        "Trumpet",
         "Alto Sax",
-        "Piano",
+        "Guitar",
+        "Bass",
         "Drums"
       ],
-      "program": "Hannah Marks / Bass · Nathan Reising / Alto Sax · Jonathan Paik / Piano · Steven Crammer / Drums",
-      "set": 2,
+      "program": "David Smith / Trumpet · Dan Pratt / Alto Sax · Nate Radley / Guitar · Gary Wang / Bass · Allan Mednard / Drums",
+      "set": 1,
       "free": true,
       "jazz": true,
       "access": "none",
       "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34533-hannah-marks-quartet/",
+      "event_url": "https://www.smallslive.com/events/34535-david-smith-quintet/",
       "stream_url": "https://www.smallslive.com/livestream/",
       "watch_kind": "venue",
       "evidence": {
         "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
         "free_url": "https://www.smallslive.com/livestream/",
         "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34533-hannah-marks-quartet/"
+        "stream_url": "https://www.smallslive.com/events/34535-david-smith-quintet/"
       },
-      "id": "smalls-fb328085bbf072bd583a",
+      "id": "smalls-52199e79f0949d80d244",
       "source": "smalls",
       "venue": "Smalls Jazz Club",
       "source_type": "Club",
@@ -262,41 +145,39 @@
       "country": "United States",
       "city": "New York",
       "timezone": "America/New_York",
-      "last_verified_at": "2026-12-03T10:15:57.360Z",
+      "last_verified_at": "2026-12-04T17:00:27.139Z",
       "stale": false,
       "review_method": "automatic"
     },
     {
-      "title": "Neil Podgurski Trio",
-      "start": "2026-12-04T02:00:00.000Z",
+      "title": "Miguel Zenón & Luis Perdomo",
+      "start": "2026-12-05T00:30:00.000Z",
       "end": null,
       "type": "Small ensemble",
       "artists": [
-        "Neil Podgurski / Piano",
-        "Madison Rast / Bass",
-        "Wayne Smith Jr / Drums"
+        "Miguel Zenon / Alto Sax",
+        "Luis Perdomo / Piano"
       ],
       "instruments": [
-        "Piano",
-        "Bass",
-        "Drums"
+        "Alto Sax",
+        "Piano"
       ],
-      "program": "Neil Podgurski / Piano · Madison Rast / Bass · Wayne Smith Jr / Drums",
-      "set": 1,
+      "program": "Miguel Zenon / Alto Sax · Luis Perdomo / Piano",
+      "set": 2,
       "free": true,
       "jazz": true,
       "access": "none",
       "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34551-neil-podgurski-trio/",
+      "event_url": "https://www.smallslive.com/events/34554-miguel-zenon-luis-perdomo/",
       "stream_url": "https://www.smallslive.com/livestream/",
       "watch_kind": "venue",
       "evidence": {
         "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
         "free_url": "https://www.smallslive.com/livestream/",
         "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34551-neil-podgurski-trio/"
+        "stream_url": "https://www.smallslive.com/events/34554-miguel-zenon-luis-perdomo/"
       },
-      "id": "mezzrow-f112d41c955974990715",
+      "id": "mezzrow-7d2fbafca1fc773f8a49",
       "source": "mezzrow",
       "venue": "Mezzrow",
       "source_type": "Club",
@@ -304,41 +185,45 @@
       "country": "United States",
       "city": "New York",
       "timezone": "America/New_York",
-      "last_verified_at": "2026-12-03T10:15:57.360Z",
+      "last_verified_at": "2026-12-04T17:00:27.139Z",
       "stale": false,
       "review_method": "automatic"
     },
     {
-      "title": "Beatlejazz",
-      "start": "2026-12-04T02:00:00.000Z",
+      "title": "David Smith Quintet",
+      "start": "2026-12-05T00:30:00.000Z",
       "end": null,
       "type": "Small ensemble",
       "artists": [
-        "Brian Melvin / Drums",
-        "David Kikoski / Piano",
-        "Boris Kozlov / Bass"
+        "David Smith / Trumpet",
+        "Dan Pratt / Alto Sax",
+        "Nate Radley / Guitar",
+        "Gary Wang / Bass",
+        "Allan Mednard / Drums"
       ],
       "instruments": [
-        "Drums",
-        "Piano",
-        "Bass"
+        "Trumpet",
+        "Alto Sax",
+        "Guitar",
+        "Bass",
+        "Drums"
       ],
-      "program": "Brian Melvin / Drums · David Kikoski / Piano · Boris Kozlov / Bass",
-      "set": 1,
+      "program": "David Smith / Trumpet · Dan Pratt / Alto Sax · Nate Radley / Guitar · Gary Wang / Bass · Allan Mednard / Drums",
+      "set": 2,
       "free": true,
       "jazz": true,
       "access": "none",
       "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34534-beatlejazz/",
+      "event_url": "https://www.smallslive.com/events/34535-david-smith-quintet/",
       "stream_url": "https://www.smallslive.com/livestream/",
       "watch_kind": "venue",
       "evidence": {
         "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
         "free_url": "https://www.smallslive.com/livestream/",
         "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34534-beatlejazz/"
+        "stream_url": "https://www.smallslive.com/events/34535-david-smith-quintet/"
       },
-      "id": "smalls-124c2f182c4d7e8c9ebf",
+      "id": "smalls-52301a465c2789ab5f8d",
       "source": "smalls",
       "venue": "Smalls Jazz Club",
       "source_type": "Club",
@@ -346,41 +231,41 @@
       "country": "United States",
       "city": "New York",
       "timezone": "America/New_York",
-      "last_verified_at": "2026-12-03T10:15:57.360Z",
+      "last_verified_at": "2026-12-04T17:00:27.139Z",
       "stale": false,
       "review_method": "automatic"
     },
     {
-      "title": "Neil Podgurski Trio",
-      "start": "2026-12-04T03:30:00.000Z",
+      "title": "Bill Cunliffe Trio",
+      "start": "2026-12-05T02:00:00.000Z",
       "end": null,
       "type": "Small ensemble",
       "artists": [
-        "Neil Podgurski / Piano",
-        "Madison Rast / Bass",
-        "Wayne Smith Jr / Drums"
+        "Bill Cunliffe / Piano",
+        "Martin Wind / Bass",
+        "Tim Horner / Drums"
       ],
       "instruments": [
         "Piano",
         "Bass",
         "Drums"
       ],
-      "program": "Neil Podgurski / Piano · Madison Rast / Bass · Wayne Smith Jr / Drums",
-      "set": 2,
+      "program": "Bill Cunliffe / Piano · Martin Wind / Bass · Tim Horner / Drums",
+      "set": 1,
       "free": true,
       "jazz": true,
       "access": "none",
       "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34551-neil-podgurski-trio/",
+      "event_url": "https://www.smallslive.com/events/34552-bill-cunliffe-trio/",
       "stream_url": "https://www.smallslive.com/livestream/",
       "watch_kind": "venue",
       "evidence": {
         "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
         "free_url": "https://www.smallslive.com/livestream/",
         "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34551-neil-podgurski-trio/"
+        "stream_url": "https://www.smallslive.com/events/34552-bill-cunliffe-trio/"
       },
-      "id": "mezzrow-cefe9ba1150696084a33",
+      "id": "mezzrow-1c1e23c7fe451cd87226",
       "source": "mezzrow",
       "venue": "Mezzrow",
       "source_type": "Club",
@@ -388,41 +273,43 @@
       "country": "United States",
       "city": "New York",
       "timezone": "America/New_York",
-      "last_verified_at": "2026-12-03T10:15:57.360Z",
+      "last_verified_at": "2026-12-04T17:00:27.139Z",
       "stale": false,
       "review_method": "automatic"
     },
     {
-      "title": "Beatlejazz",
-      "start": "2026-12-04T03:30:00.000Z",
+      "title": "John Hebert Quartet",
+      "start": "2026-12-05T02:00:00.000Z",
       "end": null,
       "type": "Small ensemble",
       "artists": [
-        "Brian Melvin / Drums",
-        "David Kikoski / Piano",
-        "Boris Kozlov / Bass"
+        "John Hebert / Bass",
+        "Neta Raanan / Tenor Sax",
+        "Angelica Sanchez / Piano",
+        "Nasheet Waits / Drums"
       ],
       "instruments": [
-        "Drums",
+        "Bass",
+        "Tenor Sax",
         "Piano",
-        "Bass"
+        "Drums"
       ],
-      "program": "Brian Melvin / Drums · David Kikoski / Piano · Boris Kozlov / Bass",
-      "set": 2,
+      "program": "John Hebert / Bass · Neta Raanan / Tenor Sax · Angelica Sanchez / Piano · Nasheet Waits / Drums",
+      "set": 1,
       "free": true,
       "jazz": true,
       "access": "none",
       "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34534-beatlejazz/",
+      "event_url": "https://www.smallslive.com/events/34598-john-hebert-quartet/",
       "stream_url": "https://www.smallslive.com/livestream/",
       "watch_kind": "venue",
       "evidence": {
         "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
         "free_url": "https://www.smallslive.com/livestream/",
         "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34534-beatlejazz/"
+        "stream_url": "https://www.smallslive.com/events/34598-john-hebert-quartet/"
       },
-      "id": "smalls-517d57259ef22d22f0d7",
+      "id": "smalls-552a1f2b8eaf74df5954",
       "source": "smalls",
       "venue": "Smalls Jazz Club",
       "source_type": "Club",
@@ -430,43 +317,167 @@
       "country": "United States",
       "city": "New York",
       "timezone": "America/New_York",
-      "last_verified_at": "2026-12-03T10:15:57.360Z",
+      "last_verified_at": "2026-12-04T17:00:27.139Z",
       "stale": false,
       "review_method": "automatic"
     },
     {
-      "title": "Ben Barnett Quartet",
-      "start": "2026-12-04T04:55:00.000Z",
-      "end": "2026-12-04T09:00:00.000Z",
+      "title": "Bill Cunliffe Trio",
+      "start": "2026-12-05T03:30:00.000Z",
+      "end": null,
       "type": "Small ensemble",
       "artists": [
-        "Ben Barnett / Trombone",
-        "Ray Gallon / Piano",
-        "Clovis Nicolas / Bass",
-        "Christopher Latona / Drums"
+        "Bill Cunliffe / Piano",
+        "Martin Wind / Bass",
+        "Tim Horner / Drums"
       ],
       "instruments": [
-        "Trombone",
         "Piano",
         "Bass",
         "Drums"
       ],
-      "program": "Ben Barnett / Trombone · Ray Gallon / Piano · Clovis Nicolas / Bass · Christopher Latona / Drums",
+      "program": "Bill Cunliffe / Piano · Martin Wind / Bass · Tim Horner / Drums",
+      "set": 2,
+      "free": true,
+      "jazz": true,
+      "access": "none",
+      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
+      "event_url": "https://www.smallslive.com/events/34552-bill-cunliffe-trio/",
+      "stream_url": "https://www.smallslive.com/livestream/",
+      "watch_kind": "venue",
+      "evidence": {
+        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
+        "free_url": "https://www.smallslive.com/livestream/",
+        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
+        "stream_url": "https://www.smallslive.com/events/34552-bill-cunliffe-trio/"
+      },
+      "id": "mezzrow-7f80553939198d76d611",
+      "source": "mezzrow",
+      "venue": "Mezzrow",
+      "source_type": "Club",
+      "region": "North America",
+      "country": "United States",
+      "city": "New York",
+      "timezone": "America/New_York",
+      "last_verified_at": "2026-12-04T17:00:27.139Z",
+      "stale": false,
+      "review_method": "automatic"
+    },
+    {
+      "title": "John Hebert Quartet",
+      "start": "2026-12-05T03:30:00.000Z",
+      "end": null,
+      "type": "Small ensemble",
+      "artists": [
+        "John Hebert / Bass",
+        "Neta Raanan / Tenor Sax",
+        "Angelica Sanchez / Piano",
+        "Nasheet Waits / Drums"
+      ],
+      "instruments": [
+        "Bass",
+        "Tenor Sax",
+        "Piano",
+        "Drums"
+      ],
+      "program": "John Hebert / Bass · Neta Raanan / Tenor Sax · Angelica Sanchez / Piano · Nasheet Waits / Drums",
+      "set": 2,
+      "free": true,
+      "jazz": true,
+      "access": "none",
+      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
+      "event_url": "https://www.smallslive.com/events/34598-john-hebert-quartet/",
+      "stream_url": "https://www.smallslive.com/livestream/",
+      "watch_kind": "venue",
+      "evidence": {
+        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
+        "free_url": "https://www.smallslive.com/livestream/",
+        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
+        "stream_url": "https://www.smallslive.com/events/34598-john-hebert-quartet/"
+      },
+      "id": "smalls-d66c9645646d4a92f5b1",
+      "source": "smalls",
+      "venue": "Smalls Jazz Club",
+      "source_type": "Club",
+      "region": "North America",
+      "country": "United States",
+      "city": "New York",
+      "timezone": "America/New_York",
+      "last_verified_at": "2026-12-04T17:00:27.139Z",
+      "stale": false,
+      "review_method": "automatic"
+    },
+    {
+      "title": "Solo Piano With William Hill III",
+      "start": "2026-12-05T04:55:00.000Z",
+      "end": "2026-12-05T06:00:00.000Z",
+      "type": "Small ensemble",
+      "artists": [
+        "William Hill III / Piano"
+      ],
+      "instruments": [
+        "Piano"
+      ],
+      "program": "William Hill III / Piano",
       "set": null,
       "free": true,
       "jazz": true,
       "access": "none",
       "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34527-ben-barnett-quartet/",
+      "event_url": "https://www.smallslive.com/events/34683-solo-piano-with-william-hill-iii/",
       "stream_url": "https://www.smallslive.com/livestream/",
       "watch_kind": "venue",
       "evidence": {
         "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
         "free_url": "https://www.smallslive.com/livestream/",
         "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34527-ben-barnett-quartet/"
+        "stream_url": "https://www.smallslive.com/events/34683-solo-piano-with-william-hill-iii/"
       },
-      "id": "smalls-40afa564d4853839c781",
+      "id": "mezzrow-cebd2c13436f4b00a6bb",
+      "source": "mezzrow",
+      "venue": "Mezzrow",
+      "source_type": "Club",
+      "region": "North America",
+      "country": "United States",
+      "city": "New York",
+      "timezone": "America/New_York",
+      "last_verified_at": "2026-12-04T17:00:27.139Z",
+      "stale": false,
+      "review_method": "automatic"
+    },
+    {
+      "title": "Matt Martinez Quartet",
+      "start": "2026-12-05T04:55:00.000Z",
+      "end": "2026-12-05T09:00:00.000Z",
+      "type": "Small ensemble",
+      "artists": [
+        "Matt Martinez / Alto Sax",
+        "Maki Nientao / Piano",
+        "Dan Finn / Bass",
+        "Gary Kerkezou / Drums"
+      ],
+      "instruments": [
+        "Alto Sax",
+        "Piano",
+        "Bass",
+        "Drums"
+      ],
+      "program": "Matt Martinez / Alto Sax · Maki Nientao / Piano · Dan Finn / Bass · Gary Kerkezou / Drums",
+      "set": null,
+      "free": true,
+      "jazz": true,
+      "access": "none",
+      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
+      "event_url": "https://www.smallslive.com/events/34666-matt-martinez-quartet/",
+      "stream_url": "https://www.smallslive.com/livestream/",
+      "watch_kind": "venue",
+      "evidence": {
+        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
+        "free_url": "https://www.smallslive.com/livestream/",
+        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
+        "stream_url": "https://www.smallslive.com/events/34666-matt-martinez-quartet/"
+      },
+      "id": "smalls-9508c384d145bfe52a9d",
       "source": "smalls",
       "venue": "Smalls Jazz Club",
       "source_type": "Club",
@@ -474,7 +485,477 @@
       "country": "United States",
       "city": "New York",
       "timezone": "America/New_York",
-      "last_verified_at": "2026-12-03T10:15:57.360Z",
+      "last_verified_at": "2026-12-04T17:00:27.139Z",
+      "stale": false,
+      "review_method": "automatic"
+    },
+    {
+      "title": "Smalls Afternoon Jam Session Hosted by Tyler Mitchell",
+      "start": "2026-12-05T19:00:00.000Z",
+      "end": "2026-12-05T22:15:00.000Z",
+      "type": "Jam session",
+      "artists": [
+        "Tyler Mitchell / Bass",
+        "Nicoletta Manzini / Alto Sax",
+        "Ilya Lushtak / Guitar",
+        "Adam Ray / Drums"
+      ],
+      "instruments": [
+        "Bass",
+        "Alto Sax",
+        "Guitar",
+        "Drums"
+      ],
+      "program": "Tyler Mitchell / Bass · Nicoletta Manzini / Alto Sax · Ilya Lushtak / Guitar · Adam Ray / Drums",
+      "set": null,
+      "free": true,
+      "jazz": true,
+      "access": "none",
+      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
+      "event_url": "https://www.smallslive.com/events/34999-smalls-afternoon-jam-session-hosted-by-tyler-mitchell/",
+      "stream_url": "https://www.smallslive.com/livestream/",
+      "watch_kind": "venue",
+      "evidence": {
+        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
+        "free_url": "https://www.smallslive.com/livestream/",
+        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
+        "stream_url": "https://www.smallslive.com/events/34999-smalls-afternoon-jam-session-hosted-by-tyler-mitchell/"
+      },
+      "id": "smalls-a416433f7766ecd6d705",
+      "source": "smalls",
+      "venue": "Smalls Jazz Club",
+      "source_type": "Club",
+      "region": "North America",
+      "country": "United States",
+      "city": "New York",
+      "timezone": "America/New_York",
+      "last_verified_at": "2026-12-04T17:00:27.139Z",
+      "stale": false,
+      "review_method": "automatic"
+    },
+    {
+      "title": "Miguel Zenón & Luis Perdomo",
+      "start": "2026-12-05T23:00:00.000Z",
+      "end": null,
+      "type": "Small ensemble",
+      "artists": [
+        "Miguel Zenon / Alto Sax",
+        "Luis Perdomo / Piano"
+      ],
+      "instruments": [
+        "Alto Sax",
+        "Piano"
+      ],
+      "program": "Miguel Zenon / Alto Sax · Luis Perdomo / Piano",
+      "set": 1,
+      "free": true,
+      "jazz": true,
+      "access": "none",
+      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
+      "event_url": "https://www.smallslive.com/events/34555-miguel-zenon-luis-perdomo/",
+      "stream_url": "https://www.smallslive.com/livestream/",
+      "watch_kind": "venue",
+      "evidence": {
+        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
+        "free_url": "https://www.smallslive.com/livestream/",
+        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
+        "stream_url": "https://www.smallslive.com/events/34555-miguel-zenon-luis-perdomo/"
+      },
+      "id": "mezzrow-3992a7b53e3dfaa4bf16",
+      "source": "mezzrow",
+      "venue": "Mezzrow",
+      "source_type": "Club",
+      "region": "North America",
+      "country": "United States",
+      "city": "New York",
+      "timezone": "America/New_York",
+      "last_verified_at": "2026-12-04T17:00:27.139Z",
+      "stale": false,
+      "review_method": "automatic"
+    },
+    {
+      "title": "David Smith Quintet",
+      "start": "2026-12-05T23:00:00.000Z",
+      "end": null,
+      "type": "Small ensemble",
+      "artists": [
+        "David Smith / Trumpet",
+        "Dan Pratt / Alto Sax",
+        "Nate Radley / Guitar",
+        "Gary Wang / Bass",
+        "Allan Mednard / Drums"
+      ],
+      "instruments": [
+        "Trumpet",
+        "Alto Sax",
+        "Guitar",
+        "Bass",
+        "Drums"
+      ],
+      "program": "David Smith / Trumpet · Dan Pratt / Alto Sax · Nate Radley / Guitar · Gary Wang / Bass · Allan Mednard / Drums",
+      "set": 1,
+      "free": true,
+      "jazz": true,
+      "access": "none",
+      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
+      "event_url": "https://www.smallslive.com/events/34536-david-smith-quintet/",
+      "stream_url": "https://www.smallslive.com/livestream/",
+      "watch_kind": "venue",
+      "evidence": {
+        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
+        "free_url": "https://www.smallslive.com/livestream/",
+        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
+        "stream_url": "https://www.smallslive.com/events/34536-david-smith-quintet/"
+      },
+      "id": "smalls-502b71dcc662d6134db9",
+      "source": "smalls",
+      "venue": "Smalls Jazz Club",
+      "source_type": "Club",
+      "region": "North America",
+      "country": "United States",
+      "city": "New York",
+      "timezone": "America/New_York",
+      "last_verified_at": "2026-12-04T17:00:27.139Z",
+      "stale": false,
+      "review_method": "automatic"
+    },
+    {
+      "title": "Miguel Zenón & Luis Perdomo",
+      "start": "2026-12-06T00:30:00.000Z",
+      "end": null,
+      "type": "Small ensemble",
+      "artists": [
+        "Miguel Zenon / Alto Sax",
+        "Luis Perdomo / Piano"
+      ],
+      "instruments": [
+        "Alto Sax",
+        "Piano"
+      ],
+      "program": "Miguel Zenon / Alto Sax · Luis Perdomo / Piano",
+      "set": 2,
+      "free": true,
+      "jazz": true,
+      "access": "none",
+      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
+      "event_url": "https://www.smallslive.com/events/34555-miguel-zenon-luis-perdomo/",
+      "stream_url": "https://www.smallslive.com/livestream/",
+      "watch_kind": "venue",
+      "evidence": {
+        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
+        "free_url": "https://www.smallslive.com/livestream/",
+        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
+        "stream_url": "https://www.smallslive.com/events/34555-miguel-zenon-luis-perdomo/"
+      },
+      "id": "mezzrow-5801a8736ecdd705cd3a",
+      "source": "mezzrow",
+      "venue": "Mezzrow",
+      "source_type": "Club",
+      "region": "North America",
+      "country": "United States",
+      "city": "New York",
+      "timezone": "America/New_York",
+      "last_verified_at": "2026-12-04T17:00:27.139Z",
+      "stale": false,
+      "review_method": "automatic"
+    },
+    {
+      "title": "David Smith Quintet",
+      "start": "2026-12-06T00:30:00.000Z",
+      "end": null,
+      "type": "Small ensemble",
+      "artists": [
+        "David Smith / Trumpet",
+        "Dan Pratt / Alto Sax",
+        "Nate Radley / Guitar",
+        "Gary Wang / Bass",
+        "Allan Mednard / Drums"
+      ],
+      "instruments": [
+        "Trumpet",
+        "Alto Sax",
+        "Guitar",
+        "Bass",
+        "Drums"
+      ],
+      "program": "David Smith / Trumpet · Dan Pratt / Alto Sax · Nate Radley / Guitar · Gary Wang / Bass · Allan Mednard / Drums",
+      "set": 2,
+      "free": true,
+      "jazz": true,
+      "access": "none",
+      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
+      "event_url": "https://www.smallslive.com/events/34536-david-smith-quintet/",
+      "stream_url": "https://www.smallslive.com/livestream/",
+      "watch_kind": "venue",
+      "evidence": {
+        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
+        "free_url": "https://www.smallslive.com/livestream/",
+        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
+        "stream_url": "https://www.smallslive.com/events/34536-david-smith-quintet/"
+      },
+      "id": "smalls-62da4b3365966113051c",
+      "source": "smalls",
+      "venue": "Smalls Jazz Club",
+      "source_type": "Club",
+      "region": "North America",
+      "country": "United States",
+      "city": "New York",
+      "timezone": "America/New_York",
+      "last_verified_at": "2026-12-04T17:00:27.139Z",
+      "stale": false,
+      "review_method": "automatic"
+    },
+    {
+      "title": "Bill Cunliffe Trio",
+      "start": "2026-12-06T02:00:00.000Z",
+      "end": null,
+      "type": "Small ensemble",
+      "artists": [
+        "Bill Cunliffe / Piano",
+        "Martin Wind / Bass",
+        "Tim Horner / Drums"
+      ],
+      "instruments": [
+        "Piano",
+        "Bass",
+        "Drums"
+      ],
+      "program": "Bill Cunliffe / Piano · Martin Wind / Bass · Tim Horner / Drums",
+      "set": 1,
+      "free": true,
+      "jazz": true,
+      "access": "none",
+      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
+      "event_url": "https://www.smallslive.com/events/34553-bill-cunliffe-trio/",
+      "stream_url": "https://www.smallslive.com/livestream/",
+      "watch_kind": "venue",
+      "evidence": {
+        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
+        "free_url": "https://www.smallslive.com/livestream/",
+        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
+        "stream_url": "https://www.smallslive.com/events/34553-bill-cunliffe-trio/"
+      },
+      "id": "mezzrow-7f73e3da2724f71abe11",
+      "source": "mezzrow",
+      "venue": "Mezzrow",
+      "source_type": "Club",
+      "region": "North America",
+      "country": "United States",
+      "city": "New York",
+      "timezone": "America/New_York",
+      "last_verified_at": "2026-12-04T17:00:27.139Z",
+      "stale": false,
+      "review_method": "automatic"
+    },
+    {
+      "title": "John Hebert Quartet",
+      "start": "2026-12-06T02:00:00.000Z",
+      "end": null,
+      "type": "Small ensemble",
+      "artists": [
+        "John Hebert / Bass",
+        "Neta Raanan / Tenor Sax",
+        "Angelica Sanchez / Piano",
+        "Nasheet Waits / Drums"
+      ],
+      "instruments": [
+        "Bass",
+        "Tenor Sax",
+        "Piano",
+        "Drums"
+      ],
+      "program": "John Hebert / Bass · Neta Raanan / Tenor Sax · Angelica Sanchez / Piano · Nasheet Waits / Drums",
+      "set": 1,
+      "free": true,
+      "jazz": true,
+      "access": "none",
+      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
+      "event_url": "https://www.smallslive.com/events/34599-john-hebert-quartet/",
+      "stream_url": "https://www.smallslive.com/livestream/",
+      "watch_kind": "venue",
+      "evidence": {
+        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
+        "free_url": "https://www.smallslive.com/livestream/",
+        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
+        "stream_url": "https://www.smallslive.com/events/34599-john-hebert-quartet/"
+      },
+      "id": "smalls-ad141ea63ae0e7ebfe61",
+      "source": "smalls",
+      "venue": "Smalls Jazz Club",
+      "source_type": "Club",
+      "region": "North America",
+      "country": "United States",
+      "city": "New York",
+      "timezone": "America/New_York",
+      "last_verified_at": "2026-12-04T17:00:27.139Z",
+      "stale": false,
+      "review_method": "automatic"
+    },
+    {
+      "title": "Bill Cunliffe Trio",
+      "start": "2026-12-06T03:30:00.000Z",
+      "end": null,
+      "type": "Small ensemble",
+      "artists": [
+        "Bill Cunliffe / Piano",
+        "Martin Wind / Bass",
+        "Tim Horner / Drums"
+      ],
+      "instruments": [
+        "Piano",
+        "Bass",
+        "Drums"
+      ],
+      "program": "Bill Cunliffe / Piano · Martin Wind / Bass · Tim Horner / Drums",
+      "set": 2,
+      "free": true,
+      "jazz": true,
+      "access": "none",
+      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
+      "event_url": "https://www.smallslive.com/events/34553-bill-cunliffe-trio/",
+      "stream_url": "https://www.smallslive.com/livestream/",
+      "watch_kind": "venue",
+      "evidence": {
+        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
+        "free_url": "https://www.smallslive.com/livestream/",
+        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
+        "stream_url": "https://www.smallslive.com/events/34553-bill-cunliffe-trio/"
+      },
+      "id": "mezzrow-ab5f571b4630f3cbea54",
+      "source": "mezzrow",
+      "venue": "Mezzrow",
+      "source_type": "Club",
+      "region": "North America",
+      "country": "United States",
+      "city": "New York",
+      "timezone": "America/New_York",
+      "last_verified_at": "2026-12-04T17:00:27.139Z",
+      "stale": false,
+      "review_method": "automatic"
+    },
+    {
+      "title": "John Hebert Quartet",
+      "start": "2026-12-06T03:30:00.000Z",
+      "end": null,
+      "type": "Small ensemble",
+      "artists": [
+        "John Hebert / Bass",
+        "Neta Raanan / Tenor Sax",
+        "Angelica Sanchez / Piano",
+        "Nasheet Waits / Drums"
+      ],
+      "instruments": [
+        "Bass",
+        "Tenor Sax",
+        "Piano",
+        "Drums"
+      ],
+      "program": "John Hebert / Bass · Neta Raanan / Tenor Sax · Angelica Sanchez / Piano · Nasheet Waits / Drums",
+      "set": 2,
+      "free": true,
+      "jazz": true,
+      "access": "none",
+      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
+      "event_url": "https://www.smallslive.com/events/34599-john-hebert-quartet/",
+      "stream_url": "https://www.smallslive.com/livestream/",
+      "watch_kind": "venue",
+      "evidence": {
+        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
+        "free_url": "https://www.smallslive.com/livestream/",
+        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
+        "stream_url": "https://www.smallslive.com/events/34599-john-hebert-quartet/"
+      },
+      "id": "smalls-b3bc808a41af44e729d6",
+      "source": "smalls",
+      "venue": "Smalls Jazz Club",
+      "source_type": "Club",
+      "region": "North America",
+      "country": "United States",
+      "city": "New York",
+      "timezone": "America/New_York",
+      "last_verified_at": "2026-12-04T17:00:27.139Z",
+      "stale": false,
+      "review_method": "automatic"
+    },
+    {
+      "title": "Solo Piano With William Hill III",
+      "start": "2026-12-06T04:55:00.000Z",
+      "end": "2026-12-06T06:00:00.000Z",
+      "type": "Small ensemble",
+      "artists": [
+        "William Hill III / Piano"
+      ],
+      "instruments": [
+        "Piano"
+      ],
+      "program": "William Hill III / Piano",
+      "set": null,
+      "free": true,
+      "jazz": true,
+      "access": "none",
+      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
+      "event_url": "https://www.smallslive.com/events/34684-solo-piano-with-william-hill-iii/",
+      "stream_url": "https://www.smallslive.com/livestream/",
+      "watch_kind": "venue",
+      "evidence": {
+        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
+        "free_url": "https://www.smallslive.com/livestream/",
+        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
+        "stream_url": "https://www.smallslive.com/events/34684-solo-piano-with-william-hill-iii/"
+      },
+      "id": "mezzrow-dad6a2f8e485264823cc",
+      "source": "mezzrow",
+      "venue": "Mezzrow",
+      "source_type": "Club",
+      "region": "North America",
+      "country": "United States",
+      "city": "New York",
+      "timezone": "America/New_York",
+      "last_verified_at": "2026-12-04T17:00:27.139Z",
+      "stale": false,
+      "review_method": "automatic"
+    },
+    {
+      "title": "Matt Martinez Quartet",
+      "start": "2026-12-06T04:55:00.000Z",
+      "end": "2026-12-06T09:00:00.000Z",
+      "type": "Small ensemble",
+      "artists": [
+        "Matt Martinez / Alto Sax",
+        "Maki Nientao / Piano",
+        "Dan Finn / Bass",
+        "Gary Kerkezou / Drums"
+      ],
+      "instruments": [
+        "Alto Sax",
+        "Piano",
+        "Bass",
+        "Drums"
+      ],
+      "program": "Matt Martinez / Alto Sax · Maki Nientao / Piano · Dan Finn / Bass · Gary Kerkezou / Drums",
+      "set": null,
+      "free": true,
+      "jazz": true,
+      "access": "none",
+      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
+      "event_url": "https://www.smallslive.com/events/34667-matt-martinez-quartet/",
+      "stream_url": "https://www.smallslive.com/livestream/",
+      "watch_kind": "venue",
+      "evidence": {
+        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
+        "free_url": "https://www.smallslive.com/livestream/",
+        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
+        "stream_url": "https://www.smallslive.com/events/34667-matt-martinez-quartet/"
+      },
+      "id": "smalls-221f6595a6fe6308bb80",
+      "source": "smalls",
+      "venue": "Smalls Jazz Club",
+      "source_type": "Club",
+      "region": "North America",
+      "country": "United States",
+      "city": "New York",
+      "timezone": "America/New_York",
+      "last_verified_at": "2026-12-04T17:00:27.139Z",
       "stale": false,
       "review_method": "automatic"
     },
@@ -505,7 +986,7 @@
       "country": "United States",
       "city": "Pittsburgh",
       "timezone": "America/New_York",
-      "last_verified_at": "2026-12-03T10:15:57.360Z",
+      "last_verified_at": "2026-12-04T17:00:27.139Z",
       "stale": false,
       "review_method": "automatic"
     }
