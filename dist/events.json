@@ -1,47 +1,47 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T08:29:45.147Z",
+  "generated_at": "2026-12-10T08:30:19.001Z",
   "lookahead_days": 45,
   "stale_after_days": 14,
   "scope": "Selective free jazz livestreams; source publishing windows vary.",
   "collection": {
     "requests": 21,
     "request_limit": 60,
-    "response_bytes": 1457307,
-    "duration_ms": 137825
+    "response_bytes": 1431504,
+    "duration_ms": 137410
   },
   "sources": [
     {
       "source": "smalls",
       "status": "healthy",
       "count": 6,
-      "last_verified_at": "2026-12-09T08:29:45.147Z",
+      "last_verified_at": "2026-12-10T08:30:19.001Z",
       "requests": 9,
-      "duration_ms": 80585
+      "duration_ms": 80548
     },
     {
       "source": "mezzrow",
       "status": "healthy",
       "count": 4,
-      "last_verified_at": "2026-12-09T08:29:45.147Z",
+      "last_verified_at": "2026-12-10T08:30:19.001Z",
       "requests": 4,
-      "duration_ms": 40333
+      "duration_ms": 40014
     },
     {
       "source": "bop-stop",
       "status": "healthy",
       "count": 1,
-      "last_verified_at": "2026-12-09T08:29:45.147Z",
+      "last_verified_at": "2026-12-10T08:30:19.001Z",
       "requests": 6,
-      "duration_ms": 15192
+      "duration_ms": 15131
     },
     {
       "source": "city-of-asylum",
       "status": "healthy",
       "count": 1,
-      "last_verified_at": "2026-12-09T08:29:45.147Z",
+      "last_verified_at": "2026-12-10T08:30:19.001Z",
       "requests": 2,
-      "duration_ms": 1715
+      "duration_ms": 1717
     },
     {
       "source": "hancock",
@@ -64,403 +64,25 @@
   ],
   "events": [
     {
-      "title": "Jam Session Hosted By Jason Clotter",
-      "start": "2026-12-09T04:55:00.000Z",
-      "end": "2026-12-09T09:00:00.000Z",
-      "type": "Jam session",
-      "artists": [
-        "Jason Maximo Clotter / Bass"
-      ],
-      "instruments": [
-        "Bass"
-      ],
-      "program": "Jason Maximo Clotter / Bass",
-      "set": null,
-      "free": true,
-      "jazz": true,
-      "access": "none",
-      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34523-jam-session-hosted-by-jason-clotter/",
-      "stream_url": "https://www.smallslive.com/livestream/",
-      "watch_kind": "venue",
-      "evidence": {
-        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
-        "free_url": "https://www.smallslive.com/livestream/",
-        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34523-jam-session-hosted-by-jason-clotter/"
-      },
-      "id": "smalls-bd02cf297a10f6bc8554",
-      "source": "smalls",
-      "venue": "Smalls Jazz Club",
-      "source_type": "Club",
-      "region": "North America",
-      "country": "United States",
-      "city": "New York",
-      "timezone": "America/New_York",
-      "last_verified_at": "2026-12-09T08:29:45.147Z",
-      "stale": false,
-      "review_method": "automatic"
-    },
-    {
-      "title": "Melissa Stylianou Quartet",
-      "start": "2026-12-09T23:00:00.000Z",
-      "end": null,
-      "type": "Vocal jazz",
-      "artists": [
-        "Melissa Stylianou / Vocalist",
-        "Gary Versace / Piano",
-        "Pete McCann / Guitar",
-        "Gary Wang / Bass"
-      ],
-      "instruments": [
-        "Vocalist",
-        "Piano",
-        "Guitar",
-        "Bass"
-      ],
-      "program": "Melissa Stylianou / Vocalist · Gary Versace / Piano · Pete McCann / Guitar · Gary Wang / Bass",
-      "set": 1,
-      "free": true,
-      "jazz": true,
-      "access": "none",
-      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34561-melissa-stylianou-quartet/",
-      "stream_url": "https://www.smallslive.com/livestream/",
-      "watch_kind": "venue",
-      "evidence": {
-        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
-        "free_url": "https://www.smallslive.com/livestream/",
-        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34561-melissa-stylianou-quartet/"
-      },
-      "id": "mezzrow-76843e0cedcb06ee69af",
-      "source": "mezzrow",
-      "venue": "Mezzrow",
-      "source_type": "Club",
-      "region": "North America",
-      "country": "United States",
-      "city": "New York",
-      "timezone": "America/New_York",
-      "last_verified_at": "2026-12-09T08:29:45.147Z",
-      "stale": false,
-      "review_method": "automatic"
-    },
-    {
-      "title": "Marty Ehrlich Trio Exaltation",
-      "start": "2026-12-09T23:00:00.000Z",
-      "end": null,
-      "type": "Small ensemble",
-      "artists": [
-        "Marty Ehrlich / Alto Sax",
-        "Ralph Alessi / Trumpet",
-        "John Hebert / Bass",
-        "Nasheet Waits / Drums"
-      ],
-      "instruments": [
-        "Alto Sax",
-        "Trumpet",
-        "Bass",
-        "Drums"
-      ],
-      "program": "Marty Ehrlich / Alto Sax · Ralph Alessi / Trumpet · John Hebert / Bass · Nasheet Waits / Drums",
-      "set": 1,
-      "free": true,
-      "jazz": true,
-      "access": "none",
-      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34541-marty-ehrlich-trio-exaltation/",
-      "stream_url": "https://www.smallslive.com/livestream/",
-      "watch_kind": "venue",
-      "evidence": {
-        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
-        "free_url": "https://www.smallslive.com/livestream/",
-        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34541-marty-ehrlich-trio-exaltation/"
-      },
-      "id": "smalls-54bfdd6d65f8a1c00468",
-      "source": "smalls",
-      "venue": "Smalls Jazz Club",
-      "source_type": "Club",
-      "region": "North America",
-      "country": "United States",
-      "city": "New York",
-      "timezone": "America/New_York",
-      "last_verified_at": "2026-12-09T08:29:45.147Z",
-      "stale": false,
-      "review_method": "automatic"
-    },
-    {
-      "title": "Melissa Stylianou Quartet",
-      "start": "2026-12-10T00:30:00.000Z",
-      "end": null,
-      "type": "Vocal jazz",
-      "artists": [
-        "Melissa Stylianou / Vocalist",
-        "Gary Versace / Piano",
-        "Pete McCann / Guitar",
-        "Gary Wang / Bass"
-      ],
-      "instruments": [
-        "Vocalist",
-        "Piano",
-        "Guitar",
-        "Bass"
-      ],
-      "program": "Melissa Stylianou / Vocalist · Gary Versace / Piano · Pete McCann / Guitar · Gary Wang / Bass",
-      "set": 2,
-      "free": true,
-      "jazz": true,
-      "access": "none",
-      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34561-melissa-stylianou-quartet/",
-      "stream_url": "https://www.smallslive.com/livestream/",
-      "watch_kind": "venue",
-      "evidence": {
-        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
-        "free_url": "https://www.smallslive.com/livestream/",
-        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34561-melissa-stylianou-quartet/"
-      },
-      "id": "mezzrow-ee53dd6839d551eda121",
-      "source": "mezzrow",
-      "venue": "Mezzrow",
-      "source_type": "Club",
-      "region": "North America",
-      "country": "United States",
-      "city": "New York",
-      "timezone": "America/New_York",
-      "last_verified_at": "2026-12-09T08:29:45.147Z",
-      "stale": false,
-      "review_method": "automatic"
-    },
-    {
-      "title": "Marty Ehrlich Trio Exaltation",
-      "start": "2026-12-10T00:30:00.000Z",
-      "end": null,
-      "type": "Small ensemble",
-      "artists": [
-        "Marty Ehrlich / Alto Sax",
-        "Ralph Alessi / Trumpet",
-        "John Hebert / Bass",
-        "Nasheet Waits / Drums"
-      ],
-      "instruments": [
-        "Alto Sax",
-        "Trumpet",
-        "Bass",
-        "Drums"
-      ],
-      "program": "Marty Ehrlich / Alto Sax · Ralph Alessi / Trumpet · John Hebert / Bass · Nasheet Waits / Drums",
-      "set": 2,
-      "free": true,
-      "jazz": true,
-      "access": "none",
-      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34541-marty-ehrlich-trio-exaltation/",
-      "stream_url": "https://www.smallslive.com/livestream/",
-      "watch_kind": "venue",
-      "evidence": {
-        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
-        "free_url": "https://www.smallslive.com/livestream/",
-        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34541-marty-ehrlich-trio-exaltation/"
-      },
-      "id": "smalls-97758a1fbcb7bdc947cb",
-      "source": "smalls",
-      "venue": "Smalls Jazz Club",
-      "source_type": "Club",
-      "region": "North America",
-      "country": "United States",
-      "city": "New York",
-      "timezone": "America/New_York",
-      "last_verified_at": "2026-12-09T08:29:45.147Z",
-      "stale": false,
-      "review_method": "automatic"
-    },
-    {
-      "title": "Tom Pietrycha Trio",
-      "start": "2026-12-10T02:00:00.000Z",
-      "end": null,
-      "type": "Small ensemble",
-      "artists": [
-        "Tom Pietrycha / Bass",
-        "Steve Einerson / Piano",
-        "Joe Strasser / Drums"
-      ],
-      "instruments": [
-        "Bass",
-        "Piano",
-        "Drums"
-      ],
-      "program": "Tom Pietrycha / Bass · Steve Einerson / Piano · Joe Strasser / Drums",
-      "set": 1,
-      "free": true,
-      "jazz": true,
-      "access": "none",
-      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34562-tom-pietrycha-trio/",
-      "stream_url": "https://www.smallslive.com/livestream/",
-      "watch_kind": "venue",
-      "evidence": {
-        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
-        "free_url": "https://www.smallslive.com/livestream/",
-        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34562-tom-pietrycha-trio/"
-      },
-      "id": "mezzrow-8cff91a551174685bf13",
-      "source": "mezzrow",
-      "venue": "Mezzrow",
-      "source_type": "Club",
-      "region": "North America",
-      "country": "United States",
-      "city": "New York",
-      "timezone": "America/New_York",
-      "last_verified_at": "2026-12-09T08:29:45.147Z",
-      "stale": false,
-      "review_method": "automatic"
-    },
-    {
-      "title": "Alex LoRe Quartet",
-      "start": "2026-12-10T02:00:00.000Z",
-      "end": null,
-      "type": "Small ensemble",
-      "artists": [
-        "Alex LoRe / Alto Sax",
-        "Yvonne Rogers / Piano",
-        "Des White / Bass",
-        "Allan Mednard / Drums"
-      ],
-      "instruments": [
-        "Alto Sax",
-        "Piano",
-        "Bass",
-        "Drums"
-      ],
-      "program": "Alex LoRe / Alto Sax · Yvonne Rogers / Piano · Des White / Bass · Allan Mednard / Drums",
-      "set": 1,
-      "free": true,
-      "jazz": true,
-      "access": "none",
-      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34542-alex-lore-quartet/",
-      "stream_url": "https://www.smallslive.com/livestream/",
-      "watch_kind": "venue",
-      "evidence": {
-        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
-        "free_url": "https://www.smallslive.com/livestream/",
-        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34542-alex-lore-quartet/"
-      },
-      "id": "smalls-e95cc580960b0537f248",
-      "source": "smalls",
-      "venue": "Smalls Jazz Club",
-      "source_type": "Club",
-      "region": "North America",
-      "country": "United States",
-      "city": "New York",
-      "timezone": "America/New_York",
-      "last_verified_at": "2026-12-09T08:29:45.147Z",
-      "stale": false,
-      "review_method": "automatic"
-    },
-    {
-      "title": "Tom Pietrycha Trio",
-      "start": "2026-12-10T03:30:00.000Z",
-      "end": null,
-      "type": "Small ensemble",
-      "artists": [
-        "Tom Pietrycha / Bass",
-        "Steve Einerson / Piano",
-        "Joe Strasser / Drums"
-      ],
-      "instruments": [
-        "Bass",
-        "Piano",
-        "Drums"
-      ],
-      "program": "Tom Pietrycha / Bass · Steve Einerson / Piano · Joe Strasser / Drums",
-      "set": 2,
-      "free": true,
-      "jazz": true,
-      "access": "none",
-      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34562-tom-pietrycha-trio/",
-      "stream_url": "https://www.smallslive.com/livestream/",
-      "watch_kind": "venue",
-      "evidence": {
-        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
-        "free_url": "https://www.smallslive.com/livestream/",
-        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34562-tom-pietrycha-trio/"
-      },
-      "id": "mezzrow-c6f42b343edccc7dc98e",
-      "source": "mezzrow",
-      "venue": "Mezzrow",
-      "source_type": "Club",
-      "region": "North America",
-      "country": "United States",
-      "city": "New York",
-      "timezone": "America/New_York",
-      "last_verified_at": "2026-12-09T08:29:45.147Z",
-      "stale": false,
-      "review_method": "automatic"
-    },
-    {
-      "title": "Alex LoRe Quartet",
-      "start": "2026-12-10T03:30:00.000Z",
-      "end": null,
-      "type": "Small ensemble",
-      "artists": [
-        "Alex LoRe / Alto Sax",
-        "Yvonne Rogers / Piano",
-        "Des White / Bass",
-        "Allan Mednard / Drums"
-      ],
-      "instruments": [
-        "Alto Sax",
-        "Piano",
-        "Bass",
-        "Drums"
-      ],
-      "program": "Alex LoRe / Alto Sax · Yvonne Rogers / Piano · Des White / Bass · Allan Mednard / Drums",
-      "set": 2,
-      "free": true,
-      "jazz": true,
-      "access": "none",
-      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34542-alex-lore-quartet/",
-      "stream_url": "https://www.smallslive.com/livestream/",
-      "watch_kind": "venue",
-      "evidence": {
-        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
-        "free_url": "https://www.smallslive.com/livestream/",
-        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34542-alex-lore-quartet/"
-      },
-      "id": "smalls-172b99b5598677e17427",
-      "source": "smalls",
-      "venue": "Smalls Jazz Club",
-      "source_type": "Club",
-      "region": "North America",
-      "country": "United States",
-      "city": "New York",
-      "timezone": "America/New_York",
-      "last_verified_at": "2026-12-09T08:29:45.147Z",
-      "stale": false,
-      "review_method": "automatic"
-    },
-    {
       "title": "Jam Session Hosted By Carlos Abadie",
       "start": "2026-12-10T04:55:00.000Z",
       "end": "2026-12-10T09:00:00.000Z",
       "type": "Jam session",
       "artists": [
-        "Carlos Abadie / Trumpet"
+        "Carlos Abadie / Trumpet",
+        "Matt Knoegel / Tenor Sax",
+        "Maki Nientao / Piano",
+        "Ahmed McLemore / Bass",
+        "Jacob Smith / Drums"
       ],
       "instruments": [
-        "Trumpet"
+        "Trumpet",
+        "Tenor Sax",
+        "Piano",
+        "Bass",
+        "Drums"
       ],
-      "program": "Carlos Abadie / Trumpet",
+      "program": "Carlos Abadie / Trumpet · Matt Knoegel / Tenor Sax · Maki Nientao / Piano · Ahmed McLemore / Bass · Jacob Smith / Drums",
       "set": null,
       "free": true,
       "jazz": true,
@@ -483,7 +105,95 @@
       "country": "United States",
       "city": "New York",
       "timezone": "America/New_York",
-      "last_verified_at": "2026-12-09T08:29:45.147Z",
+      "last_verified_at": "2026-12-10T08:30:19.001Z",
+      "stale": false,
+      "review_method": "automatic"
+    },
+    {
+      "title": "Tyler Blanton Trio",
+      "start": "2026-12-10T23:00:00.000Z",
+      "end": null,
+      "type": "Small ensemble",
+      "artists": [
+        "Tyler Blanton / Vibraphone",
+        "Gary Versace / Piano",
+        "Massimo Biolcati / Bass"
+      ],
+      "instruments": [
+        "Vibraphone",
+        "Piano",
+        "Bass"
+      ],
+      "program": "Tyler Blanton / Vibraphone · Gary Versace / Piano · Massimo Biolcati / Bass",
+      "set": 1,
+      "free": true,
+      "jazz": true,
+      "access": "none",
+      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
+      "event_url": "https://www.smallslive.com/events/34563-tyler-blanton-trio/",
+      "stream_url": "https://www.smallslive.com/livestream/",
+      "watch_kind": "venue",
+      "evidence": {
+        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
+        "free_url": "https://www.smallslive.com/livestream/",
+        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
+        "stream_url": "https://www.smallslive.com/events/34563-tyler-blanton-trio/"
+      },
+      "id": "mezzrow-b7b6f6154c9d1a5b43ec",
+      "source": "mezzrow",
+      "venue": "Mezzrow",
+      "source_type": "Club",
+      "region": "North America",
+      "country": "United States",
+      "city": "New York",
+      "timezone": "America/New_York",
+      "last_verified_at": "2026-12-10T08:30:19.001Z",
+      "stale": false,
+      "review_method": "automatic"
+    },
+    {
+      "title": "Luther Allison Sextet",
+      "start": "2026-12-10T23:00:00.000Z",
+      "end": null,
+      "type": "Small ensemble",
+      "artists": [
+        "Luther S. Allison / Piano",
+        "Brandon Woody / Trumpet",
+        "Kevin Brewster / Alto Sax",
+        "Jeffery Miller / Trombone",
+        "Zwelakhe-Duma Bell le Pere / Bass"
+      ],
+      "instruments": [
+        "Piano",
+        "Trumpet",
+        "Alto Sax",
+        "Trombone",
+        "Bass"
+      ],
+      "program": "Luther S. Allison / Piano · Brandon Woody / Trumpet · Kevin Brewster / Alto Sax · Jeffery Miller / Trombone · Zwelakhe-Duma Bell le Pere / Bass",
+      "set": 1,
+      "free": true,
+      "jazz": true,
+      "access": "none",
+      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
+      "event_url": "https://www.smallslive.com/events/34239-luther-allison-sextet/",
+      "stream_url": "https://www.smallslive.com/livestream/",
+      "watch_kind": "venue",
+      "evidence": {
+        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
+        "free_url": "https://www.smallslive.com/livestream/",
+        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
+        "stream_url": "https://www.smallslive.com/events/34239-luther-allison-sextet/"
+      },
+      "id": "smalls-4296b2f2c3a4b4817ca9",
+      "source": "smalls",
+      "venue": "Smalls Jazz Club",
+      "source_type": "Club",
+      "region": "North America",
+      "country": "United States",
+      "city": "New York",
+      "timezone": "America/New_York",
+      "last_verified_at": "2026-12-10T08:30:19.001Z",
       "stale": false,
       "review_method": "automatic"
     },
@@ -514,7 +224,311 @@
       "country": "United States",
       "city": "Pittsburgh",
       "timezone": "America/New_York",
-      "last_verified_at": "2026-12-09T08:29:45.147Z",
+      "last_verified_at": "2026-12-10T08:30:19.001Z",
+      "stale": false,
+      "review_method": "automatic"
+    },
+    {
+      "title": "Tyler Blanton Trio",
+      "start": "2026-12-11T00:30:00.000Z",
+      "end": null,
+      "type": "Small ensemble",
+      "artists": [
+        "Tyler Blanton / Vibraphone",
+        "Gary Versace / Piano",
+        "Massimo Biolcati / Bass"
+      ],
+      "instruments": [
+        "Vibraphone",
+        "Piano",
+        "Bass"
+      ],
+      "program": "Tyler Blanton / Vibraphone · Gary Versace / Piano · Massimo Biolcati / Bass",
+      "set": 2,
+      "free": true,
+      "jazz": true,
+      "access": "none",
+      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
+      "event_url": "https://www.smallslive.com/events/34563-tyler-blanton-trio/",
+      "stream_url": "https://www.smallslive.com/livestream/",
+      "watch_kind": "venue",
+      "evidence": {
+        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
+        "free_url": "https://www.smallslive.com/livestream/",
+        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
+        "stream_url": "https://www.smallslive.com/events/34563-tyler-blanton-trio/"
+      },
+      "id": "mezzrow-9672991b0d76a05488b7",
+      "source": "mezzrow",
+      "venue": "Mezzrow",
+      "source_type": "Club",
+      "region": "North America",
+      "country": "United States",
+      "city": "New York",
+      "timezone": "America/New_York",
+      "last_verified_at": "2026-12-10T08:30:19.001Z",
+      "stale": false,
+      "review_method": "automatic"
+    },
+    {
+      "title": "Luther Allison Sextet",
+      "start": "2026-12-11T00:30:00.000Z",
+      "end": null,
+      "type": "Small ensemble",
+      "artists": [
+        "Luther S. Allison / Piano",
+        "Brandon Woody / Trumpet",
+        "Kevin Brewster / Alto Sax",
+        "Jeffery Miller / Trombone",
+        "Zwelakhe-Duma Bell le Pere / Bass"
+      ],
+      "instruments": [
+        "Piano",
+        "Trumpet",
+        "Alto Sax",
+        "Trombone",
+        "Bass"
+      ],
+      "program": "Luther S. Allison / Piano · Brandon Woody / Trumpet · Kevin Brewster / Alto Sax · Jeffery Miller / Trombone · Zwelakhe-Duma Bell le Pere / Bass",
+      "set": 2,
+      "free": true,
+      "jazz": true,
+      "access": "none",
+      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
+      "event_url": "https://www.smallslive.com/events/34239-luther-allison-sextet/",
+      "stream_url": "https://www.smallslive.com/livestream/",
+      "watch_kind": "venue",
+      "evidence": {
+        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
+        "free_url": "https://www.smallslive.com/livestream/",
+        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
+        "stream_url": "https://www.smallslive.com/events/34239-luther-allison-sextet/"
+      },
+      "id": "smalls-15d65434e05333a2a289",
+      "source": "smalls",
+      "venue": "Smalls Jazz Club",
+      "source_type": "Club",
+      "region": "North America",
+      "country": "United States",
+      "city": "New York",
+      "timezone": "America/New_York",
+      "last_verified_at": "2026-12-10T08:30:19.001Z",
+      "stale": false,
+      "review_method": "automatic"
+    },
+    {
+      "title": "Ricardo Grilli Trio",
+      "start": "2026-12-11T02:00:00.000Z",
+      "end": null,
+      "type": "Small ensemble",
+      "artists": [
+        "Ricardo Grilli / Guitar",
+        "Joe Martin / Bass",
+        "Johnathan Blake / Drums"
+      ],
+      "instruments": [
+        "Guitar",
+        "Bass",
+        "Drums"
+      ],
+      "program": "Ricardo Grilli / Guitar · Joe Martin / Bass · Johnathan Blake / Drums",
+      "set": 1,
+      "free": true,
+      "jazz": true,
+      "access": "none",
+      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
+      "event_url": "https://www.smallslive.com/events/34564-ricardo-grilli-trio/",
+      "stream_url": "https://www.smallslive.com/livestream/",
+      "watch_kind": "venue",
+      "evidence": {
+        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
+        "free_url": "https://www.smallslive.com/livestream/",
+        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
+        "stream_url": "https://www.smallslive.com/events/34564-ricardo-grilli-trio/"
+      },
+      "id": "mezzrow-f0748e05dcde046288f8",
+      "source": "mezzrow",
+      "venue": "Mezzrow",
+      "source_type": "Club",
+      "region": "North America",
+      "country": "United States",
+      "city": "New York",
+      "timezone": "America/New_York",
+      "last_verified_at": "2026-12-10T08:30:19.001Z",
+      "stale": false,
+      "review_method": "automatic"
+    },
+    {
+      "title": "Itamar Borochov Quartet",
+      "start": "2026-12-11T02:00:00.000Z",
+      "end": null,
+      "type": "Small ensemble",
+      "artists": [
+        "Itamar Borochov / Trumpet",
+        "Eden Ladin / Piano",
+        "Ben Tiberio / Bass",
+        "Jay Sawyer / Drums"
+      ],
+      "instruments": [
+        "Trumpet",
+        "Piano",
+        "Bass",
+        "Drums"
+      ],
+      "program": "Itamar Borochov / Trumpet · Eden Ladin / Piano · Ben Tiberio / Bass · Jay Sawyer / Drums",
+      "set": 1,
+      "free": true,
+      "jazz": true,
+      "access": "none",
+      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
+      "event_url": "https://www.smallslive.com/events/34601-itamar-borochov-quartet/",
+      "stream_url": "https://www.smallslive.com/livestream/",
+      "watch_kind": "venue",
+      "evidence": {
+        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
+        "free_url": "https://www.smallslive.com/livestream/",
+        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
+        "stream_url": "https://www.smallslive.com/events/34601-itamar-borochov-quartet/"
+      },
+      "id": "smalls-9803f50739a6a54bf795",
+      "source": "smalls",
+      "venue": "Smalls Jazz Club",
+      "source_type": "Club",
+      "region": "North America",
+      "country": "United States",
+      "city": "New York",
+      "timezone": "America/New_York",
+      "last_verified_at": "2026-12-10T08:30:19.001Z",
+      "stale": false,
+      "review_method": "automatic"
+    },
+    {
+      "title": "Ricardo Grilli Trio",
+      "start": "2026-12-11T03:30:00.000Z",
+      "end": null,
+      "type": "Small ensemble",
+      "artists": [
+        "Ricardo Grilli / Guitar",
+        "Joe Martin / Bass",
+        "Johnathan Blake / Drums"
+      ],
+      "instruments": [
+        "Guitar",
+        "Bass",
+        "Drums"
+      ],
+      "program": "Ricardo Grilli / Guitar · Joe Martin / Bass · Johnathan Blake / Drums",
+      "set": 2,
+      "free": true,
+      "jazz": true,
+      "access": "none",
+      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
+      "event_url": "https://www.smallslive.com/events/34564-ricardo-grilli-trio/",
+      "stream_url": "https://www.smallslive.com/livestream/",
+      "watch_kind": "venue",
+      "evidence": {
+        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
+        "free_url": "https://www.smallslive.com/livestream/",
+        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
+        "stream_url": "https://www.smallslive.com/events/34564-ricardo-grilli-trio/"
+      },
+      "id": "mezzrow-549abb7f38532106c7f1",
+      "source": "mezzrow",
+      "venue": "Mezzrow",
+      "source_type": "Club",
+      "region": "North America",
+      "country": "United States",
+      "city": "New York",
+      "timezone": "America/New_York",
+      "last_verified_at": "2026-12-10T08:30:19.001Z",
+      "stale": false,
+      "review_method": "automatic"
+    },
+    {
+      "title": "Itamar Borochov Quartet",
+      "start": "2026-12-11T03:30:00.000Z",
+      "end": null,
+      "type": "Small ensemble",
+      "artists": [
+        "Itamar Borochov / Trumpet",
+        "Eden Ladin / Piano",
+        "Ben Tiberio / Bass",
+        "Jay Sawyer / Drums"
+      ],
+      "instruments": [
+        "Trumpet",
+        "Piano",
+        "Bass",
+        "Drums"
+      ],
+      "program": "Itamar Borochov / Trumpet · Eden Ladin / Piano · Ben Tiberio / Bass · Jay Sawyer / Drums",
+      "set": 2,
+      "free": true,
+      "jazz": true,
+      "access": "none",
+      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
+      "event_url": "https://www.smallslive.com/events/34601-itamar-borochov-quartet/",
+      "stream_url": "https://www.smallslive.com/livestream/",
+      "watch_kind": "venue",
+      "evidence": {
+        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
+        "free_url": "https://www.smallslive.com/livestream/",
+        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
+        "stream_url": "https://www.smallslive.com/events/34601-itamar-borochov-quartet/"
+      },
+      "id": "smalls-d9da893ea069f1a23131",
+      "source": "smalls",
+      "venue": "Smalls Jazz Club",
+      "source_type": "Club",
+      "region": "North America",
+      "country": "United States",
+      "city": "New York",
+      "timezone": "America/New_York",
+      "last_verified_at": "2026-12-10T08:30:19.001Z",
+      "stale": false,
+      "review_method": "automatic"
+    },
+    {
+      "title": "Jam Session Hosted By Matt Snow",
+      "start": "2026-12-11T04:55:00.000Z",
+      "end": "2026-12-11T09:00:00.000Z",
+      "type": "Jam session",
+      "artists": [
+        "Matt Snow / Bass",
+        "Ivan Polyanskiy / Alto Sax",
+        "Yago Vazquez / Piano",
+        "Rodrigo Recabarren / Drums"
+      ],
+      "instruments": [
+        "Bass",
+        "Alto Sax",
+        "Piano",
+        "Drums"
+      ],
+      "program": "Matt Snow / Bass · Ivan Polyanskiy / Alto Sax · Yago Vazquez / Piano · Rodrigo Recabarren / Drums",
+      "set": null,
+      "free": true,
+      "jazz": true,
+      "access": "none",
+      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
+      "event_url": "https://www.smallslive.com/events/34529-jam-session-hosted-by-matt-snow/",
+      "stream_url": "https://www.smallslive.com/livestream/",
+      "watch_kind": "venue",
+      "evidence": {
+        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
+        "free_url": "https://www.smallslive.com/livestream/",
+        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
+        "stream_url": "https://www.smallslive.com/events/34529-jam-session-hosted-by-matt-snow/"
+      },
+      "id": "smalls-81722ee4661175b64526",
+      "source": "smalls",
+      "venue": "Smalls Jazz Club",
+      "source_type": "Club",
+      "region": "North America",
+      "country": "United States",
+      "city": "New York",
+      "timezone": "America/New_York",
+      "last_verified_at": "2026-12-10T08:30:19.001Z",
       "stale": false,
       "review_method": "automatic"
     },
@@ -545,7 +559,7 @@
       "country": "United States",
       "city": "Cleveland",
       "timezone": "America/New_York",
-      "last_verified_at": "2026-12-09T08:29:45.147Z",
+      "last_verified_at": "2026-12-10T08:30:19.001Z",
       "stale": false,
       "review_method": "automatic"
     }
