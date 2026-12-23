@@ -1,39 +1,39 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T08:23:42.695Z",
+  "generated_at": "2026-12-23T08:23:21.342Z",
   "lookahead_days": 45,
   "stale_after_days": 14,
   "scope": "Selective free jazz livestreams; source publishing windows vary.",
   "collection": {
     "requests": 21,
     "request_limit": 60,
-    "response_bytes": 1439340,
-    "duration_ms": 137392
+    "response_bytes": 1437896,
+    "duration_ms": 137429
   },
   "sources": [
     {
       "source": "smalls",
       "status": "healthy",
       "count": 6,
-      "last_verified_at": "2026-12-22T08:23:42.695Z",
+      "last_verified_at": "2026-12-23T08:23:21.342Z",
       "requests": 9,
-      "duration_ms": 80764
+      "duration_ms": 80691
     },
     {
       "source": "mezzrow",
       "status": "healthy",
       "count": 4,
-      "last_verified_at": "2026-12-22T08:23:42.695Z",
+      "last_verified_at": "2026-12-23T08:23:21.342Z",
       "requests": 4,
-      "duration_ms": 39856
+      "duration_ms": 39983
     },
     {
       "source": "bop-stop",
       "status": "healthy",
       "count": 1,
-      "last_verified_at": "2026-12-22T08:23:42.695Z",
+      "last_verified_at": "2026-12-23T08:23:21.342Z",
       "requests": 6,
-      "duration_ms": 15103
+      "duration_ms": 15119
     },
     {
       "source": "city-of-asylum",
@@ -41,7 +41,7 @@
       "count": 0,
       "error": "City of Asylum visible date mismatch",
       "requests": 2,
-      "duration_ms": 1669
+      "duration_ms": 1636
     },
     {
       "source": "hancock",
@@ -63,392 +63,6 @@
     }
   ],
   "events": [
-    {
-      "title": "Jam Session Hosted By Mike Boone",
-      "start": "2026-12-22T04:55:00.000Z",
-      "end": "2026-12-22T09:00:00.000Z",
-      "type": "Jam session",
-      "artists": [
-        "Mike Boone / Bass",
-        "Brian Morris Jr. / Tenor Sax",
-        "Greg Kettinger / Guitar",
-        "Jihee Heo / Piano",
-        "Aleski Heinola / Drums"
-      ],
-      "instruments": [
-        "Bass",
-        "Tenor Sax",
-        "Guitar",
-        "Piano",
-        "Drums"
-      ],
-      "program": "Mike Boone / Bass · Brian Morris Jr. / Tenor Sax · Greg Kettinger / Guitar · Jihee Heo / Piano · Aleski Heinola / Drums",
-      "set": null,
-      "free": true,
-      "jazz": true,
-      "access": "none",
-      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34522-jam-session-hosted-by-mike-boone/",
-      "stream_url": "https://www.smallslive.com/livestream/",
-      "watch_kind": "venue",
-      "evidence": {
-        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
-        "free_url": "https://www.smallslive.com/livestream/",
-        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34522-jam-session-hosted-by-mike-boone/"
-      },
-      "id": "smalls-f30d0e0bcc8c717478d5",
-      "source": "smalls",
-      "venue": "Smalls Jazz Club",
-      "source_type": "Club",
-      "region": "North America",
-      "country": "United States",
-      "city": "New York",
-      "timezone": "America/New_York",
-      "last_verified_at": "2026-12-22T08:23:42.695Z",
-      "stale": false,
-      "review_method": "automatic"
-    },
-    {
-      "title": "Harvey Diamond w. Cameron Brown",
-      "start": "2026-12-22T23:00:00.000Z",
-      "end": null,
-      "type": "Small ensemble",
-      "artists": [
-        "Harvey Diamond / Piano",
-        "Cameron Brown / Bass"
-      ],
-      "instruments": [
-        "Piano",
-        "Bass"
-      ],
-      "program": "Harvey Diamond / Piano · Cameron Brown / Bass",
-      "set": 1,
-      "free": true,
-      "jazz": true,
-      "access": "none",
-      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34584-harvey-diamond-w-cameron-brown/",
-      "stream_url": "https://www.smallslive.com/livestream/",
-      "watch_kind": "venue",
-      "evidence": {
-        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
-        "free_url": "https://www.smallslive.com/livestream/",
-        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34584-harvey-diamond-w-cameron-brown/"
-      },
-      "id": "mezzrow-210643f1ff252e8703a8",
-      "source": "mezzrow",
-      "venue": "Mezzrow",
-      "source_type": "Club",
-      "region": "North America",
-      "country": "United States",
-      "city": "New York",
-      "timezone": "America/New_York",
-      "last_verified_at": "2026-12-22T08:23:42.695Z",
-      "stale": false,
-      "review_method": "automatic"
-    },
-    {
-      "title": "Amanda Monaco Quartet",
-      "start": "2026-12-22T23:00:00.000Z",
-      "end": null,
-      "type": "Small ensemble",
-      "artists": [
-        "Amanda Monaco / Guitar",
-        "Lauren Sevian / Baritone Sax",
-        "Jason Yeager / Organ",
-        "Paul Francis / Drums"
-      ],
-      "instruments": [
-        "Guitar",
-        "Baritone Sax",
-        "Organ",
-        "Drums"
-      ],
-      "program": "Amanda Monaco / Guitar · Lauren Sevian / Baritone Sax · Jason Yeager / Organ · Paul Francis / Drums",
-      "set": 1,
-      "free": true,
-      "jazz": true,
-      "access": "none",
-      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34641-amanda-monaco-quartet/",
-      "stream_url": "https://www.smallslive.com/livestream/",
-      "watch_kind": "venue",
-      "evidence": {
-        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
-        "free_url": "https://www.smallslive.com/livestream/",
-        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34641-amanda-monaco-quartet/"
-      },
-      "id": "smalls-ae3bb0c311a90a060bef",
-      "source": "smalls",
-      "venue": "Smalls Jazz Club",
-      "source_type": "Club",
-      "region": "North America",
-      "country": "United States",
-      "city": "New York",
-      "timezone": "America/New_York",
-      "last_verified_at": "2026-12-22T08:23:42.695Z",
-      "stale": false,
-      "review_method": "automatic"
-    },
-    {
-      "title": "Harvey Diamond w. Cameron Brown",
-      "start": "2026-12-23T00:30:00.000Z",
-      "end": null,
-      "type": "Small ensemble",
-      "artists": [
-        "Harvey Diamond / Piano",
-        "Cameron Brown / Bass"
-      ],
-      "instruments": [
-        "Piano",
-        "Bass"
-      ],
-      "program": "Harvey Diamond / Piano · Cameron Brown / Bass",
-      "set": 2,
-      "free": true,
-      "jazz": true,
-      "access": "none",
-      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34584-harvey-diamond-w-cameron-brown/",
-      "stream_url": "https://www.smallslive.com/livestream/",
-      "watch_kind": "venue",
-      "evidence": {
-        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
-        "free_url": "https://www.smallslive.com/livestream/",
-        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34584-harvey-diamond-w-cameron-brown/"
-      },
-      "id": "mezzrow-fba38756977c25dd5215",
-      "source": "mezzrow",
-      "venue": "Mezzrow",
-      "source_type": "Club",
-      "region": "North America",
-      "country": "United States",
-      "city": "New York",
-      "timezone": "America/New_York",
-      "last_verified_at": "2026-12-22T08:23:42.695Z",
-      "stale": false,
-      "review_method": "automatic"
-    },
-    {
-      "title": "Amanda Monaco Quartet",
-      "start": "2026-12-23T00:30:00.000Z",
-      "end": null,
-      "type": "Small ensemble",
-      "artists": [
-        "Amanda Monaco / Guitar",
-        "Lauren Sevian / Baritone Sax",
-        "Jason Yeager / Organ",
-        "Paul Francis / Drums"
-      ],
-      "instruments": [
-        "Guitar",
-        "Baritone Sax",
-        "Organ",
-        "Drums"
-      ],
-      "program": "Amanda Monaco / Guitar · Lauren Sevian / Baritone Sax · Jason Yeager / Organ · Paul Francis / Drums",
-      "set": 2,
-      "free": true,
-      "jazz": true,
-      "access": "none",
-      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34641-amanda-monaco-quartet/",
-      "stream_url": "https://www.smallslive.com/livestream/",
-      "watch_kind": "venue",
-      "evidence": {
-        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
-        "free_url": "https://www.smallslive.com/livestream/",
-        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34641-amanda-monaco-quartet/"
-      },
-      "id": "smalls-e2f5e6ace4325ee66d3b",
-      "source": "smalls",
-      "venue": "Smalls Jazz Club",
-      "source_type": "Club",
-      "region": "North America",
-      "country": "United States",
-      "city": "New York",
-      "timezone": "America/New_York",
-      "last_verified_at": "2026-12-22T08:23:42.695Z",
-      "stale": false,
-      "review_method": "automatic"
-    },
-    {
-      "title": "Zack Shubert Trio",
-      "start": "2026-12-23T02:00:00.000Z",
-      "end": null,
-      "type": "Small ensemble",
-      "artists": [
-        "Zack Shubert / Piano",
-        "Or Bareket / Bass",
-        "Kayvon Gordon / Drums"
-      ],
-      "instruments": [
-        "Piano",
-        "Bass",
-        "Drums"
-      ],
-      "program": "Zack Shubert / Piano · Or Bareket / Bass · Kayvon Gordon / Drums",
-      "set": 1,
-      "free": true,
-      "jazz": true,
-      "access": "none",
-      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34585-zack-shubert-trio/",
-      "stream_url": "https://www.smallslive.com/livestream/",
-      "watch_kind": "venue",
-      "evidence": {
-        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
-        "free_url": "https://www.smallslive.com/livestream/",
-        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34585-zack-shubert-trio/"
-      },
-      "id": "mezzrow-730f9bd680a516c2efd6",
-      "source": "mezzrow",
-      "venue": "Mezzrow",
-      "source_type": "Club",
-      "region": "North America",
-      "country": "United States",
-      "city": "New York",
-      "timezone": "America/New_York",
-      "last_verified_at": "2026-12-22T08:23:42.695Z",
-      "stale": false,
-      "review_method": "automatic"
-    },
-    {
-      "title": "Matt Garcia Quartet",
-      "start": "2026-12-23T02:00:00.000Z",
-      "end": null,
-      "type": "Small ensemble",
-      "artists": [
-        "Matt Garcia / Tenor Sax",
-        "Al Romanillos / Trumpet",
-        "Martin Wind / Bass",
-        "Billy Drummond / Drums"
-      ],
-      "instruments": [
-        "Tenor Sax",
-        "Trumpet",
-        "Bass",
-        "Drums"
-      ],
-      "program": "Matt Garcia / Tenor Sax · Al Romanillos / Trumpet · Martin Wind / Bass · Billy Drummond / Drums",
-      "set": 1,
-      "free": true,
-      "jazz": true,
-      "access": "none",
-      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34639-matt-garcia-quartet/",
-      "stream_url": "https://www.smallslive.com/livestream/",
-      "watch_kind": "venue",
-      "evidence": {
-        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
-        "free_url": "https://www.smallslive.com/livestream/",
-        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34639-matt-garcia-quartet/"
-      },
-      "id": "smalls-762fa174e6ab092f8279",
-      "source": "smalls",
-      "venue": "Smalls Jazz Club",
-      "source_type": "Club",
-      "region": "North America",
-      "country": "United States",
-      "city": "New York",
-      "timezone": "America/New_York",
-      "last_verified_at": "2026-12-22T08:23:42.695Z",
-      "stale": false,
-      "review_method": "automatic"
-    },
-    {
-      "title": "Zack Shubert Trio",
-      "start": "2026-12-23T03:30:00.000Z",
-      "end": null,
-      "type": "Small ensemble",
-      "artists": [
-        "Zack Shubert / Piano",
-        "Or Bareket / Bass",
-        "Kayvon Gordon / Drums"
-      ],
-      "instruments": [
-        "Piano",
-        "Bass",
-        "Drums"
-      ],
-      "program": "Zack Shubert / Piano · Or Bareket / Bass · Kayvon Gordon / Drums",
-      "set": 2,
-      "free": true,
-      "jazz": true,
-      "access": "none",
-      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34585-zack-shubert-trio/",
-      "stream_url": "https://www.smallslive.com/livestream/",
-      "watch_kind": "venue",
-      "evidence": {
-        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
-        "free_url": "https://www.smallslive.com/livestream/",
-        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34585-zack-shubert-trio/"
-      },
-      "id": "mezzrow-f2892d9d64d8cc0d6767",
-      "source": "mezzrow",
-      "venue": "Mezzrow",
-      "source_type": "Club",
-      "region": "North America",
-      "country": "United States",
-      "city": "New York",
-      "timezone": "America/New_York",
-      "last_verified_at": "2026-12-22T08:23:42.695Z",
-      "stale": false,
-      "review_method": "automatic"
-    },
-    {
-      "title": "Matt Garcia Quartet",
-      "start": "2026-12-23T03:30:00.000Z",
-      "end": null,
-      "type": "Small ensemble",
-      "artists": [
-        "Matt Garcia / Tenor Sax",
-        "Al Romanillos / Trumpet",
-        "Martin Wind / Bass",
-        "Billy Drummond / Drums"
-      ],
-      "instruments": [
-        "Tenor Sax",
-        "Trumpet",
-        "Bass",
-        "Drums"
-      ],
-      "program": "Matt Garcia / Tenor Sax · Al Romanillos / Trumpet · Martin Wind / Bass · Billy Drummond / Drums",
-      "set": 2,
-      "free": true,
-      "jazz": true,
-      "access": "none",
-      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34639-matt-garcia-quartet/",
-      "stream_url": "https://www.smallslive.com/livestream/",
-      "watch_kind": "venue",
-      "evidence": {
-        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
-        "free_url": "https://www.smallslive.com/livestream/",
-        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34639-matt-garcia-quartet/"
-      },
-      "id": "smalls-3faac8c4b29b887a6ec5",
-      "source": "smalls",
-      "venue": "Smalls Jazz Club",
-      "source_type": "Club",
-      "region": "North America",
-      "country": "United States",
-      "city": "New York",
-      "timezone": "America/New_York",
-      "last_verified_at": "2026-12-22T08:23:42.695Z",
-      "stale": false,
-      "review_method": "automatic"
-    },
     {
       "title": "Jam Session Hosted By Jason Clotter",
       "start": "2026-12-23T04:55:00.000Z",
@@ -489,7 +103,405 @@
       "country": "United States",
       "city": "New York",
       "timezone": "America/New_York",
-      "last_verified_at": "2026-12-22T08:23:42.695Z",
+      "last_verified_at": "2026-12-23T08:23:21.342Z",
+      "stale": false,
+      "review_method": "automatic"
+    },
+    {
+      "title": "JinJoo Yoo Quartet",
+      "start": "2026-12-23T23:00:00.000Z",
+      "end": null,
+      "type": "Small ensemble",
+      "artists": [
+        "JinJoo Yoo / Piano",
+        "Kihong Jang / Guitar",
+        "Aidan O'donnell / Bass",
+        "Keith Balla / Drums"
+      ],
+      "instruments": [
+        "Piano",
+        "Guitar",
+        "Bass",
+        "Drums"
+      ],
+      "program": "JinJoo Yoo / Piano · Kihong Jang / Guitar · Aidan O'donnell / Bass · Keith Balla / Drums",
+      "set": 1,
+      "free": true,
+      "jazz": true,
+      "access": "none",
+      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
+      "event_url": "https://www.smallslive.com/events/34586-jinjoo-yoo-quartet/",
+      "stream_url": "https://www.smallslive.com/livestream/",
+      "watch_kind": "venue",
+      "evidence": {
+        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
+        "free_url": "https://www.smallslive.com/livestream/",
+        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
+        "stream_url": "https://www.smallslive.com/events/34586-jinjoo-yoo-quartet/"
+      },
+      "id": "mezzrow-fc93af132ba2ee990dcd",
+      "source": "mezzrow",
+      "venue": "Mezzrow",
+      "source_type": "Club",
+      "region": "North America",
+      "country": "United States",
+      "city": "New York",
+      "timezone": "America/New_York",
+      "last_verified_at": "2026-12-23T08:23:21.342Z",
+      "stale": false,
+      "review_method": "automatic"
+    },
+    {
+      "title": "Pete Zimmer Quartet",
+      "start": "2026-12-23T23:00:00.000Z",
+      "end": null,
+      "type": "Small ensemble",
+      "artists": [
+        "Pete Zimmer / Drums",
+        "Bruce Williams / Alto Sax",
+        "Toru Dodo / Piano",
+        "Tom DiCarlo / Bass"
+      ],
+      "instruments": [
+        "Drums",
+        "Alto Sax",
+        "Piano",
+        "Bass"
+      ],
+      "program": "Pete Zimmer / Drums · Bruce Williams / Alto Sax · Toru Dodo / Piano · Tom DiCarlo / Bass",
+      "set": 1,
+      "free": true,
+      "jazz": true,
+      "access": "none",
+      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
+      "event_url": "https://www.smallslive.com/events/34624-pete-zimmer-quartet/",
+      "stream_url": "https://www.smallslive.com/livestream/",
+      "watch_kind": "venue",
+      "evidence": {
+        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
+        "free_url": "https://www.smallslive.com/livestream/",
+        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
+        "stream_url": "https://www.smallslive.com/events/34624-pete-zimmer-quartet/"
+      },
+      "id": "smalls-82425c1a273617088065",
+      "source": "smalls",
+      "venue": "Smalls Jazz Club",
+      "source_type": "Club",
+      "region": "North America",
+      "country": "United States",
+      "city": "New York",
+      "timezone": "America/New_York",
+      "last_verified_at": "2026-12-23T08:23:21.342Z",
+      "stale": false,
+      "review_method": "automatic"
+    },
+    {
+      "title": "JinJoo Yoo Quartet",
+      "start": "2026-12-24T00:30:00.000Z",
+      "end": null,
+      "type": "Small ensemble",
+      "artists": [
+        "JinJoo Yoo / Piano",
+        "Kihong Jang / Guitar",
+        "Aidan O'donnell / Bass",
+        "Keith Balla / Drums"
+      ],
+      "instruments": [
+        "Piano",
+        "Guitar",
+        "Bass",
+        "Drums"
+      ],
+      "program": "JinJoo Yoo / Piano · Kihong Jang / Guitar · Aidan O'donnell / Bass · Keith Balla / Drums",
+      "set": 2,
+      "free": true,
+      "jazz": true,
+      "access": "none",
+      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
+      "event_url": "https://www.smallslive.com/events/34586-jinjoo-yoo-quartet/",
+      "stream_url": "https://www.smallslive.com/livestream/",
+      "watch_kind": "venue",
+      "evidence": {
+        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
+        "free_url": "https://www.smallslive.com/livestream/",
+        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
+        "stream_url": "https://www.smallslive.com/events/34586-jinjoo-yoo-quartet/"
+      },
+      "id": "mezzrow-013d018848b0e7d5576c",
+      "source": "mezzrow",
+      "venue": "Mezzrow",
+      "source_type": "Club",
+      "region": "North America",
+      "country": "United States",
+      "city": "New York",
+      "timezone": "America/New_York",
+      "last_verified_at": "2026-12-23T08:23:21.342Z",
+      "stale": false,
+      "review_method": "automatic"
+    },
+    {
+      "title": "Pete Zimmer Quartet",
+      "start": "2026-12-24T00:30:00.000Z",
+      "end": null,
+      "type": "Small ensemble",
+      "artists": [
+        "Pete Zimmer / Drums",
+        "Bruce Williams / Alto Sax",
+        "Toru Dodo / Piano",
+        "Tom DiCarlo / Bass"
+      ],
+      "instruments": [
+        "Drums",
+        "Alto Sax",
+        "Piano",
+        "Bass"
+      ],
+      "program": "Pete Zimmer / Drums · Bruce Williams / Alto Sax · Toru Dodo / Piano · Tom DiCarlo / Bass",
+      "set": 2,
+      "free": true,
+      "jazz": true,
+      "access": "none",
+      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
+      "event_url": "https://www.smallslive.com/events/34624-pete-zimmer-quartet/",
+      "stream_url": "https://www.smallslive.com/livestream/",
+      "watch_kind": "venue",
+      "evidence": {
+        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
+        "free_url": "https://www.smallslive.com/livestream/",
+        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
+        "stream_url": "https://www.smallslive.com/events/34624-pete-zimmer-quartet/"
+      },
+      "id": "smalls-4f952bb61567eb13c040",
+      "source": "smalls",
+      "venue": "Smalls Jazz Club",
+      "source_type": "Club",
+      "region": "North America",
+      "country": "United States",
+      "city": "New York",
+      "timezone": "America/New_York",
+      "last_verified_at": "2026-12-23T08:23:21.342Z",
+      "stale": false,
+      "review_method": "automatic"
+    },
+    {
+      "title": "Quintin Harris Trio",
+      "start": "2026-12-24T02:00:00.000Z",
+      "end": null,
+      "type": "Small ensemble",
+      "artists": [
+        "Quintin Harris / Piano",
+        "Griffin Fink / Bass",
+        "Anton Kot / Drums"
+      ],
+      "instruments": [
+        "Piano",
+        "Bass",
+        "Drums"
+      ],
+      "program": "Quintin Harris / Piano · Griffin Fink / Bass · Anton Kot / Drums",
+      "set": 1,
+      "free": true,
+      "jazz": true,
+      "access": "none",
+      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
+      "event_url": "https://www.smallslive.com/events/34587-quintin-harris-trio/",
+      "stream_url": "https://www.smallslive.com/livestream/",
+      "watch_kind": "venue",
+      "evidence": {
+        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
+        "free_url": "https://www.smallslive.com/livestream/",
+        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
+        "stream_url": "https://www.smallslive.com/events/34587-quintin-harris-trio/"
+      },
+      "id": "mezzrow-8d234fabe258de9e5984",
+      "source": "mezzrow",
+      "venue": "Mezzrow",
+      "source_type": "Club",
+      "region": "North America",
+      "country": "United States",
+      "city": "New York",
+      "timezone": "America/New_York",
+      "last_verified_at": "2026-12-23T08:23:21.342Z",
+      "stale": false,
+      "review_method": "automatic"
+    },
+    {
+      "title": "Eduardo Belo Quintet",
+      "start": "2026-12-24T02:00:00.000Z",
+      "end": null,
+      "type": "Small ensemble",
+      "artists": [
+        "Eduardo Belo / Bass",
+        "Itai Kriss / Flute",
+        "Vitor Goncalves / Piano",
+        "Rogerio Boccato / Percussion",
+        "Dennis Bulhões / Drums"
+      ],
+      "instruments": [
+        "Bass",
+        "Flute",
+        "Piano",
+        "Percussion",
+        "Drums"
+      ],
+      "program": "Eduardo Belo / Bass · Itai Kriss / Flute · Vitor Goncalves / Piano · Rogerio Boccato / Percussion · Dennis Bulhões / Drums",
+      "set": 1,
+      "free": true,
+      "jazz": true,
+      "access": "none",
+      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
+      "event_url": "https://www.smallslive.com/events/34640-eduardo-belo-quintet/",
+      "stream_url": "https://www.smallslive.com/livestream/",
+      "watch_kind": "venue",
+      "evidence": {
+        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
+        "free_url": "https://www.smallslive.com/livestream/",
+        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
+        "stream_url": "https://www.smallslive.com/events/34640-eduardo-belo-quintet/"
+      },
+      "id": "smalls-2117828fba5f8678052c",
+      "source": "smalls",
+      "venue": "Smalls Jazz Club",
+      "source_type": "Club",
+      "region": "North America",
+      "country": "United States",
+      "city": "New York",
+      "timezone": "America/New_York",
+      "last_verified_at": "2026-12-23T08:23:21.342Z",
+      "stale": false,
+      "review_method": "automatic"
+    },
+    {
+      "title": "Quintin Harris Trio",
+      "start": "2026-12-24T03:30:00.000Z",
+      "end": null,
+      "type": "Small ensemble",
+      "artists": [
+        "Quintin Harris / Piano",
+        "Griffin Fink / Bass",
+        "Anton Kot / Drums"
+      ],
+      "instruments": [
+        "Piano",
+        "Bass",
+        "Drums"
+      ],
+      "program": "Quintin Harris / Piano · Griffin Fink / Bass · Anton Kot / Drums",
+      "set": 2,
+      "free": true,
+      "jazz": true,
+      "access": "none",
+      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
+      "event_url": "https://www.smallslive.com/events/34587-quintin-harris-trio/",
+      "stream_url": "https://www.smallslive.com/livestream/",
+      "watch_kind": "venue",
+      "evidence": {
+        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
+        "free_url": "https://www.smallslive.com/livestream/",
+        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
+        "stream_url": "https://www.smallslive.com/events/34587-quintin-harris-trio/"
+      },
+      "id": "mezzrow-0d8171b51eca825306e1",
+      "source": "mezzrow",
+      "venue": "Mezzrow",
+      "source_type": "Club",
+      "region": "North America",
+      "country": "United States",
+      "city": "New York",
+      "timezone": "America/New_York",
+      "last_verified_at": "2026-12-23T08:23:21.342Z",
+      "stale": false,
+      "review_method": "automatic"
+    },
+    {
+      "title": "Eduardo Belo Quintet",
+      "start": "2026-12-24T03:30:00.000Z",
+      "end": null,
+      "type": "Small ensemble",
+      "artists": [
+        "Eduardo Belo / Bass",
+        "Itai Kriss / Flute",
+        "Vitor Goncalves / Piano",
+        "Rogerio Boccato / Percussion",
+        "Dennis Bulhões / Drums"
+      ],
+      "instruments": [
+        "Bass",
+        "Flute",
+        "Piano",
+        "Percussion",
+        "Drums"
+      ],
+      "program": "Eduardo Belo / Bass · Itai Kriss / Flute · Vitor Goncalves / Piano · Rogerio Boccato / Percussion · Dennis Bulhões / Drums",
+      "set": 2,
+      "free": true,
+      "jazz": true,
+      "access": "none",
+      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
+      "event_url": "https://www.smallslive.com/events/34640-eduardo-belo-quintet/",
+      "stream_url": "https://www.smallslive.com/livestream/",
+      "watch_kind": "venue",
+      "evidence": {
+        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
+        "free_url": "https://www.smallslive.com/livestream/",
+        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
+        "stream_url": "https://www.smallslive.com/events/34640-eduardo-belo-quintet/"
+      },
+      "id": "smalls-4090773e14ab3e41efc7",
+      "source": "smalls",
+      "venue": "Smalls Jazz Club",
+      "source_type": "Club",
+      "region": "North America",
+      "country": "United States",
+      "city": "New York",
+      "timezone": "America/New_York",
+      "last_verified_at": "2026-12-23T08:23:21.342Z",
+      "stale": false,
+      "review_method": "automatic"
+    },
+    {
+      "title": "Jam Session Hosted By Carlos Abadie",
+      "start": "2026-12-24T04:55:00.000Z",
+      "end": "2026-12-24T09:00:00.000Z",
+      "type": "Jam session",
+      "artists": [
+        "Carlos Abadie / Trumpet",
+        "Theo Hill / Piano",
+        "Ahmed McLemore / Bass",
+        "Jacob Smith / Drums",
+        "Wayne Escoffery / Tenor Sax"
+      ],
+      "instruments": [
+        "Trumpet",
+        "Piano",
+        "Bass",
+        "Drums",
+        "Tenor Sax"
+      ],
+      "program": "Carlos Abadie / Trumpet · Theo Hill / Piano · Ahmed McLemore / Bass · Jacob Smith / Drums · Wayne Escoffery / Tenor Sax",
+      "set": null,
+      "free": true,
+      "jazz": true,
+      "access": "none",
+      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
+      "event_url": "https://www.smallslive.com/events/34516-jam-session-hosted-by-carlos-abadie/",
+      "stream_url": "https://www.smallslive.com/livestream/",
+      "watch_kind": "venue",
+      "evidence": {
+        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
+        "free_url": "https://www.smallslive.com/livestream/",
+        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
+        "stream_url": "https://www.smallslive.com/events/34516-jam-session-hosted-by-carlos-abadie/"
+      },
+      "id": "smalls-110cd1831411ca054c8d",
+      "source": "smalls",
+      "venue": "Smalls Jazz Club",
+      "source_type": "Club",
+      "region": "North America",
+      "country": "United States",
+      "city": "New York",
+      "timezone": "America/New_York",
+      "last_verified_at": "2026-12-23T08:23:21.342Z",
       "stale": false,
       "review_method": "automatic"
     },
@@ -520,7 +532,7 @@
       "country": "United States",
       "city": "Cleveland",
       "timezone": "America/New_York",
-      "last_verified_at": "2026-12-22T08:23:42.695Z",
+      "last_verified_at": "2026-12-23T08:23:21.342Z",
       "stale": false,
       "review_method": "automatic"
     }
