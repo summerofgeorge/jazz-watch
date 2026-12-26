@@ -1,39 +1,39 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T08:23:20.230Z",
+  "generated_at": "2026-12-26T08:21:17.021Z",
   "lookahead_days": 45,
   "stale_after_days": 14,
   "scope": "Selective free jazz livestreams; source publishing windows vary.",
   "collection": {
-    "requests": 22,
+    "requests": 24,
     "request_limit": 60,
-    "response_bytes": 1485867,
-    "duration_ms": 147447
+    "response_bytes": 1698003,
+    "duration_ms": 167546
   },
   "sources": [
     {
       "source": "smalls",
       "status": "healthy",
-      "count": 6,
-      "last_verified_at": "2026-12-25T08:23:20.230Z",
-      "requests": 9,
-      "duration_ms": 80586
+      "count": 7,
+      "last_verified_at": "2026-12-26T08:21:17.021Z",
+      "requests": 10,
+      "duration_ms": 90657
     },
     {
       "source": "mezzrow",
       "status": "healthy",
       "count": 5,
-      "last_verified_at": "2026-12-25T08:23:20.230Z",
-      "requests": 5,
-      "duration_ms": 49963
+      "last_verified_at": "2026-12-26T08:21:17.021Z",
+      "requests": 6,
+      "duration_ms": 60149
     },
     {
       "source": "bop-stop",
       "status": "healthy",
       "count": 1,
-      "last_verified_at": "2026-12-25T08:23:20.230Z",
+      "last_verified_at": "2026-12-26T08:21:17.021Z",
       "requests": 6,
-      "duration_ms": 15191
+      "duration_ms": 15120
     },
     {
       "source": "city-of-asylum",
@@ -41,7 +41,7 @@
       "count": 0,
       "error": "City of Asylum visible date mismatch",
       "requests": 2,
-      "duration_ms": 1707
+      "duration_ms": 1620
     },
     {
       "source": "hancock",
@@ -63,432 +63,6 @@
     }
   ],
   "events": [
-    {
-      "title": "X-MAS EVE JAM hosted by Ben Barnett",
-      "start": "2026-12-25T04:55:00.000Z",
-      "end": "2026-12-25T09:00:00.000Z",
-      "type": "Jam session",
-      "artists": [
-        "Ben Barnett / Trombone",
-        "Ray Gallon / Piano",
-        "Ahmed McLemore / Bass",
-        "Aleksi Heinola / Drums"
-      ],
-      "instruments": [
-        "Trombone",
-        "Piano",
-        "Bass",
-        "Drums"
-      ],
-      "program": "Ben Barnett / Trombone · Ray Gallon / Piano · Ahmed McLemore / Bass · Aleksi Heinola / Drums",
-      "set": null,
-      "free": true,
-      "jazz": true,
-      "access": "none",
-      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34528-x-mas-eve-jam-hosted-by-ben-barnett/",
-      "stream_url": "https://www.smallslive.com/livestream/",
-      "watch_kind": "venue",
-      "evidence": {
-        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
-        "free_url": "https://www.smallslive.com/livestream/",
-        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34528-x-mas-eve-jam-hosted-by-ben-barnett/"
-      },
-      "id": "smalls-82483263bb2aed41edaf",
-      "source": "smalls",
-      "venue": "Smalls Jazz Club",
-      "source_type": "Club",
-      "region": "North America",
-      "country": "United States",
-      "city": "New York",
-      "timezone": "America/New_York",
-      "last_verified_at": "2026-12-25T08:23:20.230Z",
-      "stale": false,
-      "review_method": "automatic"
-    },
-    {
-      "title": "Imani Rousselle Trio",
-      "start": "2026-12-25T23:00:00.000Z",
-      "end": null,
-      "type": "Vocal jazz",
-      "artists": [
-        "Imani Rousselle / Vocalist",
-        "Maki Nientao / Piano",
-        "Jason Maximo Clotter / Bass"
-      ],
-      "instruments": [
-        "Vocalist",
-        "Piano",
-        "Bass"
-      ],
-      "program": "Imani Rousselle / Vocalist · Maki Nientao / Piano · Jason Maximo Clotter / Bass",
-      "set": 1,
-      "free": true,
-      "jazz": true,
-      "access": "none",
-      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34588-imani-rousselle-trio/",
-      "stream_url": "https://www.smallslive.com/livestream/",
-      "watch_kind": "venue",
-      "evidence": {
-        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
-        "free_url": "https://www.smallslive.com/livestream/",
-        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34588-imani-rousselle-trio/"
-      },
-      "id": "mezzrow-b89e454605f90c18f50d",
-      "source": "mezzrow",
-      "venue": "Mezzrow",
-      "source_type": "Club",
-      "region": "North America",
-      "country": "United States",
-      "city": "New York",
-      "timezone": "America/New_York",
-      "last_verified_at": "2026-12-25T08:23:20.230Z",
-      "stale": false,
-      "review_method": "automatic"
-    },
-    {
-      "title": "Waldron Mahdi Ricks Quintet",
-      "start": "2026-12-25T23:00:00.000Z",
-      "end": null,
-      "type": "Small ensemble",
-      "artists": [
-        "Waldron Mahdi Ricks / Trumpet",
-        "Dave Mullen / Tenor Sax",
-        "Kuba Cichocki / Piano",
-        "Belden Bullock / Bass",
-        "Steve Johns / Drums"
-      ],
-      "instruments": [
-        "Trumpet",
-        "Tenor Sax",
-        "Piano",
-        "Bass",
-        "Drums"
-      ],
-      "program": "Waldron Mahdi Ricks / Trumpet · Dave Mullen / Tenor Sax · Kuba Cichocki / Piano · Belden Bullock / Bass · Steve Johns / Drums",
-      "set": 1,
-      "free": true,
-      "jazz": true,
-      "access": "none",
-      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34626-waldron-mahdi-ricks-quintet/",
-      "stream_url": "https://www.smallslive.com/livestream/",
-      "watch_kind": "venue",
-      "evidence": {
-        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
-        "free_url": "https://www.smallslive.com/livestream/",
-        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34626-waldron-mahdi-ricks-quintet/"
-      },
-      "id": "smalls-501bf518e662bdd36645",
-      "source": "smalls",
-      "venue": "Smalls Jazz Club",
-      "source_type": "Club",
-      "region": "North America",
-      "country": "United States",
-      "city": "New York",
-      "timezone": "America/New_York",
-      "last_verified_at": "2026-12-25T08:23:20.230Z",
-      "stale": false,
-      "review_method": "automatic"
-    },
-    {
-      "title": "Imani Rousselle Trio",
-      "start": "2026-12-26T00:30:00.000Z",
-      "end": null,
-      "type": "Vocal jazz",
-      "artists": [
-        "Imani Rousselle / Vocalist",
-        "Maki Nientao / Piano",
-        "Jason Maximo Clotter / Bass"
-      ],
-      "instruments": [
-        "Vocalist",
-        "Piano",
-        "Bass"
-      ],
-      "program": "Imani Rousselle / Vocalist · Maki Nientao / Piano · Jason Maximo Clotter / Bass",
-      "set": 2,
-      "free": true,
-      "jazz": true,
-      "access": "none",
-      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34588-imani-rousselle-trio/",
-      "stream_url": "https://www.smallslive.com/livestream/",
-      "watch_kind": "venue",
-      "evidence": {
-        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
-        "free_url": "https://www.smallslive.com/livestream/",
-        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34588-imani-rousselle-trio/"
-      },
-      "id": "mezzrow-1edbd703a1e5a9c42dbe",
-      "source": "mezzrow",
-      "venue": "Mezzrow",
-      "source_type": "Club",
-      "region": "North America",
-      "country": "United States",
-      "city": "New York",
-      "timezone": "America/New_York",
-      "last_verified_at": "2026-12-25T08:23:20.230Z",
-      "stale": false,
-      "review_method": "automatic"
-    },
-    {
-      "title": "Waldron Mahdi Ricks Quintet",
-      "start": "2026-12-26T00:30:00.000Z",
-      "end": null,
-      "type": "Small ensemble",
-      "artists": [
-        "Waldron Mahdi Ricks / Trumpet",
-        "Dave Mullen / Tenor Sax",
-        "Kuba Cichocki / Piano",
-        "Belden Bullock / Bass",
-        "Steve Johns / Drums"
-      ],
-      "instruments": [
-        "Trumpet",
-        "Tenor Sax",
-        "Piano",
-        "Bass",
-        "Drums"
-      ],
-      "program": "Waldron Mahdi Ricks / Trumpet · Dave Mullen / Tenor Sax · Kuba Cichocki / Piano · Belden Bullock / Bass · Steve Johns / Drums",
-      "set": 2,
-      "free": true,
-      "jazz": true,
-      "access": "none",
-      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34626-waldron-mahdi-ricks-quintet/",
-      "stream_url": "https://www.smallslive.com/livestream/",
-      "watch_kind": "venue",
-      "evidence": {
-        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
-        "free_url": "https://www.smallslive.com/livestream/",
-        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34626-waldron-mahdi-ricks-quintet/"
-      },
-      "id": "smalls-465009e40369d87ce4cc",
-      "source": "smalls",
-      "venue": "Smalls Jazz Club",
-      "source_type": "Club",
-      "region": "North America",
-      "country": "United States",
-      "city": "New York",
-      "timezone": "America/New_York",
-      "last_verified_at": "2026-12-25T08:23:20.230Z",
-      "stale": false,
-      "review_method": "automatic"
-    },
-    {
-      "title": "David Kikoski Solo Piano",
-      "start": "2026-12-26T02:00:00.000Z",
-      "end": null,
-      "type": "Small ensemble",
-      "artists": [
-        "David Kikoski / Piano"
-      ],
-      "instruments": [
-        "Piano"
-      ],
-      "program": "David Kikoski / Piano",
-      "set": 1,
-      "free": true,
-      "jazz": true,
-      "access": "none",
-      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34590-david-kikoski-solo-piano/",
-      "stream_url": "https://www.smallslive.com/livestream/",
-      "watch_kind": "venue",
-      "evidence": {
-        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
-        "free_url": "https://www.smallslive.com/livestream/",
-        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34590-david-kikoski-solo-piano/"
-      },
-      "id": "mezzrow-94ac8765ef282bfc1f50",
-      "source": "mezzrow",
-      "venue": "Mezzrow",
-      "source_type": "Club",
-      "region": "North America",
-      "country": "United States",
-      "city": "New York",
-      "timezone": "America/New_York",
-      "last_verified_at": "2026-12-25T08:23:20.230Z",
-      "stale": false,
-      "review_method": "automatic"
-    },
-    {
-      "title": "Asante Santi Debriano Sextet",
-      "start": "2026-12-26T02:00:00.000Z",
-      "end": null,
-      "type": "Small ensemble",
-      "artists": [
-        "Asante Santi Debriano / Bass",
-        "Michael Cruse / Trumpet",
-        "Tommy Morimoto / Tenor Sax",
-        "Ray Scro / Baritone Sax",
-        "Elio Villafranca / Piano"
-      ],
-      "instruments": [
-        "Bass",
-        "Trumpet",
-        "Tenor Sax",
-        "Baritone Sax",
-        "Piano"
-      ],
-      "program": "Asante Santi Debriano / Bass · Michael Cruse / Trumpet · Tommy Morimoto / Tenor Sax · Ray Scro / Baritone Sax · Elio Villafranca / Piano",
-      "set": 1,
-      "free": true,
-      "jazz": true,
-      "access": "none",
-      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34627-asante-santi-debriano-sextet/",
-      "stream_url": "https://www.smallslive.com/livestream/",
-      "watch_kind": "venue",
-      "evidence": {
-        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
-        "free_url": "https://www.smallslive.com/livestream/",
-        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34627-asante-santi-debriano-sextet/"
-      },
-      "id": "smalls-92e720d6d0f2ca217c8b",
-      "source": "smalls",
-      "venue": "Smalls Jazz Club",
-      "source_type": "Club",
-      "region": "North America",
-      "country": "United States",
-      "city": "New York",
-      "timezone": "America/New_York",
-      "last_verified_at": "2026-12-25T08:23:20.230Z",
-      "stale": false,
-      "review_method": "automatic"
-    },
-    {
-      "title": "David Kikoski Solo Piano",
-      "start": "2026-12-26T03:30:00.000Z",
-      "end": null,
-      "type": "Small ensemble",
-      "artists": [
-        "David Kikoski / Piano"
-      ],
-      "instruments": [
-        "Piano"
-      ],
-      "program": "David Kikoski / Piano",
-      "set": 2,
-      "free": true,
-      "jazz": true,
-      "access": "none",
-      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34590-david-kikoski-solo-piano/",
-      "stream_url": "https://www.smallslive.com/livestream/",
-      "watch_kind": "venue",
-      "evidence": {
-        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
-        "free_url": "https://www.smallslive.com/livestream/",
-        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34590-david-kikoski-solo-piano/"
-      },
-      "id": "mezzrow-ea0268a6bce6e9cd1377",
-      "source": "mezzrow",
-      "venue": "Mezzrow",
-      "source_type": "Club",
-      "region": "North America",
-      "country": "United States",
-      "city": "New York",
-      "timezone": "America/New_York",
-      "last_verified_at": "2026-12-25T08:23:20.230Z",
-      "stale": false,
-      "review_method": "automatic"
-    },
-    {
-      "title": "Asante Santi Debriano Sextet",
-      "start": "2026-12-26T03:30:00.000Z",
-      "end": null,
-      "type": "Small ensemble",
-      "artists": [
-        "Asante Santi Debriano / Bass",
-        "Michael Cruse / Trumpet",
-        "Tommy Morimoto / Tenor Sax",
-        "Ray Scro / Baritone Sax",
-        "Elio Villafranca / Piano"
-      ],
-      "instruments": [
-        "Bass",
-        "Trumpet",
-        "Tenor Sax",
-        "Baritone Sax",
-        "Piano"
-      ],
-      "program": "Asante Santi Debriano / Bass · Michael Cruse / Trumpet · Tommy Morimoto / Tenor Sax · Ray Scro / Baritone Sax · Elio Villafranca / Piano",
-      "set": 2,
-      "free": true,
-      "jazz": true,
-      "access": "none",
-      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34627-asante-santi-debriano-sextet/",
-      "stream_url": "https://www.smallslive.com/livestream/",
-      "watch_kind": "venue",
-      "evidence": {
-        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
-        "free_url": "https://www.smallslive.com/livestream/",
-        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34627-asante-santi-debriano-sextet/"
-      },
-      "id": "smalls-02c26918229d040aa68f",
-      "source": "smalls",
-      "venue": "Smalls Jazz Club",
-      "source_type": "Club",
-      "region": "North America",
-      "country": "United States",
-      "city": "New York",
-      "timezone": "America/New_York",
-      "last_verified_at": "2026-12-25T08:23:20.230Z",
-      "stale": false,
-      "review_method": "automatic"
-    },
-    {
-      "title": "Round Midnight Solo Piano with Jihee Heo",
-      "start": "2026-12-26T04:55:00.000Z",
-      "end": "2026-12-26T06:00:00.000Z",
-      "type": "Small ensemble",
-      "artists": [
-        "Jihee Heo / Piano"
-      ],
-      "instruments": [
-        "Piano"
-      ],
-      "program": "Jihee Heo / Piano",
-      "set": null,
-      "free": true,
-      "jazz": true,
-      "access": "none",
-      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34731-round-midnight-solo-piano-with-jihee-heo/",
-      "stream_url": "https://www.smallslive.com/livestream/",
-      "watch_kind": "venue",
-      "evidence": {
-        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
-        "free_url": "https://www.smallslive.com/livestream/",
-        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34731-round-midnight-solo-piano-with-jihee-heo/"
-      },
-      "id": "mezzrow-834c824353e9daebb062",
-      "source": "mezzrow",
-      "venue": "Mezzrow",
-      "source_type": "Club",
-      "region": "North America",
-      "country": "United States",
-      "city": "New York",
-      "timezone": "America/New_York",
-      "last_verified_at": "2026-12-25T08:23:20.230Z",
-      "stale": false,
-      "review_method": "automatic"
-    },
     {
       "title": "Saul Rubin Zebtet",
       "start": "2026-12-26T04:55:00.000Z",
@@ -529,7 +103,475 @@
       "country": "United States",
       "city": "New York",
       "timezone": "America/New_York",
-      "last_verified_at": "2026-12-25T08:23:20.230Z",
+      "last_verified_at": "2026-12-26T08:21:17.021Z",
+      "stale": false,
+      "review_method": "automatic"
+    },
+    {
+      "title": "Smalls Afternoon Jam Session Hosted by Marc Devine",
+      "start": "2026-12-26T19:00:00.000Z",
+      "end": "2026-12-26T22:15:00.000Z",
+      "type": "Jam session",
+      "artists": [
+        "Marc Devine / Piano",
+        "Yuma Takagi / Bass",
+        "Keith Balla / Drums"
+      ],
+      "instruments": [
+        "Piano",
+        "Bass",
+        "Drums"
+      ],
+      "program": "Marc Devine / Piano · Yuma Takagi / Bass · Keith Balla / Drums",
+      "set": null,
+      "free": true,
+      "jazz": true,
+      "access": "none",
+      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
+      "event_url": "https://www.smallslive.com/events/35003-smalls-afternoon-jam-session-hosted-by-marc-devine/",
+      "stream_url": "https://www.smallslive.com/livestream/",
+      "watch_kind": "venue",
+      "evidence": {
+        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
+        "free_url": "https://www.smallslive.com/livestream/",
+        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
+        "stream_url": "https://www.smallslive.com/events/35003-smalls-afternoon-jam-session-hosted-by-marc-devine/"
+      },
+      "id": "smalls-75dceeef044a3f033b60",
+      "source": "smalls",
+      "venue": "Smalls Jazz Club",
+      "source_type": "Club",
+      "region": "North America",
+      "country": "United States",
+      "city": "New York",
+      "timezone": "America/New_York",
+      "last_verified_at": "2026-12-26T08:21:17.021Z",
+      "stale": false,
+      "review_method": "automatic"
+    },
+    {
+      "title": "Imani Rousselle Trio",
+      "start": "2026-12-26T23:00:00.000Z",
+      "end": null,
+      "type": "Vocal jazz",
+      "artists": [
+        "Imani Rousselle / Vocalist",
+        "Maki Nientao / Piano",
+        "Jason Maximo Clotter / Bass"
+      ],
+      "instruments": [
+        "Vocalist",
+        "Piano",
+        "Bass"
+      ],
+      "program": "Imani Rousselle / Vocalist · Maki Nientao / Piano · Jason Maximo Clotter / Bass",
+      "set": 1,
+      "free": true,
+      "jazz": true,
+      "access": "none",
+      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
+      "event_url": "https://www.smallslive.com/events/34589-imani-rousselle-trio/",
+      "stream_url": "https://www.smallslive.com/livestream/",
+      "watch_kind": "venue",
+      "evidence": {
+        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
+        "free_url": "https://www.smallslive.com/livestream/",
+        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
+        "stream_url": "https://www.smallslive.com/events/34589-imani-rousselle-trio/"
+      },
+      "id": "mezzrow-b8a493316315e6c548c4",
+      "source": "mezzrow",
+      "venue": "Mezzrow",
+      "source_type": "Club",
+      "region": "North America",
+      "country": "United States",
+      "city": "New York",
+      "timezone": "America/New_York",
+      "last_verified_at": "2026-12-26T08:21:17.021Z",
+      "stale": false,
+      "review_method": "automatic"
+    },
+    {
+      "title": "Waldron Mahdi Ricks Quintet",
+      "start": "2026-12-26T23:00:00.000Z",
+      "end": null,
+      "type": "Small ensemble",
+      "artists": [
+        "Waldron Mahdi Ricks / Trumpet",
+        "Dave Mullen / Tenor Sax",
+        "Kuba Cichocki / Piano",
+        "Belden Bullock / Bass",
+        "Steve Johns / Drums"
+      ],
+      "instruments": [
+        "Trumpet",
+        "Tenor Sax",
+        "Piano",
+        "Bass",
+        "Drums"
+      ],
+      "program": "Waldron Mahdi Ricks / Trumpet · Dave Mullen / Tenor Sax · Kuba Cichocki / Piano · Belden Bullock / Bass · Steve Johns / Drums",
+      "set": 1,
+      "free": true,
+      "jazz": true,
+      "access": "none",
+      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
+      "event_url": "https://www.smallslive.com/events/34628-waldron-mahdi-ricks-quintet/",
+      "stream_url": "https://www.smallslive.com/livestream/",
+      "watch_kind": "venue",
+      "evidence": {
+        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
+        "free_url": "https://www.smallslive.com/livestream/",
+        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
+        "stream_url": "https://www.smallslive.com/events/34628-waldron-mahdi-ricks-quintet/"
+      },
+      "id": "smalls-2abaab5472f329fd9654",
+      "source": "smalls",
+      "venue": "Smalls Jazz Club",
+      "source_type": "Club",
+      "region": "North America",
+      "country": "United States",
+      "city": "New York",
+      "timezone": "America/New_York",
+      "last_verified_at": "2026-12-26T08:21:17.021Z",
+      "stale": false,
+      "review_method": "automatic"
+    },
+    {
+      "title": "Imani Rousselle Trio",
+      "start": "2026-12-27T00:30:00.000Z",
+      "end": null,
+      "type": "Vocal jazz",
+      "artists": [
+        "Imani Rousselle / Vocalist",
+        "Maki Nientao / Piano",
+        "Jason Maximo Clotter / Bass"
+      ],
+      "instruments": [
+        "Vocalist",
+        "Piano",
+        "Bass"
+      ],
+      "program": "Imani Rousselle / Vocalist · Maki Nientao / Piano · Jason Maximo Clotter / Bass",
+      "set": 2,
+      "free": true,
+      "jazz": true,
+      "access": "none",
+      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
+      "event_url": "https://www.smallslive.com/events/34589-imani-rousselle-trio/",
+      "stream_url": "https://www.smallslive.com/livestream/",
+      "watch_kind": "venue",
+      "evidence": {
+        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
+        "free_url": "https://www.smallslive.com/livestream/",
+        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
+        "stream_url": "https://www.smallslive.com/events/34589-imani-rousselle-trio/"
+      },
+      "id": "mezzrow-9b44f4393a0a5b081d56",
+      "source": "mezzrow",
+      "venue": "Mezzrow",
+      "source_type": "Club",
+      "region": "North America",
+      "country": "United States",
+      "city": "New York",
+      "timezone": "America/New_York",
+      "last_verified_at": "2026-12-26T08:21:17.021Z",
+      "stale": false,
+      "review_method": "automatic"
+    },
+    {
+      "title": "Waldron Mahdi Ricks Quintet",
+      "start": "2026-12-27T00:30:00.000Z",
+      "end": null,
+      "type": "Small ensemble",
+      "artists": [
+        "Waldron Mahdi Ricks / Trumpet",
+        "Dave Mullen / Tenor Sax",
+        "Kuba Cichocki / Piano",
+        "Belden Bullock / Bass",
+        "Steve Johns / Drums"
+      ],
+      "instruments": [
+        "Trumpet",
+        "Tenor Sax",
+        "Piano",
+        "Bass",
+        "Drums"
+      ],
+      "program": "Waldron Mahdi Ricks / Trumpet · Dave Mullen / Tenor Sax · Kuba Cichocki / Piano · Belden Bullock / Bass · Steve Johns / Drums",
+      "set": 2,
+      "free": true,
+      "jazz": true,
+      "access": "none",
+      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
+      "event_url": "https://www.smallslive.com/events/34628-waldron-mahdi-ricks-quintet/",
+      "stream_url": "https://www.smallslive.com/livestream/",
+      "watch_kind": "venue",
+      "evidence": {
+        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
+        "free_url": "https://www.smallslive.com/livestream/",
+        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
+        "stream_url": "https://www.smallslive.com/events/34628-waldron-mahdi-ricks-quintet/"
+      },
+      "id": "smalls-fac21e36fca00654b6a4",
+      "source": "smalls",
+      "venue": "Smalls Jazz Club",
+      "source_type": "Club",
+      "region": "North America",
+      "country": "United States",
+      "city": "New York",
+      "timezone": "America/New_York",
+      "last_verified_at": "2026-12-26T08:21:17.021Z",
+      "stale": false,
+      "review_method": "automatic"
+    },
+    {
+      "title": "David Kikoski Solo Piano",
+      "start": "2026-12-27T02:00:00.000Z",
+      "end": null,
+      "type": "Small ensemble",
+      "artists": [
+        "David Kikoski / Piano"
+      ],
+      "instruments": [
+        "Piano"
+      ],
+      "program": "David Kikoski / Piano",
+      "set": 1,
+      "free": true,
+      "jazz": true,
+      "access": "none",
+      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
+      "event_url": "https://www.smallslive.com/events/34591-david-kikoski-solo-piano/",
+      "stream_url": "https://www.smallslive.com/livestream/",
+      "watch_kind": "venue",
+      "evidence": {
+        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
+        "free_url": "https://www.smallslive.com/livestream/",
+        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
+        "stream_url": "https://www.smallslive.com/events/34591-david-kikoski-solo-piano/"
+      },
+      "id": "mezzrow-44cfe1a2857d53fc7fdf",
+      "source": "mezzrow",
+      "venue": "Mezzrow",
+      "source_type": "Club",
+      "region": "North America",
+      "country": "United States",
+      "city": "New York",
+      "timezone": "America/New_York",
+      "last_verified_at": "2026-12-26T08:21:17.021Z",
+      "stale": false,
+      "review_method": "automatic"
+    },
+    {
+      "title": "Asante Santi DeBriano Sextet",
+      "start": "2026-12-27T02:00:00.000Z",
+      "end": null,
+      "type": "Small ensemble",
+      "artists": [
+        "Asante Santi Debriano / Bass",
+        "Michael Cruse / Trumpet",
+        "Tommy Morimoto / Tenor Sax",
+        "Ray Scro / Baritone Sax",
+        "Elio Villafranca / Piano"
+      ],
+      "instruments": [
+        "Bass",
+        "Trumpet",
+        "Tenor Sax",
+        "Baritone Sax",
+        "Piano"
+      ],
+      "program": "Asante Santi Debriano / Bass · Michael Cruse / Trumpet · Tommy Morimoto / Tenor Sax · Ray Scro / Baritone Sax · Elio Villafranca / Piano",
+      "set": 1,
+      "free": true,
+      "jazz": true,
+      "access": "none",
+      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
+      "event_url": "https://www.smallslive.com/events/34629-asante-santi-debriano-sextet/",
+      "stream_url": "https://www.smallslive.com/livestream/",
+      "watch_kind": "venue",
+      "evidence": {
+        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
+        "free_url": "https://www.smallslive.com/livestream/",
+        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
+        "stream_url": "https://www.smallslive.com/events/34629-asante-santi-debriano-sextet/"
+      },
+      "id": "smalls-aa703b9ae0843330ddbd",
+      "source": "smalls",
+      "venue": "Smalls Jazz Club",
+      "source_type": "Club",
+      "region": "North America",
+      "country": "United States",
+      "city": "New York",
+      "timezone": "America/New_York",
+      "last_verified_at": "2026-12-26T08:21:17.021Z",
+      "stale": false,
+      "review_method": "automatic"
+    },
+    {
+      "title": "David Kikoski Solo Piano",
+      "start": "2026-12-27T03:30:00.000Z",
+      "end": null,
+      "type": "Small ensemble",
+      "artists": [
+        "David Kikoski / Piano"
+      ],
+      "instruments": [
+        "Piano"
+      ],
+      "program": "David Kikoski / Piano",
+      "set": 2,
+      "free": true,
+      "jazz": true,
+      "access": "none",
+      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
+      "event_url": "https://www.smallslive.com/events/34591-david-kikoski-solo-piano/",
+      "stream_url": "https://www.smallslive.com/livestream/",
+      "watch_kind": "venue",
+      "evidence": {
+        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
+        "free_url": "https://www.smallslive.com/livestream/",
+        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
+        "stream_url": "https://www.smallslive.com/events/34591-david-kikoski-solo-piano/"
+      },
+      "id": "mezzrow-42df473a70f51f7e06e2",
+      "source": "mezzrow",
+      "venue": "Mezzrow",
+      "source_type": "Club",
+      "region": "North America",
+      "country": "United States",
+      "city": "New York",
+      "timezone": "America/New_York",
+      "last_verified_at": "2026-12-26T08:21:17.021Z",
+      "stale": false,
+      "review_method": "automatic"
+    },
+    {
+      "title": "Asante Santi DeBriano Sextet",
+      "start": "2026-12-27T03:30:00.000Z",
+      "end": null,
+      "type": "Small ensemble",
+      "artists": [
+        "Asante Santi Debriano / Bass",
+        "Michael Cruse / Trumpet",
+        "Tommy Morimoto / Tenor Sax",
+        "Ray Scro / Baritone Sax",
+        "Elio Villafranca / Piano"
+      ],
+      "instruments": [
+        "Bass",
+        "Trumpet",
+        "Tenor Sax",
+        "Baritone Sax",
+        "Piano"
+      ],
+      "program": "Asante Santi Debriano / Bass · Michael Cruse / Trumpet · Tommy Morimoto / Tenor Sax · Ray Scro / Baritone Sax · Elio Villafranca / Piano",
+      "set": 2,
+      "free": true,
+      "jazz": true,
+      "access": "none",
+      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
+      "event_url": "https://www.smallslive.com/events/34629-asante-santi-debriano-sextet/",
+      "stream_url": "https://www.smallslive.com/livestream/",
+      "watch_kind": "venue",
+      "evidence": {
+        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
+        "free_url": "https://www.smallslive.com/livestream/",
+        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
+        "stream_url": "https://www.smallslive.com/events/34629-asante-santi-debriano-sextet/"
+      },
+      "id": "smalls-1f93232c738da66ade16",
+      "source": "smalls",
+      "venue": "Smalls Jazz Club",
+      "source_type": "Club",
+      "region": "North America",
+      "country": "United States",
+      "city": "New York",
+      "timezone": "America/New_York",
+      "last_verified_at": "2026-12-26T08:21:17.021Z",
+      "stale": false,
+      "review_method": "automatic"
+    },
+    {
+      "title": "Round Midnight Solo Piano with Jihee Heo",
+      "start": "2026-12-27T04:55:00.000Z",
+      "end": "2026-12-27T06:00:00.000Z",
+      "type": "Small ensemble",
+      "artists": [
+        "Jihee Heo / Piano"
+      ],
+      "instruments": [
+        "Piano"
+      ],
+      "program": "Jihee Heo / Piano",
+      "set": null,
+      "free": true,
+      "jazz": true,
+      "access": "none",
+      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
+      "event_url": "https://www.smallslive.com/events/34732-round-midnight-solo-piano-with-jihee-heo/",
+      "stream_url": "https://www.smallslive.com/livestream/",
+      "watch_kind": "venue",
+      "evidence": {
+        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
+        "free_url": "https://www.smallslive.com/livestream/",
+        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
+        "stream_url": "https://www.smallslive.com/events/34732-round-midnight-solo-piano-with-jihee-heo/"
+      },
+      "id": "mezzrow-e4306a89abfa74b3a64f",
+      "source": "mezzrow",
+      "venue": "Mezzrow",
+      "source_type": "Club",
+      "region": "North America",
+      "country": "United States",
+      "city": "New York",
+      "timezone": "America/New_York",
+      "last_verified_at": "2026-12-26T08:21:17.021Z",
+      "stale": false,
+      "review_method": "automatic"
+    },
+    {
+      "title": "Saul Rubin Zebtet",
+      "start": "2026-12-27T04:55:00.000Z",
+      "end": "2026-12-27T09:00:00.000Z",
+      "type": "Small ensemble",
+      "artists": [
+        "Saul Rubin / Guitar",
+        "Asaf Yuria / Tenor Sax",
+        "James Robbins / Bass",
+        "Eviatar Slivnik / Drums"
+      ],
+      "instruments": [
+        "Guitar",
+        "Tenor Sax",
+        "Bass",
+        "Drums"
+      ],
+      "program": "Saul Rubin / Guitar · Asaf Yuria / Tenor Sax · James Robbins / Bass · Eviatar Slivnik / Drums",
+      "set": null,
+      "free": true,
+      "jazz": true,
+      "access": "none",
+      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
+      "event_url": "https://www.smallslive.com/events/34722-saul-rubin-zebtet/",
+      "stream_url": "https://www.smallslive.com/livestream/",
+      "watch_kind": "venue",
+      "evidence": {
+        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
+        "free_url": "https://www.smallslive.com/livestream/",
+        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
+        "stream_url": "https://www.smallslive.com/events/34722-saul-rubin-zebtet/"
+      },
+      "id": "smalls-858297b42fdeb1c3ed4f",
+      "source": "smalls",
+      "venue": "Smalls Jazz Club",
+      "source_type": "Club",
+      "region": "North America",
+      "country": "United States",
+      "city": "New York",
+      "timezone": "America/New_York",
+      "last_verified_at": "2026-12-26T08:21:17.021Z",
       "stale": false,
       "review_method": "automatic"
     },
@@ -560,7 +602,7 @@
       "country": "United States",
       "city": "Cleveland",
       "timezone": "America/New_York",
-      "last_verified_at": "2026-12-25T08:23:20.230Z",
+      "last_verified_at": "2026-12-26T08:21:17.021Z",
       "stale": false,
       "review_method": "automatic"
     }
