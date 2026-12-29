@@ -1,39 +1,39 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T08:25:34.891Z",
+  "generated_at": "2026-12-29T08:23:52.556Z",
   "lookahead_days": 45,
   "stale_after_days": 14,
   "scope": "Selective free jazz livestreams; source publishing windows vary.",
   "collection": {
-    "requests": 22,
+    "requests": 21,
     "request_limit": 60,
-    "response_bytes": 1521420,
-    "duration_ms": 147183
+    "response_bytes": 1444394,
+    "duration_ms": 137242
   },
   "sources": [
     {
       "source": "smalls",
       "status": "healthy",
       "count": 6,
-      "last_verified_at": "2026-12-28T08:25:34.891Z",
-      "requests": 10,
-      "duration_ms": 90489
+      "last_verified_at": "2026-12-29T08:23:52.556Z",
+      "requests": 9,
+      "duration_ms": 80368
     },
     {
       "source": "mezzrow",
       "status": "healthy",
       "count": 4,
-      "last_verified_at": "2026-12-28T08:25:34.891Z",
+      "last_verified_at": "2026-12-29T08:23:52.556Z",
       "requests": 4,
-      "duration_ms": 39945
+      "duration_ms": 40087
     },
     {
       "source": "bop-stop",
       "status": "healthy",
       "count": 1,
-      "last_verified_at": "2026-12-28T08:25:34.891Z",
+      "last_verified_at": "2026-12-29T08:23:52.556Z",
       "requests": 6,
-      "duration_ms": 15111
+      "duration_ms": 15162
     },
     {
       "source": "city-of-asylum",
@@ -41,7 +41,7 @@
       "count": 0,
       "error": "City of Asylum visible date mismatch",
       "requests": 2,
-      "duration_ms": 1638
+      "duration_ms": 1625
     },
     {
       "source": "hancock",
@@ -63,400 +63,6 @@
     }
   ],
   "events": [
-    {
-      "title": "Jam Session Hosted By Panas Athanatos",
-      "start": "2026-12-28T04:55:00.000Z",
-      "end": "2026-12-28T09:00:00.000Z",
-      "type": "Jam session",
-      "artists": [
-        "Panas Athanatos / Guitar",
-        "John Webber / Bass",
-        "Jason Tiemann / Drums"
-      ],
-      "instruments": [
-        "Guitar",
-        "Bass",
-        "Drums"
-      ],
-      "program": "Panas Athanatos / Guitar · John Webber / Bass · Jason Tiemann / Drums",
-      "set": null,
-      "free": true,
-      "jazz": true,
-      "access": "none",
-      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34674-jam-session-hosted-by-panas-athanatos/",
-      "stream_url": "https://www.smallslive.com/livestream/",
-      "watch_kind": "venue",
-      "evidence": {
-        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
-        "free_url": "https://www.smallslive.com/livestream/",
-        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34674-jam-session-hosted-by-panas-athanatos/"
-      },
-      "id": "smalls-9019f7514349bc1088eb",
-      "source": "smalls",
-      "venue": "Smalls Jazz Club",
-      "source_type": "Club",
-      "region": "North America",
-      "country": "United States",
-      "city": "New York",
-      "timezone": "America/New_York",
-      "last_verified_at": "2026-12-28T08:25:34.891Z",
-      "stale": false,
-      "review_method": "automatic"
-    },
-    {
-      "title": "Alan Broadbent Trio",
-      "start": "2026-12-28T23:00:00.000Z",
-      "end": null,
-      "type": "Small ensemble",
-      "artists": [
-        "Alan Broadbent / Piano",
-        "Harvie S / Bass",
-        "Billy Mintz / Drums"
-      ],
-      "instruments": [
-        "Piano",
-        "Bass",
-        "Drums"
-      ],
-      "program": "Alan Broadbent / Piano · Harvie S / Bass · Billy Mintz / Drums",
-      "set": 1,
-      "free": true,
-      "jazz": true,
-      "access": "none",
-      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34655-alan-broadbent-trio/",
-      "stream_url": "https://www.smallslive.com/livestream/",
-      "watch_kind": "venue",
-      "evidence": {
-        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
-        "free_url": "https://www.smallslive.com/livestream/",
-        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34655-alan-broadbent-trio/"
-      },
-      "id": "mezzrow-f0482d2705d869478320",
-      "source": "mezzrow",
-      "venue": "Mezzrow",
-      "source_type": "Club",
-      "region": "North America",
-      "country": "United States",
-      "city": "New York",
-      "timezone": "America/New_York",
-      "last_verified_at": "2026-12-28T08:25:34.891Z",
-      "stale": false,
-      "review_method": "automatic"
-    },
-    {
-      "title": "Eliot Zigmund Quintet",
-      "start": "2026-12-28T23:00:00.000Z",
-      "end": null,
-      "type": "Small ensemble",
-      "artists": [
-        "Eliot Zigmund / Drums",
-        "Rick Savage / Trumpet",
-        "Matt Garrison / Tenor Sax",
-        "David Janeway / Piano",
-        "David Kingsnorth / Bass"
-      ],
-      "instruments": [
-        "Drums",
-        "Trumpet",
-        "Tenor Sax",
-        "Piano",
-        "Bass"
-      ],
-      "program": "Eliot Zigmund / Drums · Rick Savage / Trumpet · Matt Garrison / Tenor Sax · David Janeway / Piano · David Kingsnorth / Bass",
-      "set": 1,
-      "free": true,
-      "jazz": true,
-      "access": "none",
-      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34632-eliot-zigmund-quintet/",
-      "stream_url": "https://www.smallslive.com/livestream/",
-      "watch_kind": "venue",
-      "evidence": {
-        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
-        "free_url": "https://www.smallslive.com/livestream/",
-        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34632-eliot-zigmund-quintet/"
-      },
-      "id": "smalls-8610bd007b4bfb96c763",
-      "source": "smalls",
-      "venue": "Smalls Jazz Club",
-      "source_type": "Club",
-      "region": "North America",
-      "country": "United States",
-      "city": "New York",
-      "timezone": "America/New_York",
-      "last_verified_at": "2026-12-28T08:25:34.891Z",
-      "stale": false,
-      "review_method": "automatic"
-    },
-    {
-      "title": "Alan Broadbent Trio",
-      "start": "2026-12-29T00:30:00.000Z",
-      "end": null,
-      "type": "Small ensemble",
-      "artists": [
-        "Alan Broadbent / Piano",
-        "Harvie S / Bass",
-        "Billy Mintz / Drums"
-      ],
-      "instruments": [
-        "Piano",
-        "Bass",
-        "Drums"
-      ],
-      "program": "Alan Broadbent / Piano · Harvie S / Bass · Billy Mintz / Drums",
-      "set": 2,
-      "free": true,
-      "jazz": true,
-      "access": "none",
-      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34655-alan-broadbent-trio/",
-      "stream_url": "https://www.smallslive.com/livestream/",
-      "watch_kind": "venue",
-      "evidence": {
-        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
-        "free_url": "https://www.smallslive.com/livestream/",
-        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34655-alan-broadbent-trio/"
-      },
-      "id": "mezzrow-0a1c60a0a9d0e05d2994",
-      "source": "mezzrow",
-      "venue": "Mezzrow",
-      "source_type": "Club",
-      "region": "North America",
-      "country": "United States",
-      "city": "New York",
-      "timezone": "America/New_York",
-      "last_verified_at": "2026-12-28T08:25:34.891Z",
-      "stale": false,
-      "review_method": "automatic"
-    },
-    {
-      "title": "Eliot Zigmund Quintet",
-      "start": "2026-12-29T00:30:00.000Z",
-      "end": null,
-      "type": "Small ensemble",
-      "artists": [
-        "Eliot Zigmund / Drums",
-        "Rick Savage / Trumpet",
-        "Matt Garrison / Tenor Sax",
-        "David Janeway / Piano",
-        "David Kingsnorth / Bass"
-      ],
-      "instruments": [
-        "Drums",
-        "Trumpet",
-        "Tenor Sax",
-        "Piano",
-        "Bass"
-      ],
-      "program": "Eliot Zigmund / Drums · Rick Savage / Trumpet · Matt Garrison / Tenor Sax · David Janeway / Piano · David Kingsnorth / Bass",
-      "set": 2,
-      "free": true,
-      "jazz": true,
-      "access": "none",
-      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34632-eliot-zigmund-quintet/",
-      "stream_url": "https://www.smallslive.com/livestream/",
-      "watch_kind": "venue",
-      "evidence": {
-        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
-        "free_url": "https://www.smallslive.com/livestream/",
-        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34632-eliot-zigmund-quintet/"
-      },
-      "id": "smalls-910c8f134fec793af5ba",
-      "source": "smalls",
-      "venue": "Smalls Jazz Club",
-      "source_type": "Club",
-      "region": "North America",
-      "country": "United States",
-      "city": "New York",
-      "timezone": "America/New_York",
-      "last_verified_at": "2026-12-28T08:25:34.891Z",
-      "stale": false,
-      "review_method": "automatic"
-    },
-    {
-      "title": "Pasquale Grasso Quartet",
-      "start": "2026-12-29T02:00:00.000Z",
-      "end": null,
-      "type": "Small ensemble",
-      "artists": [
-        "Pasquale Grasso / Guitar",
-        "Pete Malinverni / Piano",
-        "Paul Gill / Bass",
-        "Keith Balla / Drums"
-      ],
-      "instruments": [
-        "Guitar",
-        "Piano",
-        "Bass",
-        "Drums"
-      ],
-      "program": "Pasquale Grasso / Guitar · Pete Malinverni / Piano · Paul Gill / Bass · Keith Balla / Drums",
-      "set": 1,
-      "free": true,
-      "jazz": true,
-      "access": "none",
-      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34660-pasquale-grasso-quartet/",
-      "stream_url": "https://www.smallslive.com/livestream/",
-      "watch_kind": "venue",
-      "evidence": {
-        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
-        "free_url": "https://www.smallslive.com/livestream/",
-        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34660-pasquale-grasso-quartet/"
-      },
-      "id": "mezzrow-8c757e9ce82818f86290",
-      "source": "mezzrow",
-      "venue": "Mezzrow",
-      "source_type": "Club",
-      "region": "North America",
-      "country": "United States",
-      "city": "New York",
-      "timezone": "America/New_York",
-      "last_verified_at": "2026-12-28T08:25:34.891Z",
-      "stale": false,
-      "review_method": "automatic"
-    },
-    {
-      "title": "Mike Clark Quartet",
-      "start": "2026-12-29T02:00:00.000Z",
-      "end": null,
-      "type": "Small ensemble",
-      "artists": [
-        "Mike Clark / Drums",
-        "Rico Jones / Tenor Sax",
-        "David Kikoski / Piano",
-        "Alexander Claffy / Bass"
-      ],
-      "instruments": [
-        "Drums",
-        "Tenor Sax",
-        "Piano",
-        "Bass"
-      ],
-      "program": "Mike Clark / Drums · Rico Jones / Tenor Sax · David Kikoski / Piano · Alexander Claffy / Bass",
-      "set": 1,
-      "free": true,
-      "jazz": true,
-      "access": "none",
-      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34633-mike-clark-quartet/",
-      "stream_url": "https://www.smallslive.com/livestream/",
-      "watch_kind": "venue",
-      "evidence": {
-        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
-        "free_url": "https://www.smallslive.com/livestream/",
-        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34633-mike-clark-quartet/"
-      },
-      "id": "smalls-8457c40db46591ba9427",
-      "source": "smalls",
-      "venue": "Smalls Jazz Club",
-      "source_type": "Club",
-      "region": "North America",
-      "country": "United States",
-      "city": "New York",
-      "timezone": "America/New_York",
-      "last_verified_at": "2026-12-28T08:25:34.891Z",
-      "stale": false,
-      "review_method": "automatic"
-    },
-    {
-      "title": "Pasquale Grasso Quartet",
-      "start": "2026-12-29T03:30:00.000Z",
-      "end": null,
-      "type": "Small ensemble",
-      "artists": [
-        "Pasquale Grasso / Guitar",
-        "Pete Malinverni / Piano",
-        "Paul Gill / Bass",
-        "Keith Balla / Drums"
-      ],
-      "instruments": [
-        "Guitar",
-        "Piano",
-        "Bass",
-        "Drums"
-      ],
-      "program": "Pasquale Grasso / Guitar · Pete Malinverni / Piano · Paul Gill / Bass · Keith Balla / Drums",
-      "set": 2,
-      "free": true,
-      "jazz": true,
-      "access": "none",
-      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34660-pasquale-grasso-quartet/",
-      "stream_url": "https://www.smallslive.com/livestream/",
-      "watch_kind": "venue",
-      "evidence": {
-        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
-        "free_url": "https://www.smallslive.com/livestream/",
-        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34660-pasquale-grasso-quartet/"
-      },
-      "id": "mezzrow-22c58dcdf7687b061cb0",
-      "source": "mezzrow",
-      "venue": "Mezzrow",
-      "source_type": "Club",
-      "region": "North America",
-      "country": "United States",
-      "city": "New York",
-      "timezone": "America/New_York",
-      "last_verified_at": "2026-12-28T08:25:34.891Z",
-      "stale": false,
-      "review_method": "automatic"
-    },
-    {
-      "title": "Mike Clark Quartet",
-      "start": "2026-12-29T03:30:00.000Z",
-      "end": null,
-      "type": "Small ensemble",
-      "artists": [
-        "Mike Clark / Drums",
-        "Rico Jones / Tenor Sax",
-        "David Kikoski / Piano",
-        "Alexander Claffy / Bass"
-      ],
-      "instruments": [
-        "Drums",
-        "Tenor Sax",
-        "Piano",
-        "Bass"
-      ],
-      "program": "Mike Clark / Drums · Rico Jones / Tenor Sax · David Kikoski / Piano · Alexander Claffy / Bass",
-      "set": 2,
-      "free": true,
-      "jazz": true,
-      "access": "none",
-      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34633-mike-clark-quartet/",
-      "stream_url": "https://www.smallslive.com/livestream/",
-      "watch_kind": "venue",
-      "evidence": {
-        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
-        "free_url": "https://www.smallslive.com/livestream/",
-        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34633-mike-clark-quartet/"
-      },
-      "id": "smalls-3efc2dd93fa98bf8f1f4",
-      "source": "smalls",
-      "venue": "Smalls Jazz Club",
-      "source_type": "Club",
-      "region": "North America",
-      "country": "United States",
-      "city": "New York",
-      "timezone": "America/New_York",
-      "last_verified_at": "2026-12-28T08:25:34.891Z",
-      "stale": false,
-      "review_method": "automatic"
-    },
     {
       "title": "Jam Session Hosted By Adam Ray",
       "start": "2026-12-29T04:55:00.000Z",
@@ -495,7 +101,397 @@
       "country": "United States",
       "city": "New York",
       "timezone": "America/New_York",
-      "last_verified_at": "2026-12-28T08:25:34.891Z",
+      "last_verified_at": "2026-12-29T08:23:52.556Z",
+      "stale": false,
+      "review_method": "automatic"
+    },
+    {
+      "title": "Michael Kanan Trio",
+      "start": "2026-12-29T23:00:00.000Z",
+      "end": null,
+      "type": "Small ensemble",
+      "artists": [
+        "Michael Kanan / Piano",
+        "Bill Crow / Bass",
+        "Steve Little / Drums"
+      ],
+      "instruments": [
+        "Piano",
+        "Bass",
+        "Drums"
+      ],
+      "program": "Michael Kanan / Piano · Bill Crow / Bass · Steve Little / Drums",
+      "set": 1,
+      "free": true,
+      "jazz": true,
+      "access": "none",
+      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
+      "event_url": "https://www.smallslive.com/events/34592-michael-kanan-trio/",
+      "stream_url": "https://www.smallslive.com/livestream/",
+      "watch_kind": "venue",
+      "evidence": {
+        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
+        "free_url": "https://www.smallslive.com/livestream/",
+        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
+        "stream_url": "https://www.smallslive.com/events/34592-michael-kanan-trio/"
+      },
+      "id": "mezzrow-ea3f5e2fb8faae135782",
+      "source": "mezzrow",
+      "venue": "Mezzrow",
+      "source_type": "Club",
+      "region": "North America",
+      "country": "United States",
+      "city": "New York",
+      "timezone": "America/New_York",
+      "last_verified_at": "2026-12-29T08:23:52.556Z",
+      "stale": false,
+      "review_method": "automatic"
+    },
+    {
+      "title": "Tobias Meinhart Quartet",
+      "start": "2026-12-29T23:00:00.000Z",
+      "end": null,
+      "type": "Small ensemble",
+      "artists": [
+        "Tobias Meinhart / Tenor Sax",
+        "Eden Ladin / Piano",
+        "Joe Martin / Bass",
+        "Jochen Rueckert / Drums"
+      ],
+      "instruments": [
+        "Tenor Sax",
+        "Piano",
+        "Bass",
+        "Drums"
+      ],
+      "program": "Tobias Meinhart / Tenor Sax · Eden Ladin / Piano · Joe Martin / Bass · Jochen Rueckert / Drums",
+      "set": 1,
+      "free": true,
+      "jazz": true,
+      "access": "none",
+      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
+      "event_url": "https://www.smallslive.com/events/34634-tobias-meinhart-quartet/",
+      "stream_url": "https://www.smallslive.com/livestream/",
+      "watch_kind": "venue",
+      "evidence": {
+        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
+        "free_url": "https://www.smallslive.com/livestream/",
+        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
+        "stream_url": "https://www.smallslive.com/events/34634-tobias-meinhart-quartet/"
+      },
+      "id": "smalls-a8548210b9e5e31c6c78",
+      "source": "smalls",
+      "venue": "Smalls Jazz Club",
+      "source_type": "Club",
+      "region": "North America",
+      "country": "United States",
+      "city": "New York",
+      "timezone": "America/New_York",
+      "last_verified_at": "2026-12-29T08:23:52.556Z",
+      "stale": false,
+      "review_method": "automatic"
+    },
+    {
+      "title": "Michael Kanan Trio",
+      "start": "2026-12-30T00:30:00.000Z",
+      "end": null,
+      "type": "Small ensemble",
+      "artists": [
+        "Michael Kanan / Piano",
+        "Bill Crow / Bass",
+        "Steve Little / Drums"
+      ],
+      "instruments": [
+        "Piano",
+        "Bass",
+        "Drums"
+      ],
+      "program": "Michael Kanan / Piano · Bill Crow / Bass · Steve Little / Drums",
+      "set": 2,
+      "free": true,
+      "jazz": true,
+      "access": "none",
+      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
+      "event_url": "https://www.smallslive.com/events/34592-michael-kanan-trio/",
+      "stream_url": "https://www.smallslive.com/livestream/",
+      "watch_kind": "venue",
+      "evidence": {
+        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
+        "free_url": "https://www.smallslive.com/livestream/",
+        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
+        "stream_url": "https://www.smallslive.com/events/34592-michael-kanan-trio/"
+      },
+      "id": "mezzrow-269a0cf103aa4be4abbd",
+      "source": "mezzrow",
+      "venue": "Mezzrow",
+      "source_type": "Club",
+      "region": "North America",
+      "country": "United States",
+      "city": "New York",
+      "timezone": "America/New_York",
+      "last_verified_at": "2026-12-29T08:23:52.556Z",
+      "stale": false,
+      "review_method": "automatic"
+    },
+    {
+      "title": "Tobias Meinhart Quartet",
+      "start": "2026-12-30T00:30:00.000Z",
+      "end": null,
+      "type": "Small ensemble",
+      "artists": [
+        "Tobias Meinhart / Tenor Sax",
+        "Eden Ladin / Piano",
+        "Joe Martin / Bass",
+        "Jochen Rueckert / Drums"
+      ],
+      "instruments": [
+        "Tenor Sax",
+        "Piano",
+        "Bass",
+        "Drums"
+      ],
+      "program": "Tobias Meinhart / Tenor Sax · Eden Ladin / Piano · Joe Martin / Bass · Jochen Rueckert / Drums",
+      "set": 2,
+      "free": true,
+      "jazz": true,
+      "access": "none",
+      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
+      "event_url": "https://www.smallslive.com/events/34634-tobias-meinhart-quartet/",
+      "stream_url": "https://www.smallslive.com/livestream/",
+      "watch_kind": "venue",
+      "evidence": {
+        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
+        "free_url": "https://www.smallslive.com/livestream/",
+        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
+        "stream_url": "https://www.smallslive.com/events/34634-tobias-meinhart-quartet/"
+      },
+      "id": "smalls-ea576cc6953da656df12",
+      "source": "smalls",
+      "venue": "Smalls Jazz Club",
+      "source_type": "Club",
+      "region": "North America",
+      "country": "United States",
+      "city": "New York",
+      "timezone": "America/New_York",
+      "last_verified_at": "2026-12-29T08:23:52.556Z",
+      "stale": false,
+      "review_method": "automatic"
+    },
+    {
+      "title": "Shai Jaschek Trio",
+      "start": "2026-12-30T02:00:00.000Z",
+      "end": null,
+      "type": "Small ensemble",
+      "artists": [
+        "Shai Jaschek / Guitar",
+        "Joe Martin / Bass",
+        "Kush Abadey / Drums"
+      ],
+      "instruments": [
+        "Guitar",
+        "Bass",
+        "Drums"
+      ],
+      "program": "Shai Jaschek / Guitar · Joe Martin / Bass · Kush Abadey / Drums",
+      "set": 1,
+      "free": true,
+      "jazz": true,
+      "access": "none",
+      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
+      "event_url": "https://www.smallslive.com/events/34593-shai-jaschek-trio/",
+      "stream_url": "https://www.smallslive.com/livestream/",
+      "watch_kind": "venue",
+      "evidence": {
+        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
+        "free_url": "https://www.smallslive.com/livestream/",
+        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
+        "stream_url": "https://www.smallslive.com/events/34593-shai-jaschek-trio/"
+      },
+      "id": "mezzrow-7383fe26deeab206d43c",
+      "source": "mezzrow",
+      "venue": "Mezzrow",
+      "source_type": "Club",
+      "region": "North America",
+      "country": "United States",
+      "city": "New York",
+      "timezone": "America/New_York",
+      "last_verified_at": "2026-12-29T08:23:52.556Z",
+      "stale": false,
+      "review_method": "automatic"
+    },
+    {
+      "title": "Lucas Pino Nonet",
+      "start": "2026-12-30T02:00:00.000Z",
+      "end": null,
+      "type": "Small ensemble",
+      "artists": [
+        "Lucas Pino / Tenor Sax",
+        "Anthony Hervey / Trumpet",
+        "Alex LoRe / Alto Sax",
+        "Nick Finzer / Trombone",
+        "Andrew Gutauskas / Baritone Sax"
+      ],
+      "instruments": [
+        "Tenor Sax",
+        "Trumpet",
+        "Alto Sax",
+        "Trombone",
+        "Baritone Sax"
+      ],
+      "program": "Lucas Pino / Tenor Sax · Anthony Hervey / Trumpet · Alex LoRe / Alto Sax · Nick Finzer / Trombone · Andrew Gutauskas / Baritone Sax",
+      "set": 1,
+      "free": true,
+      "jazz": true,
+      "access": "none",
+      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
+      "event_url": "https://www.smallslive.com/events/34635-lucas-pino-nonet/",
+      "stream_url": "https://www.smallslive.com/livestream/",
+      "watch_kind": "venue",
+      "evidence": {
+        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
+        "free_url": "https://www.smallslive.com/livestream/",
+        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
+        "stream_url": "https://www.smallslive.com/events/34635-lucas-pino-nonet/"
+      },
+      "id": "smalls-4b8b06b014b2e29dbd87",
+      "source": "smalls",
+      "venue": "Smalls Jazz Club",
+      "source_type": "Club",
+      "region": "North America",
+      "country": "United States",
+      "city": "New York",
+      "timezone": "America/New_York",
+      "last_verified_at": "2026-12-29T08:23:52.556Z",
+      "stale": false,
+      "review_method": "automatic"
+    },
+    {
+      "title": "Shai Jaschek Trio",
+      "start": "2026-12-30T03:30:00.000Z",
+      "end": null,
+      "type": "Small ensemble",
+      "artists": [
+        "Shai Jaschek / Guitar",
+        "Joe Martin / Bass",
+        "Kush Abadey / Drums"
+      ],
+      "instruments": [
+        "Guitar",
+        "Bass",
+        "Drums"
+      ],
+      "program": "Shai Jaschek / Guitar · Joe Martin / Bass · Kush Abadey / Drums",
+      "set": 2,
+      "free": true,
+      "jazz": true,
+      "access": "none",
+      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
+      "event_url": "https://www.smallslive.com/events/34593-shai-jaschek-trio/",
+      "stream_url": "https://www.smallslive.com/livestream/",
+      "watch_kind": "venue",
+      "evidence": {
+        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
+        "free_url": "https://www.smallslive.com/livestream/",
+        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
+        "stream_url": "https://www.smallslive.com/events/34593-shai-jaschek-trio/"
+      },
+      "id": "mezzrow-f69c9b78aae45e0f4db4",
+      "source": "mezzrow",
+      "venue": "Mezzrow",
+      "source_type": "Club",
+      "region": "North America",
+      "country": "United States",
+      "city": "New York",
+      "timezone": "America/New_York",
+      "last_verified_at": "2026-12-29T08:23:52.556Z",
+      "stale": false,
+      "review_method": "automatic"
+    },
+    {
+      "title": "Lucas Pino Nonet",
+      "start": "2026-12-30T03:30:00.000Z",
+      "end": null,
+      "type": "Small ensemble",
+      "artists": [
+        "Lucas Pino / Tenor Sax",
+        "Anthony Hervey / Trumpet",
+        "Alex LoRe / Alto Sax",
+        "Nick Finzer / Trombone",
+        "Andrew Gutauskas / Baritone Sax"
+      ],
+      "instruments": [
+        "Tenor Sax",
+        "Trumpet",
+        "Alto Sax",
+        "Trombone",
+        "Baritone Sax"
+      ],
+      "program": "Lucas Pino / Tenor Sax · Anthony Hervey / Trumpet · Alex LoRe / Alto Sax · Nick Finzer / Trombone · Andrew Gutauskas / Baritone Sax",
+      "set": 2,
+      "free": true,
+      "jazz": true,
+      "access": "none",
+      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
+      "event_url": "https://www.smallslive.com/events/34635-lucas-pino-nonet/",
+      "stream_url": "https://www.smallslive.com/livestream/",
+      "watch_kind": "venue",
+      "evidence": {
+        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
+        "free_url": "https://www.smallslive.com/livestream/",
+        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
+        "stream_url": "https://www.smallslive.com/events/34635-lucas-pino-nonet/"
+      },
+      "id": "smalls-fd49654ceead2fc3f392",
+      "source": "smalls",
+      "venue": "Smalls Jazz Club",
+      "source_type": "Club",
+      "region": "North America",
+      "country": "United States",
+      "city": "New York",
+      "timezone": "America/New_York",
+      "last_verified_at": "2026-12-29T08:23:52.556Z",
+      "stale": false,
+      "review_method": "automatic"
+    },
+    {
+      "title": "Jam Session Hosted By Kyle Colina",
+      "start": "2026-12-30T04:55:00.000Z",
+      "end": "2026-12-30T09:00:00.000Z",
+      "type": "Jam session",
+      "artists": [
+        "Kyle Colina / Bass",
+        "Theo Hill / Piano",
+        "Jahian Cooper-Monize / Drums"
+      ],
+      "instruments": [
+        "Bass",
+        "Piano",
+        "Drums"
+      ],
+      "program": "Kyle Colina / Bass · Theo Hill / Piano · Jahian Cooper-Monize / Drums",
+      "set": null,
+      "free": true,
+      "jazz": true,
+      "access": "none",
+      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
+      "event_url": "https://www.smallslive.com/events/34520-jam-session-hosted-by-kyle-colina/",
+      "stream_url": "https://www.smallslive.com/livestream/",
+      "watch_kind": "venue",
+      "evidence": {
+        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
+        "free_url": "https://www.smallslive.com/livestream/",
+        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
+        "stream_url": "https://www.smallslive.com/events/34520-jam-session-hosted-by-kyle-colina/"
+      },
+      "id": "smalls-1b24a42e86576e8f7c3b",
+      "source": "smalls",
+      "venue": "Smalls Jazz Club",
+      "source_type": "Club",
+      "region": "North America",
+      "country": "United States",
+      "city": "New York",
+      "timezone": "America/New_York",
+      "last_verified_at": "2026-12-29T08:23:52.556Z",
       "stale": false,
       "review_method": "automatic"
     },
@@ -526,7 +522,7 @@
       "country": "United States",
       "city": "Cleveland",
       "timezone": "America/New_York",
-      "last_verified_at": "2026-12-28T08:25:34.891Z",
+      "last_verified_at": "2026-12-29T08:23:52.556Z",
       "stale": false,
       "review_method": "automatic"
     }
