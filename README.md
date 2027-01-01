@@ -24,7 +24,8 @@ Browser checks: `pnpm exec playwright install --with-deps chromium`, then `pnpm 
 
 - Calendar with Tonight, Next 7 days, This weekend, all upcoming, search (including artists and instruments), venue, jazz format, source type, region, country, watch-link type, free-account access, selected time zone, and hide-stale filters. Filter URLs can be shared or bookmarked.
 - Original source times, separate set occurrences, announced-time status, official event links, evidence disclosures, venue/channel/direct link labels, and per-set or filtered ICS downloads.
-- Sources, coverage/methodology, watching/TV help, About/privacy, Support, and 404 pages. Layouts adapt to desktop and mobile; no decorative triangles or chevrons, invented logos, remote fonts, tracking, or video embeds.
+- A saxophone icon with the Stringfest seal for browser tabs and Home Screens. [Phone installation](https://jazzwatch.stringfestanalytics.com/#install) covers Safari on iPhone and Chrome on Android. The installed calendar opens online and uses the same fresh schedule as the website.
+- Sources, coverage/methodology, watching/TV help, About/privacy, Support, and 404 pages. Layouts adapt to desktop and mobile; no decorative triangles or chevrons, remote fonts or video embeds.
 - Separate active-source and research registries; expiring manual review; automated collection and deployment-ready GitHub workflows.
 
 Seven sources are configured across six independent providers. Actual coverage varies with current evidence: the October 30 local refresh contains 24 sets from five sources; Hancock has no upcoming events and Mezzrow failed timezone validation. See [the maintenance review](docs/review-2026-10-30.md).

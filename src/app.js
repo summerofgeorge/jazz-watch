@@ -5,6 +5,11 @@ const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefine
 function link(text,url,cls){const a=el('a',text,cls);a.href=safeUrl(url)||'#';return a;}
 function download(rows){const blob=new Blob([makeICS(rows)],{type:'text/calendar;charset=utf-8'}),url=URL.createObjectURL(blob),a=el('a');a.href=url;a.download='jazz-watch.ics';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
 let payload,shown=[],zone=Intl.DateTimeFormat().resolvedOptions().timeZone||'UTC';
+function showInstallGuide(){
+  if(location.hash==='#install') $('#install').open=true;
+}
+showInstallGuide();
+window.addEventListener('hashchange',showInstallGuide);
 const params=new URLSearchParams(location.search);
 let sharedEventId=params.get('event');
 if(params.get('zone')&&validZone(params.get('zone')))zone=params.get('zone');

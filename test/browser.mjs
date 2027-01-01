@@ -18,6 +18,14 @@ try{
    for(const file of pages){
     const response=await page.goto(origin+prefix+'/'+file);assert.equal(response.status(),200);
     if(file==='index.html')await page.waitForFunction(()=>document.querySelector('#loading').hidden);
+    if(file==='index.html'){
+      const guide=page.locator('#install');
+      await guide.locator('summary').press('Enter');
+      assert.ok(await guide.locator('.install-steps').isVisible());
+      assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+      await guide.locator('summary').press('Enter');
+      await page.evaluate(()=>{document.activeElement.blur();window.scrollTo(0,0);});
+    }
     if(file==='sources.html')assert.doesNotMatch(await page.locator('main').textContent(),/research|review candidate/i);
     assert.equal(await page.locator('h1').count(),1);
     assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true,file+' horizontal overflow');
