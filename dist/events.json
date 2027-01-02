@@ -1,39 +1,39 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T13:50:00.691Z",
+  "generated_at": "2027-01-02T08:21:29.049Z",
   "lookahead_days": 45,
   "stale_after_days": 14,
   "scope": "Selective free jazz livestreams; source publishing windows vary.",
   "collection": {
     "requests": 24,
     "request_limit": 60,
-    "response_bytes": 1504748,
-    "duration_ms": 167331
+    "response_bytes": 1689279,
+    "duration_ms": 167690
   },
   "sources": [
     {
       "source": "smalls",
       "status": "healthy",
-      "count": 11,
-      "last_verified_at": "2027-01-01T13:50:00.691Z",
+      "count": 7,
+      "last_verified_at": "2027-01-02T08:21:29.049Z",
       "requests": 10,
-      "duration_ms": 90336
+      "duration_ms": 90686
     },
     {
       "source": "mezzrow",
       "status": "healthy",
-      "count": 10,
-      "last_verified_at": "2027-01-01T13:50:00.691Z",
+      "count": 5,
+      "last_verified_at": "2027-01-02T08:21:29.049Z",
       "requests": 6,
-      "duration_ms": 59988
+      "duration_ms": 59894
     },
     {
       "source": "bop-stop",
       "status": "healthy",
       "count": 1,
-      "last_verified_at": "2027-01-01T13:50:00.691Z",
+      "last_verified_at": "2027-01-02T08:21:29.049Z",
       "requests": 6,
-      "duration_ms": 15157
+      "duration_ms": 15188
     },
     {
       "source": "city-of-asylum",
@@ -41,7 +41,7 @@
       "count": 0,
       "error": "City of Asylum visible date mismatch",
       "requests": 2,
-      "duration_ms": 1850
+      "duration_ms": 1922
     },
     {
       "source": "hancock",
@@ -63,390 +63,6 @@
     }
   ],
   "events": [
-    {
-      "title": "Marcus McLaurine Trio",
-      "start": "2027-01-01T23:00:00.000Z",
-      "end": null,
-      "type": "Small ensemble",
-      "artists": [
-        "Marcus McLaurine / Bass",
-        "Steve Nelson / Vibraphone",
-        "Rick Germanson / Piano"
-      ],
-      "instruments": [
-        "Bass",
-        "Vibraphone",
-        "Piano"
-      ],
-      "program": "Marcus McLaurine / Bass · Steve Nelson / Vibraphone · Rick Germanson / Piano",
-      "set": 1,
-      "free": true,
-      "jazz": true,
-      "access": "none",
-      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34770-marcus-mclaurine-trio/",
-      "stream_url": "https://www.smallslive.com/livestream/",
-      "watch_kind": "venue",
-      "evidence": {
-        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
-        "free_url": "https://www.smallslive.com/livestream/",
-        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34770-marcus-mclaurine-trio/"
-      },
-      "id": "mezzrow-ae940d2d57d442b0a8e7",
-      "source": "mezzrow",
-      "venue": "Mezzrow",
-      "source_type": "Club",
-      "region": "North America",
-      "country": "United States",
-      "city": "New York",
-      "timezone": "America/New_York",
-      "last_verified_at": "2027-01-01T13:50:00.691Z",
-      "stale": false,
-      "review_method": "automatic"
-    },
-    {
-      "title": "Boss Baritones",
-      "start": "2027-01-01T23:00:00.000Z",
-      "end": null,
-      "type": "Small ensemble",
-      "artists": [
-        "Gary Smulyan / Baritone Sax",
-        "Frank Basile / Baritone Sax",
-        "Steve Ash / Piano",
-        "Paul Gill / Bass",
-        "Aaron Seeber / Drums"
-      ],
-      "instruments": [
-        "Baritone Sax",
-        "Piano",
-        "Bass",
-        "Drums"
-      ],
-      "program": "Gary Smulyan / Baritone Sax · Frank Basile / Baritone Sax · Steve Ash / Piano · Paul Gill / Bass · Aaron Seeber / Drums",
-      "set": 1,
-      "free": true,
-      "jazz": true,
-      "access": "none",
-      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34678-boss-baritones/",
-      "stream_url": "https://www.smallslive.com/livestream/",
-      "watch_kind": "venue",
-      "evidence": {
-        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
-        "free_url": "https://www.smallslive.com/livestream/",
-        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34678-boss-baritones/"
-      },
-      "id": "smalls-650b388452263872ebd8",
-      "source": "smalls",
-      "venue": "Smalls Jazz Club",
-      "source_type": "Club",
-      "region": "North America",
-      "country": "United States",
-      "city": "New York",
-      "timezone": "America/New_York",
-      "last_verified_at": "2027-01-01T13:50:00.691Z",
-      "stale": false,
-      "review_method": "automatic"
-    },
-    {
-      "title": "Marcus McLaurine Trio",
-      "start": "2027-01-02T00:30:00.000Z",
-      "end": null,
-      "type": "Small ensemble",
-      "artists": [
-        "Marcus McLaurine / Bass",
-        "Steve Nelson / Vibraphone",
-        "Rick Germanson / Piano"
-      ],
-      "instruments": [
-        "Bass",
-        "Vibraphone",
-        "Piano"
-      ],
-      "program": "Marcus McLaurine / Bass · Steve Nelson / Vibraphone · Rick Germanson / Piano",
-      "set": 2,
-      "free": true,
-      "jazz": true,
-      "access": "none",
-      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34770-marcus-mclaurine-trio/",
-      "stream_url": "https://www.smallslive.com/livestream/",
-      "watch_kind": "venue",
-      "evidence": {
-        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
-        "free_url": "https://www.smallslive.com/livestream/",
-        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34770-marcus-mclaurine-trio/"
-      },
-      "id": "mezzrow-578a744e06a579212846",
-      "source": "mezzrow",
-      "venue": "Mezzrow",
-      "source_type": "Club",
-      "region": "North America",
-      "country": "United States",
-      "city": "New York",
-      "timezone": "America/New_York",
-      "last_verified_at": "2027-01-01T13:50:00.691Z",
-      "stale": false,
-      "review_method": "automatic"
-    },
-    {
-      "title": "Boss Baritones",
-      "start": "2027-01-02T00:30:00.000Z",
-      "end": null,
-      "type": "Small ensemble",
-      "artists": [
-        "Gary Smulyan / Baritone Sax",
-        "Frank Basile / Baritone Sax",
-        "Steve Ash / Piano",
-        "Paul Gill / Bass",
-        "Aaron Seeber / Drums"
-      ],
-      "instruments": [
-        "Baritone Sax",
-        "Piano",
-        "Bass",
-        "Drums"
-      ],
-      "program": "Gary Smulyan / Baritone Sax · Frank Basile / Baritone Sax · Steve Ash / Piano · Paul Gill / Bass · Aaron Seeber / Drums",
-      "set": 2,
-      "free": true,
-      "jazz": true,
-      "access": "none",
-      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34678-boss-baritones/",
-      "stream_url": "https://www.smallslive.com/livestream/",
-      "watch_kind": "venue",
-      "evidence": {
-        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
-        "free_url": "https://www.smallslive.com/livestream/",
-        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34678-boss-baritones/"
-      },
-      "id": "smalls-a5264432e0df57ba23e5",
-      "source": "smalls",
-      "venue": "Smalls Jazz Club",
-      "source_type": "Club",
-      "region": "North America",
-      "country": "United States",
-      "city": "New York",
-      "timezone": "America/New_York",
-      "last_verified_at": "2027-01-01T13:50:00.691Z",
-      "stale": false,
-      "review_method": "automatic"
-    },
-    {
-      "title": "John Di Martino Trio",
-      "start": "2027-01-02T02:00:00.000Z",
-      "end": null,
-      "type": "Small ensemble",
-      "artists": [
-        "Boris Kozlov / Bass",
-        "John Di Martino / Piano",
-        "Anton Kot / Drums"
-      ],
-      "instruments": [
-        "Bass",
-        "Piano",
-        "Drums"
-      ],
-      "program": "Boris Kozlov / Bass · John Di Martino / Piano · Anton Kot / Drums",
-      "set": 1,
-      "free": true,
-      "jazz": true,
-      "access": "none",
-      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34772-john-di-martino-trio/",
-      "stream_url": "https://www.smallslive.com/livestream/",
-      "watch_kind": "venue",
-      "evidence": {
-        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
-        "free_url": "https://www.smallslive.com/livestream/",
-        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34772-john-di-martino-trio/"
-      },
-      "id": "mezzrow-83505473c50cc13fdcc7",
-      "source": "mezzrow",
-      "venue": "Mezzrow",
-      "source_type": "Club",
-      "region": "North America",
-      "country": "United States",
-      "city": "New York",
-      "timezone": "America/New_York",
-      "last_verified_at": "2027-01-01T13:50:00.691Z",
-      "stale": false,
-      "review_method": "automatic"
-    },
-    {
-      "title": "Greg Abate Quartet",
-      "start": "2027-01-02T02:00:00.000Z",
-      "end": null,
-      "type": "Small ensemble",
-      "artists": [
-        "Greg Abate / Alto Sax",
-        "Bill O'Connell / Piano",
-        "Harvie S / Bass",
-        "Steve Johns / Drums"
-      ],
-      "instruments": [
-        "Alto Sax",
-        "Piano",
-        "Bass",
-        "Drums"
-      ],
-      "program": "Greg Abate / Alto Sax · Bill O'Connell / Piano · Harvie S / Bass · Steve Johns / Drums",
-      "set": 1,
-      "free": true,
-      "jazz": true,
-      "access": "none",
-      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34680-greg-abate-quartet/",
-      "stream_url": "https://www.smallslive.com/livestream/",
-      "watch_kind": "venue",
-      "evidence": {
-        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
-        "free_url": "https://www.smallslive.com/livestream/",
-        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34680-greg-abate-quartet/"
-      },
-      "id": "smalls-d19f6762b66e73adbb3c",
-      "source": "smalls",
-      "venue": "Smalls Jazz Club",
-      "source_type": "Club",
-      "region": "North America",
-      "country": "United States",
-      "city": "New York",
-      "timezone": "America/New_York",
-      "last_verified_at": "2027-01-01T13:50:00.691Z",
-      "stale": false,
-      "review_method": "automatic"
-    },
-    {
-      "title": "John Di Martino Trio",
-      "start": "2027-01-02T03:30:00.000Z",
-      "end": null,
-      "type": "Small ensemble",
-      "artists": [
-        "Boris Kozlov / Bass",
-        "John Di Martino / Piano",
-        "Anton Kot / Drums"
-      ],
-      "instruments": [
-        "Bass",
-        "Piano",
-        "Drums"
-      ],
-      "program": "Boris Kozlov / Bass · John Di Martino / Piano · Anton Kot / Drums",
-      "set": 2,
-      "free": true,
-      "jazz": true,
-      "access": "none",
-      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34772-john-di-martino-trio/",
-      "stream_url": "https://www.smallslive.com/livestream/",
-      "watch_kind": "venue",
-      "evidence": {
-        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
-        "free_url": "https://www.smallslive.com/livestream/",
-        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34772-john-di-martino-trio/"
-      },
-      "id": "mezzrow-a45b0e1da39a9936e079",
-      "source": "mezzrow",
-      "venue": "Mezzrow",
-      "source_type": "Club",
-      "region": "North America",
-      "country": "United States",
-      "city": "New York",
-      "timezone": "America/New_York",
-      "last_verified_at": "2027-01-01T13:50:00.691Z",
-      "stale": false,
-      "review_method": "automatic"
-    },
-    {
-      "title": "Greg Abate Quartet",
-      "start": "2027-01-02T03:30:00.000Z",
-      "end": null,
-      "type": "Small ensemble",
-      "artists": [
-        "Greg Abate / Alto Sax",
-        "Bill O'Connell / Piano",
-        "Harvie S / Bass",
-        "Steve Johns / Drums"
-      ],
-      "instruments": [
-        "Alto Sax",
-        "Piano",
-        "Bass",
-        "Drums"
-      ],
-      "program": "Greg Abate / Alto Sax · Bill O'Connell / Piano · Harvie S / Bass · Steve Johns / Drums",
-      "set": 2,
-      "free": true,
-      "jazz": true,
-      "access": "none",
-      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/34680-greg-abate-quartet/",
-      "stream_url": "https://www.smallslive.com/livestream/",
-      "watch_kind": "venue",
-      "evidence": {
-        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
-        "free_url": "https://www.smallslive.com/livestream/",
-        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/34680-greg-abate-quartet/"
-      },
-      "id": "smalls-481459e2b3ea13128d36",
-      "source": "smalls",
-      "venue": "Smalls Jazz Club",
-      "source_type": "Club",
-      "region": "North America",
-      "country": "United States",
-      "city": "New York",
-      "timezone": "America/New_York",
-      "last_verified_at": "2027-01-01T13:50:00.691Z",
-      "stale": false,
-      "review_method": "automatic"
-    },
-    {
-      "title": "Solo Piano with Raphael D'Lugoff",
-      "start": "2027-01-02T04:55:00.000Z",
-      "end": "2027-01-02T06:00:00.000Z",
-      "type": "Small ensemble",
-      "artists": [
-        "Raphael D'Lugoff / Piano"
-      ],
-      "instruments": [
-        "Piano"
-      ],
-      "program": "Raphael D'Lugoff / Piano",
-      "set": null,
-      "free": true,
-      "jazz": true,
-      "access": "none",
-      "access_note": "Live viewing is free. Paid venue tickets and archive memberships are separate.",
-      "event_url": "https://www.smallslive.com/events/35045-solo-piano-with-raphael-dlugoff/",
-      "stream_url": "https://www.smallslive.com/livestream/",
-      "watch_kind": "venue",
-      "evidence": {
-        "free": "The official policy states that live broadcasts from both clubs have no viewing charge.",
-        "free_url": "https://www.smallslive.com/livestream/",
-        "stream": "The dated official event page explicitly announces its live broadcast; the source schedule supplies the advertised set times.",
-        "stream_url": "https://www.smallslive.com/events/35045-solo-piano-with-raphael-dlugoff/"
-      },
-      "id": "mezzrow-cf154624599f9dfd7af7",
-      "source": "mezzrow",
-      "venue": "Mezzrow",
-      "source_type": "Club",
-      "region": "North America",
-      "country": "United States",
-      "city": "New York",
-      "timezone": "America/New_York",
-      "last_verified_at": "2027-01-01T13:50:00.691Z",
-      "stale": false,
-      "review_method": "automatic"
-    },
     {
       "title": "Ken Fowser Quintet",
       "start": "2027-01-02T04:55:00.000Z",
@@ -489,7 +105,7 @@
       "country": "United States",
       "city": "New York",
       "timezone": "America/New_York",
-      "last_verified_at": "2027-01-01T13:50:00.691Z",
+      "last_verified_at": "2027-01-02T08:21:29.049Z",
       "stale": false,
       "review_method": "automatic"
     },
@@ -533,7 +149,7 @@
       "country": "United States",
       "city": "New York",
       "timezone": "America/New_York",
-      "last_verified_at": "2027-01-01T13:50:00.691Z",
+      "last_verified_at": "2027-01-02T08:21:29.049Z",
       "stale": false,
       "review_method": "automatic"
     },
@@ -575,7 +191,7 @@
       "country": "United States",
       "city": "New York",
       "timezone": "America/New_York",
-      "last_verified_at": "2027-01-01T13:50:00.691Z",
+      "last_verified_at": "2027-01-02T08:21:29.049Z",
       "stale": false,
       "review_method": "automatic"
     },
@@ -620,7 +236,7 @@
       "country": "United States",
       "city": "New York",
       "timezone": "America/New_York",
-      "last_verified_at": "2027-01-01T13:50:00.691Z",
+      "last_verified_at": "2027-01-02T08:21:29.049Z",
       "stale": false,
       "review_method": "automatic"
     },
@@ -662,7 +278,7 @@
       "country": "United States",
       "city": "New York",
       "timezone": "America/New_York",
-      "last_verified_at": "2027-01-01T13:50:00.691Z",
+      "last_verified_at": "2027-01-02T08:21:29.049Z",
       "stale": false,
       "review_method": "automatic"
     },
@@ -707,7 +323,7 @@
       "country": "United States",
       "city": "New York",
       "timezone": "America/New_York",
-      "last_verified_at": "2027-01-01T13:50:00.691Z",
+      "last_verified_at": "2027-01-02T08:21:29.049Z",
       "stale": false,
       "review_method": "automatic"
     },
@@ -749,7 +365,7 @@
       "country": "United States",
       "city": "New York",
       "timezone": "America/New_York",
-      "last_verified_at": "2027-01-01T13:50:00.691Z",
+      "last_verified_at": "2027-01-02T08:21:29.049Z",
       "stale": false,
       "review_method": "automatic"
     },
@@ -793,7 +409,7 @@
       "country": "United States",
       "city": "New York",
       "timezone": "America/New_York",
-      "last_verified_at": "2027-01-01T13:50:00.691Z",
+      "last_verified_at": "2027-01-02T08:21:29.049Z",
       "stale": false,
       "review_method": "automatic"
     },
@@ -835,7 +451,7 @@
       "country": "United States",
       "city": "New York",
       "timezone": "America/New_York",
-      "last_verified_at": "2027-01-01T13:50:00.691Z",
+      "last_verified_at": "2027-01-02T08:21:29.049Z",
       "stale": false,
       "review_method": "automatic"
     },
@@ -879,7 +495,7 @@
       "country": "United States",
       "city": "New York",
       "timezone": "America/New_York",
-      "last_verified_at": "2027-01-01T13:50:00.691Z",
+      "last_verified_at": "2027-01-02T08:21:29.049Z",
       "stale": false,
       "review_method": "automatic"
     },
@@ -917,7 +533,7 @@
       "country": "United States",
       "city": "New York",
       "timezone": "America/New_York",
-      "last_verified_at": "2027-01-01T13:50:00.691Z",
+      "last_verified_at": "2027-01-02T08:21:29.049Z",
       "stale": false,
       "review_method": "automatic"
     },
@@ -963,7 +579,7 @@
       "country": "United States",
       "city": "New York",
       "timezone": "America/New_York",
-      "last_verified_at": "2027-01-01T13:50:00.691Z",
+      "last_verified_at": "2027-01-02T08:21:29.049Z",
       "stale": false,
       "review_method": "automatic"
     },
@@ -994,7 +610,7 @@
       "country": "United States",
       "city": "Cleveland",
       "timezone": "America/New_York",
-      "last_verified_at": "2027-01-01T13:50:00.691Z",
+      "last_verified_at": "2027-01-02T08:21:29.049Z",
       "stale": false,
       "review_method": "automatic"
     }
